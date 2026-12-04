@@ -2,47 +2,22 @@ import { useState } from 'react'
 import './About.css'
 import PageBanner from '../components/PageBanner'
 
-function FlippableWhyCard({ item }) {
-  const [isFlipped, setIsFlipped] = useState(false)
-
+function WhyCard({ item }) {
   return (
-    <div className={`feature-flip-card ${isFlipped ? 'is-flipped' : ''}`}>
-      <div className="feature-flip-inner">
-        {/* Front Face */}
-        <div className="feature-flip-front why-card">
-          <div className="why-icon">{item.icon}</div>
-          <h4>{item.title}</h4>
-          <p>{item.desc}</p>
-          <button
-            className="flip-hint-feature flip-btn"
-            onClick={() => setIsFlipped(true)}
-            aria-label={`See key highlights for ${item.title}`}
-          >
-            📋 Click for Key Highlights
-          </button>
-        </div>
-
-        {/* Back Face */}
-        <div className="feature-flip-back" style={{ background: item.bgGradient }}>
-          <div>
-            <h4 className="feature-back-title">{item.title}</h4>
-            <ul className="feature-back-bullets">
-              {item.points.map((pt, idx) => (
-                <li key={idx}>
-                  <span className="bullet-star">✦</span> {pt}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <button
-            className="flip-hint-back-feature flip-btn"
-            onClick={() => setIsFlipped(false)}
-            aria-label="Flip back"
-          >
-            ↩️ Click to Flip Back
-          </button>
-        </div>
-      </div>
+    <div className="why-card">
+      <div className="why-icon">{item.icon}</div>
+      <h4>{item.title}</h4>
+      <p>{item.desc}</p>
+      {item.points && item.points.length > 0 && (
+        <ul className="why-bullets">
+          {item.points.map((pt, idx) => (
+            <li key={idx}>
+              <span className="bullet-star">✦</span>
+              <span>{pt}</span>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   )
 }
@@ -206,7 +181,7 @@ export default function About() {
                 points: ['Entrepreneurship in School', 'Real Business Idea Pitching', 'Initial Seed Funding Support', 'Financial & Innovation Literacy']
               },
             ].map((item, i) => (
-              <FlippableWhyCard key={i} item={item} />
+              <WhyCard key={i} item={item} />
             ))}
           </div>
         </div>
