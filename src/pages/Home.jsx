@@ -11,57 +11,32 @@ import './Home.css'
 import Popup from '../components/Popup'
 
 
-/* ── Feature Card with 3D Flip & Bullet Points ── */
-function FeatureCard({ icon, title, description, points = [], bgGradient, delay }) {
-  const [isFlipped, setIsFlipped] = useState(false)
-
+/* ── Feature Card with Bullet Points ── */
+function FeatureCard({ icon, title, description, points = [], delay }) {
   return (
     <div
-      className={`feature-flip-card ${isFlipped ? 'is-flipped' : ''}`}
+      className="feature-card"
       style={{ animationDelay: `${delay}ms` }}
     >
-      <div className="feature-flip-inner">
-        {/* Front Face: Info */}
-        <div className="feature-flip-front feature-card">
-          <div className="feature-icon-wrap">
-            {typeof icon === 'string' && (icon.startsWith('http') || icon.startsWith('./')) ? (
-              <img src={icon} alt={title} className="feature-icon" loading="lazy" />
-            ) : (
-              <span className="feature-icon-emoji">{icon}</span>
-            )}
-          </div>
-          <h3 className="feature-title">{title}</h3>
-          <p className="feature-desc">{description}</p>
-          <button
-            className="flip-hint-feature flip-btn"
-            onClick={() => setIsFlipped(true)}
-            aria-label={`See key highlights for ${title}`}
-          >
-            📋 Click for Key Highlights
-          </button>
-        </div>
-
-        {/* Back Face: Colorful Background + Bullet Points + White Text */}
-        <div className="feature-flip-back" style={{ background: bgGradient || 'linear-gradient(135deg, #0b2545 0%, #134074 100%)' }}>
-          <div>
-            <h4 className="feature-back-title">{title}</h4>
-            <ul className="feature-back-bullets">
-              {points.map((pt, idx) => (
-                <li key={idx}>
-                  <span className="bullet-star">✦</span> {pt}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <button
-            className="flip-hint-back-feature flip-btn"
-            onClick={() => setIsFlipped(false)}
-            aria-label="Flip back"
-          >
-            ↩️ Click to Flip Back
-          </button>
-        </div>
+      <div className="feature-icon-wrap">
+        {typeof icon === 'string' && (icon.startsWith('http') || icon.startsWith('./')) ? (
+          <img src={icon} alt={title} className="feature-icon" loading="lazy" />
+        ) : (
+          <span className="feature-icon-emoji">{icon}</span>
+        )}
       </div>
+      <h3 className="feature-title">{title}</h3>
+      <p className="feature-desc">{description}</p>
+      {points.length > 0 && (
+        <ul className="feature-bullets">
+          {points.map((pt, idx) => (
+            <li key={idx}>
+              <span className="bullet-star">✦</span>
+              <span>{pt}</span>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   )
 }
