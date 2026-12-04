@@ -62,7 +62,7 @@ export default function Alumni() {
           <div className="divider-line" />
           <p className="alumni-intro">
             Our alumni are our greatest pride. They carry the AHWS spirit of excellence wherever they go,
-            making us proud with their achievements in academics, sports, arts, and beyond. Here are some of
+            making us proud with their achievements in academics, sports, arts and beyond. Here are some of
             our distinguished alumni who continue to inspire current students.
           </p>
         </div>
@@ -73,7 +73,7 @@ export default function Alumni() {
         <div className="container">
           <div className="alumni-cta-card centered-cta">
             <div className="alumni-cta-icon">🎓</div>
-            <h2>Are You an AHWS Alumni?</h2>
+            <h2>Are You an AHWS Alumnus?</h2>
             <p>Connect with us and share your story. Join our alumni network and help inspire the next generation of AHWS students.</p>
             <button 
               className="btn-secondary-ahws"

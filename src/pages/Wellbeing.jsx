@@ -33,27 +33,27 @@ export default function Wellbeing() {
   const counsellors = [
     {
       name: "Dr. Rashmi Bajaj Singh",
-      role: "Senior Counselor",
+      role: "Senior Counsellor",
       badge: "Parental Coach • 28+ Years Exp.",
       image: "./images/Dr_Rashmi_Bajaj_Singh.jpg",
       fallback: "./images/new%20AHWS%20Website%20Photos/About/Ms.%20Rashmi%20ma_am/WhatsApp%20Image%202026-08-31%20at%2011.04.40%20PM.jpeg",
-      desc: "Specializes in adolescent psychology, parental coaching, stress resilience, and positive behavioral development for children and families."
+      desc: "Specialises in adolescent psychology, parental coaching, stress resilience and positive behavioural development for children and families."
     },
     {
       name: "Dr. Rekha Jha",
-      role: "Counselor",
+      role: "Counsellor",
       badge: "Student Psychological Support",
       image: "./images/Dr_Rekha_Jha.jpg",
       fallback: "./WEBSITE GALLERY/other images/AHWS.png",
-      desc: "Empowering learners through active listening, mindfulness, self-regulation, and holistic emotional wellbeing support."
+      desc: "Empowering learners through active listening, mindfulness, self-regulation and holistic emotional wellbeing support."
     },
     {
       name: "Ms. Urvashi",
-      role: "Counselor",
+      role: "Counsellor",
       badge: "Student Wellbeing Specialist",
       image: "./images/new%20AHWS%20Website%20Photos/Counselling/Urvashi.jpeg",
       fallback: "./images/Ms_Urvashi.jpg",
-      desc: "Dedicated to student emotional development, early pastoral care, and positive behavioral coaching in a compassionate environment."
+      desc: "Dedicated to student emotional development, early pastoral care and positive behavioural coaching in a compassionate environment."
     }
   ]
 
@@ -69,15 +69,15 @@ export default function Wellbeing() {
 
   const sessionGalleries = [
     {
-      title: "Counselor with Parent",
-      tag: "Parent Counseling Session",
+      title: "Counsellor with Parent",
+      tag: "Parent Counselling Session",
       image: "./images/counseling_support_parents.jpg",
       fallback: "./WEBSITE GALLERY/other images/parents feedback.png",
-      desc: "Dedicated counseling and parental coaching sessions to support child development, address concerns, and build nurturing home environments."
+      desc: "Dedicated counselling and parental coaching sessions to support child development, address concerns and build nurturing home environments."
     },
     {
-      title: "Counselor with Student",
-      tag: "Student Counseling Session",
+      title: "Counsellor with Student",
+      tag: "Student Counselling Session",
       images: drRashmiStudentImages,
       fallback: "./WEBSITE GALLERY/other images/well being 101.png",
       desc: "Compassionate, confidential student guidance and emotional well-being sessions to foster self-confidence and personal resilience."
@@ -97,27 +97,27 @@ export default function Wellbeing() {
     {
       title: "Mentor-Mentee Programme",
       icon: "\uD83E\uDD1D",
-      desc: "Our Mentor-Mentee programme ensures that every child is personally known, valued, and guided. Faculty mentors provide academic support, emotional guidance, and serve as the primary link between the school and parents."
+      desc: "Our Mentor-Mentee programme ensures that every child is personally known, valued and guided. Faculty mentors provide academic support, emotional guidance and serve as the primary link between the school and parents."
     },
     {
       title: "Student Well-being & Counselling",
       icon: "\uD83E\uDDE0",
-      desc: "We provide dedicated on-campus counselors and safe spaces where students can talk freely about academic stress, peer relationships, and emotional struggles without judgment."
+      desc: "We provide dedicated on-campus counsellors and safe spaces where students can talk freely about academic stress, peer relationships and emotional struggles without judgement."
     },
     {
       title: "Life Skills Education",
       icon: "\uD83C\uDF31",
-      desc: "Integrated into our daily curriculum, we teach essential life skills such as resilience, financial literacy, effective communication, and critical problem-solving to prepare students for the real world."
+      desc: "Integrated into our daily curriculum, we teach essential life skills such as resilience, financial literacy, effective communication and critical problem-solving to prepare students for the real world."
     },
     {
       title: "Health & Nutrition",
       icon: "\uD83C\uDF4E",
-      desc: "Our 'Nourish Room' and robust physical education programs ensure students develop healthy eating habits. We conduct regular health checkups and promote a balanced, active lifestyle."
+      desc: "Our 'Nourish Room' and robust physical education programmes ensure students develop healthy eating habits. We conduct regular health checkups and promote a balanced, active lifestyle."
     },
     {
       title: "Values & Character Building",
       icon: "\uD83C\uDF1F",
-      desc: "Through our 'We Teach Life' initiative and daily mindfulness practices, we actively instill core values like empathy, respect, integrity, and gratitude into our students' daily lives."
+      desc: "Through our 'We Teach Life' initiative and daily mindfulness practices, we actively instil core values like empathy, respect, integrity and gratitude into our students' daily lives."
     },
     {
       title: "Inclusion & Diversity",
@@ -164,8 +164,8 @@ export default function Wellbeing() {
             <div className="divider-line" />
             <p className="wb-lead-text">
               At Academic Heights World School, we believe that education extends far beyond academics. 
-              Our holistic approach prioritizes the emotional, mental, and physical well-being of every student. 
-              By providing robust mentoring and an inclusive, safe environment, we empower our students to grow into confident, resilient, and compassionate individuals.
+              Our holistic approach prioritises the emotional, mental and physical well-being of every student. 
+              By providing robust mentoring and an inclusive, safe environment, we empower our students to grow into confident, resilient and compassionate individuals.
             </p>
           </div>
         </div>
@@ -189,8 +189,8 @@ export default function Wellbeing() {
       <section className="counsellor-section" id="counselling-team">
         <div className="container">
           <div className="counsellor-box">
-            <h2>Meet Our Wellness & Counseling Team</h2>
-            <p>Our dedicated wellness and counseling team provides expert guidance to support emotional health, stress management, and personal development for both students and parents.</p>
+            <h2>Meet Our Wellness & Counselling Team</h2>
+            <p>Our dedicated wellness and counselling team provides expert guidance to support emotional health, stress management and personal development for both students and parents.</p>
             
             <div className="counsellor-profiles">
               {counsellors.map((c, idx) => (

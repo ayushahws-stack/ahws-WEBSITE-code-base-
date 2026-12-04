@@ -12,11 +12,11 @@ const faqData = [
   },
   {
     question: "Which curriculum do you follow? Is it CBSE-based?",
-    answer: "Yes, our curriculum is aligned with the CBSE framework. Along with academics, we give importance to experiential learning, activities, values, creativity and life skills. We focus on conceptual understanding, activity-based learning, and overall development to make learning engaging and meaningful for children."
+    answer: "Yes, our curriculum is aligned with the CBSE framework. Along with academics, we give importance to experiential learning, activities, values, creativity and life skills. We focus on conceptual understanding, activity-based learning and overall development to make learning engaging and meaningful for children."
   },
   {
     question: "What is the age criteria for admission?",
-    answer: "Our age criteria are as per the school’s admission policy and applicable guidelines. The required age varies according to the class. Please provide your child’s date of birth to our admissions team, and they will guide you regarding the appropriate class for admission."
+    answer: "Our age criteria are as per the school’s admission policy and applicable guidelines. The required age varies according to the class. Please provide your child’s date of birth to our admissions team and they will guide you regarding the appropriate class for admission."
   },
   {
     question: "What documents are required for admission?",
@@ -41,7 +41,7 @@ const faqData = [
   },
   {
     question: "What are the school’s and per-class strength?",
-    answer: "Our school maintains a balanced student strength so that every child gets proper attention and opportunities to participate. Our school has approximately 500 students, and the strength of each class is around 15-20 students per section."
+    answer: "Our school maintains a balanced student strength so that every child gets proper attention and opportunities to participate. Our school has approximately 500 students and the strength of each class is around 15-20 students per section."
   },
   {
     question: "How many teachers are there in one classroom?",
@@ -53,7 +53,7 @@ const faqData = [
   },
   {
     question: "How do you ensure my child’s safety? Is CCTV available?",
-    answer: "Child safety is one of our top priorities. Yes, CCTV surveillance is available in the school’s designated areas as part of our safety and security measures. The school follows established safety and supervision procedures, and children are monitored by responsible staff throughout the school day."
+    answer: "Child safety is one of our top priorities. Yes, CCTV surveillance is available in the school’s designated areas as part of our safety and security measures. The school follows established safety and supervision procedures and children are monitored by responsible staff throughout the school day."
   },
   {
     question: "Who supervises children during breaks?",
@@ -61,19 +61,19 @@ const faqData = [
   },
   {
     question: "Is transport facility available?",
-    answer: "Yes, transport facilities may be available depending on the school’s routes and policies. The exact route, availability, and charges depend on that process."
+    answer: "Yes, transport facilities may be available depending on the school’s routes and policies. The exact route, availability and charges depend on that process."
   },
   {
     question: "Who supervises children in the bus?",
-    answer: "Children travelling by school transport are supervised according to the school’s transport and safety procedures. The driver is responsible for safe driving, and an assigned attendant/support staff member supervises the children during the journey."
+    answer: "Children travelling by school transport are supervised according to the school’s transport and safety procedures. The driver is responsible for safe driving and an assigned attendant/support staff member supervises the children during the journey."
   },
   {
     question: "How do you communicate with parents about the child’s progress?",
-    answer: "Parents are regularly updated through our school communication app (AHWS 360 app), PTMs, and teacher interactions. We believe that the school and parents should work as a team."
+    answer: "Parents are regularly updated through our school communication app (AHWS 360 app), PTMs and teacher interactions. We believe that the school and parents should work as a team."
   },
   {
     question: "How frequently are PTMs conducted?",
-    answer: "PTMs are conducted periodically to discuss the child’s academic progress, participation, behaviour, and overall development."
+    answer: "PTMs are conducted periodically to discuss the child’s academic progress, participation, behaviour and overall development."
   },
   {
     question: "How can parents communicate with teachers?",

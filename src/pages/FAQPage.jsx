@@ -16,7 +16,7 @@ export default function FAQPage() {
             <h2 className="section-title">Parents' Most Asked Questions</h2>
             <div className="divider-line" />
             <p className="faq-intro">
-              We understand that choosing the right school is a significant decision. Here are answers to the most common questions from parents about admissions, curriculum, safety, fees, and school life at Academic Heights World School.
+              We understand that choosing the right school is a significant decision. Here are answers to the most common questions from parents about admissions, curriculum, safety, fees and school life at Academic Heights World School.
             </p>
             <FAQ />
             <div className="faq-cta-box">

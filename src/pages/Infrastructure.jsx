@@ -21,7 +21,7 @@ export default function Infrastructure() {
             <p className="virtual-tour-desc">
               We are actively developing an immersive, ultra-high-definition 360° virtual campus tour of Academic Heights World School. 
               Soon, parents and students will be able to take a self-guided walkthrough through our smart classrooms, science and AI innovation laboratories, 
-              library, basketball arena, and green eco-campus from the comfort of their home on any mobile, desktop, or VR headset.
+              library, basketball arena and green eco-campus from the comfort of their home on any mobile, desktop, or VR headset.
             </p>
             <div className="virtual-tour-highlights">
               <div className="vt-highlight-item">
@@ -58,7 +58,7 @@ export default function Infrastructure() {
           <div className="section-header">
             <h2 className="section-title">Library &amp; Resource Centre</h2>
             <div className="divider-line" />
-            <p className="section-subtitle">A Hub of Knowledge, Quiet Study, and Intellectual Discovery</p>
+            <p className="section-subtitle">A Hub of Knowledge, Quiet Study and Intellectual Discovery</p>
           </div>
           <div className="library-content">
             <div className="library-text">
@@ -129,7 +129,7 @@ export default function Infrastructure() {
               <div className="lab-card-content">
                 <div className="lab-icon">🔬</div>
                 <h3>Science Lab</h3>
-                <p>Fully equipped, highly safe and well-ventilated laboratory with comprehensive chemical stocks, microscope stations, and modern apparatus.</p>
+                <p>Fully equipped, highly safe and well-ventilated laboratory with comprehensive chemical stocks, microscope stations and modern apparatus.</p>
               </div>
             </div>
             <div className="lab-card fadeInUp delay-1">
@@ -137,7 +137,7 @@ export default function Infrastructure() {
               <div className="lab-card-content">
                 <div className="lab-icon">💻</div>
                 <h3>Computer Lab</h3>
-                <p>High-speed internet workstations with the latest software for coding, digital literacy, and IT education.</p>
+                <p>High-speed internet workstations with the latest software for coding, digital literacy and IT education.</p>
               </div>
             </div>
             <div className="lab-card fadeInUp delay-2">
@@ -150,7 +150,7 @@ export default function Infrastructure() {
               <div className="lab-card-content">
                 <div className="lab-icon">🤖</div>
                 <h3>Robotics &amp; AI Innovation Lab</h3>
-                <p>An immersive setting equipped with robotic kits, sensors, and microcontrollers empowering students to master STEM &amp; coding.</p>
+                <p>An immersive setting equipped with robotic kits, sensors and microcontrollers empowering students to master STEM &amp; coding.</p>
               </div>
             </div>
           </div>
@@ -163,9 +163,9 @@ export default function Infrastructure() {
           <div className="section-header">
             <h2 className="section-title">Sports &amp; Athletics Facilities</h2>
             <div className="divider-line" />
-            <p className="section-subtitle">Fostering physical fitness, stamina, teamwork, and sportsmanship.</p>
+            <p className="section-subtitle">Fostering physical fitness, stamina, teamwork and sportsmanship.</p>
           </div>
-          <p className="sports-text">Our campus boasts world-class outdoor and indoor sports facilities, including basketball courts, cricket nets, track &amp; field, and indoor sports arenas.</p>
+          <p className="sports-text">Our campus boasts world-class outdoor and indoor sports facilities, including basketball courts, cricket nets, track &amp; field and indoor sports arenas.</p>
           <div className="sports-masonry">
             <div className="sports-img-wrap img-1">
               <img 
@@ -214,7 +214,7 @@ export default function Infrastructure() {
               />
               <div className="amenity-content">
                 <h3>🌳 Lush Green Eco-Campus</h3>
-                <p>Spacious, eco-friendly green grounds providing a clean, inspiring environment for play, learning, and outdoor activities.</p>
+                <p>Spacious, eco-friendly green grounds providing a clean, inspiring environment for play, learning and outdoor activities.</p>
               </div>
             </div>
             <div className="amenity-card fadeInUp delay-1">
@@ -233,7 +233,7 @@ export default function Infrastructure() {
               <img src="./WEBSITE GALLERY/other images/First-Aid education.jpeg" alt="First Aid & Safety" className="amenity-card-img" />
               <div className="amenity-content">
                 <h3>🏥 Health &amp; Safety First</h3>
-                <p>Comprehensive first-aid education, a fully equipped medical room, and active safety protocols for student well-being.</p>
+                <p>Comprehensive first-aid education, a fully equipped medical room and active safety protocols for student well-being.</p>
               </div>
             </div>
           </div>

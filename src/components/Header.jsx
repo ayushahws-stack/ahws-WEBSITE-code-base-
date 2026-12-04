@@ -97,7 +97,7 @@ const navItems = [
         to: '/beyond-curriculum',
         children: [
           { label: 'SPROUT PILLARS', to: '/beyond-curriculum#sprout-pillars' },
-          { label: 'SPECIAL PROGRAMS', to: '/beyond-curriculum#programs' },
+          { label: 'SPECIAL PROGRAMMES', to: '/beyond-curriculum#programs' },
           { label: 'SPORTS', to: '/beyond-curriculum#sports' },
         ]
       },

@@ -428,7 +428,7 @@ const achievers = [
   { id: 6, name: 'Sneha Reddy', initials: 'SR', achievement: '100% Score – Mathematics Board Exam', category: 'Academic', class: 'Class X – 2025', color: '#1f618d' },
   { id: 7, name: 'Kabir Das', initials: 'KD', achievement: 'Winner – State Robotics Challenge', category: 'Co-Curricular', class: 'Class VIII – 2025', color: '#117864' },
   { id: 8, name: 'Meera Joshi', initials: 'MJ', achievement: 'Silver Medal – National Swimming Championship', category: 'Sports', class: 'Class IX – 2025', color: '#a04000' },
-  { id: 9, name: 'Aditya Kumar', initials: 'AK', achievement: 'Gold Medal – International Math Olympiad', category: 'Academic', class: 'Class XI – 2024', color: '#2e4053' },
+  { id: 9, name: 'Aditya Kumar', initials: 'AK', achievement: 'Gold Medal – International Maths Olympiad', category: 'Academic', class: 'Class XI – 2024', color: '#2e4053' },
   { id: 10, name: 'Ishita Verma', initials: 'IV', achievement: '1st Prize – All India Art Competition', category: 'Co-Curricular', class: 'Class VII – 2025', color: '#7d3c98' },
 ]
 

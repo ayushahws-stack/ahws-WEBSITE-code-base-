@@ -21,28 +21,28 @@ export default function Blog() {
       id: 2,
       title: 'Integrating Technology & AI in Modern Classrooms', 
       category: 'Technology & AI',
-      excerpt: 'A look into how smart classrooms, interactive 3D panels, and robotics labs enhance learning retention and engagement among young minds.', 
+      excerpt: 'A look into how smart classrooms, interactive 3D panels and robotics labs enhance learning retention and engagement among young minds.', 
       img: './images/new%20AHWS%20Website%20Photos/Home/Students%20working%20in%20Robotics%20&%20AI%20Lab/AI.jpeg' 
     },
     { 
       id: 3,
       title: 'Extracurricular Activities: Shaping Well-Rounded Personalities', 
       category: 'Student Life',
-      excerpt: 'Why sports, performing arts, and music are just as crucial as mathematics and science in early child development.', 
+      excerpt: 'Why sports, performing arts and music are just as crucial as mathematics and science in early child development.', 
       img: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/CAM%20%201%201935T01.JPG' 
     },
     { 
       id: 4,
       title: 'Fostering Entrepreneurial Leadership with Decode Startup', 
       category: 'Academics & Pedagogy',
-      excerpt: 'How our signature Decode Startup program teaches young learners business modeling, pitch presentations, and innovative problem solving.', 
+      excerpt: 'How our signature Decode Startup programme teaches young learners business modelling, pitch presentations and innovative problem solving.', 
       img: './WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg' 
     },
     { 
       id: 5,
       title: 'Nurturing Physical Fitness & Team Spirit Through Sports', 
       category: 'Sports & Fitness',
-      excerpt: 'From basketball arenas to taekwondo and cricket, explore how sports build resilience, stamina, and lifelong sportsmanship.', 
+      excerpt: 'From basketball arenas to taekwondo and cricket, explore how sports build resilience, stamina and lifelong sportsmanship.', 
       img: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM%20%201%201696T01.JPG' 
     },
     { 
@@ -54,9 +54,9 @@ export default function Blog() {
     },
     { 
       id: 7,
-      title: 'Overcoming Stage Fear Through Theater & Expression', 
+      title: 'Overcoming Stage Fear Through Theatre & Expression', 
       category: 'Student Life',
-      excerpt: 'How stage exposure and character portrayal help children build empathy, expressiveness, and unshakeable self-confidence.', 
+      excerpt: 'How stage exposure and character portrayal help children build empathy, expressiveness and unshakeable self-confidence.', 
       img: './WEBSITE GALLERY/other images/kids Dance .jpg' 
     }
   ]

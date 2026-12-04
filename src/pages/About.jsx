@@ -62,8 +62,8 @@ export default function About() {
       name: "Rachna Anand",
       role: "Principal",
       image: "./images/Ms Rachna Anand.png",
-      quote: "At AHWS, our purpose is to nurture learners who are academically grounded, curious, and confident in an ever-changing world.",
-      focus: "Nurturing values of integrity, curiosity, and empathy to foster holistic growth."
+      quote: "At AHWS, our purpose is to nurture learners who are academically grounded, curious and confident in an ever-changing world.",
+      focus: "Nurturing values of integrity, curiosity and empathy to foster holistic growth."
     },
     {
       name: "Harish Nagpal",
@@ -138,9 +138,9 @@ export default function About() {
           <div className="journey-grid">
             <div className="journey-text">
               <p>Academic Heights World School takes pride in upholding the tradition of <strong>Bachpan Play School</strong> and <strong>Academic Heights World School (AHWS)</strong> — both of which have carved a distinguished name in the arena of education throughout India. AHWS was established in 2009 and marked the beginning of a remarkable institution where time-honoured legacy gracefully evolved to align with the demands of the 21st century.</p>
-              <p>AHWS is a proud member of the <strong>120+ school Academic Heights Chain</strong> across India. We believe education is vital to creating all-round personalities who serve society in the coming years. We put strong emphasis on developing students' curiosity, reasoning skills, communication, and leadership abilities — fostering creative thinking where learners interact and discover through hands-on experiences.</p>
-              <p>Technology plays a vital role in our school. Through modern teaching techniques, forward-thinking curriculum, and leading technology, we equip our students with the necessary skills for today's fast-changing world. Our methodology encompasses <strong>holistic development</strong> — intellectually, emotionally, socially, and physically — shaping compassionate and well-adjusted individuals alongside academic excellence.</p>
-              <p>Our goal is to prepare students for the demands of tomorrow. As part of a unified brand family incorporating Bachpan Play School, Academic Heights World School, and <strong>Rishihood University</strong>, we offer a seamless educational pathway from Playgroup all the way to Higher Education, ensuring continuous, guided growth for every learner.</p>
+              <p>AHWS is a proud member of the <strong>120+ school Academic Heights Chain</strong> across India. We believe education is vital to creating all-round personalities who serve society in the coming years. We put strong emphasis on developing students' curiosity, reasoning skills, communication and leadership abilities — fostering creative thinking where learners interact and discover through hands-on experiences.</p>
+              <p>Technology plays a vital role in our school. Through modern teaching techniques, forward-thinking curriculum and leading technology, we equip our students with the necessary skills for today's fast-changing world. Our methodology encompasses <strong>holistic development</strong> — intellectually, emotionally, socially and physically — shaping compassionate and well-adjusted individuals alongside academic excellence.</p>
+              <p>Our goal is to prepare students for the demands of tomorrow. As part of a unified brand family incorporating Bachpan Play School, Academic Heights World School and <strong>Rishihood University</strong>, we offer a seamless educational pathway from Playgroup all the way to Higher Education, ensuring continuous, guided growth for every learner.</p>
             </div>
             <div className="journey-images-wrap">
               <div className="journey-image">
@@ -173,30 +173,30 @@ export default function About() {
               { 
                 icon: '🤖', 
                 title: 'Future-Ready Tech', 
-                desc: 'Smart classrooms, X-Wall, Speak-O-Pen, AI Labs, and Robotics integration woven into the daily curriculum for every student.',
+                desc: 'Smart classrooms, X-Wall, Speak-O-Pen, AI Labs and Robotics integration woven into the daily curriculum for every student.',
                 bgGradient: 'linear-gradient(135deg, #0d47a1 0%, #1565c0 100%)',
                 points: ['AI & Robotics Integration', 'X-Wall Interactive Learning Wall', 'Speak-O-Pen Smart Pronunciation', 'Smart Classrooms with 3D Tech']
               },
               { 
                 icon: '🎭', 
                 title: 'Performing Arts', 
-                desc: 'Theater, Dance, Music & Art programs with professional teachers, external competitions, and stage exposure from an early age.',
+                desc: 'Theatre, Dance, Music & Art programmes with professional teachers, external competitions and stage exposure from an early age.',
                 bgGradient: 'linear-gradient(135deg, #4a148c 0%, #6a1b9a 100%)',
-                points: ['Theater & Stage Performance', 'Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Sculpture Studios']
+                points: ['Theatre & Stage Performance', 'Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Sculpture Studios']
               },
               { 
                 icon: '🏋️', 
                 title: '9-Sport Portfolio', 
-                desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo, and Chess — for all-round athletic excellence.',
+                desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo and Chess — for all-round athletic excellence.',
                 bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
                 points: ['Pickleball & Tennis Courts', 'Outdoor Basketball & Football', 'Cricket Nets & Volleyball', 'Taekwondo & Strategic Chess']
               },
               { 
                 icon: '🧠', 
                 title: 'Counselling Support', 
-                desc: 'In-house counsellor Dr. Rashmi Bajaj Singh (28+ yrs exp) provides individual, group, and parent enrichment sessions year-round.',
+                desc: 'In-house counsellor Dr. Rashmi Bajaj Singh (28+ yrs exp) provides individual, group and parent enrichment sessions year-round.',
                 bgGradient: 'linear-gradient(135deg, #e65100 0%, #f57c00 100%)',
-                points: ['28+ Yrs Experienced In-House Counsellor', 'Individual & Group Student Sessions', 'Parent Enrichment Workshops', 'Behavioral & Emotional Guidance']
+                points: ['28+ Yrs Experienced In-House Counsellor', 'Individual & Group Student Sessions', 'Parent Enrichment Workshops', 'Behavioural & Emotional Guidance']
               },
               { 
                 icon: '🚀', 
@@ -222,11 +222,11 @@ export default function About() {
               <h2 className="section-title" style={{ textAlign: 'left' }}>360° Mobile App</h2>
               <div className="divider-line" style={{ margin: '12px 0 24px' }} />
               <p className="app360-desc">
-                360 app was introduced to revolutionize children's education, enabling flexible study, anytime. It empowers parents to monitor their child's progress through teacher reports, for a holistic learning experience.
+                360 app was introduced to revolutionise children's education, enabling flexible study, anytime. It empowers parents to monitor their child's progress through teacher reports, for a holistic learning experience.
               </p>
               <h4 className="app360-subheading">AN ALL-IN-ONE SYSTEM FOR YOUR SCHOOL</h4>
               <p className="app360-desc">
-                The Bachpan AHWS 360 Support App is a fully encompassing automation solution designed to meet the specific needs of our students, parents, educators, and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
+                The Bachpan AHWS 360 Support App is a fully encompassing automation solution designed to meet the specific needs of our students, parents, educators and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
               </p>
               <ul className="app360-features">
                 <li>✓ <span>Role-Defined Login Portal</span></li>
@@ -236,7 +236,7 @@ export default function About() {
                 <li>✓ <span>24×7 Data Availability &amp; Security</span></li>
                 <li>✓ <span>Live Classroom Experience</span></li>
                 <li>✓ <span>Accessible Digital Content at your Fingertips</span></li>
-                <li>✓ <span>Well Structured Programs &amp; Events</span></li>
+                <li>✓ <span>Well-Structured Programmes &amp; Events</span></li>
                 <li>✓ <span>Convenient Online Fee Payment</span></li>
               </ul>
               <p className="app360-cta-text">EXPERIENCE THE COMPLETE 360° IMMERSION NOW!</p>
@@ -300,7 +300,7 @@ export default function About() {
           <h2 className="section-title">Counselling & Parent Support</h2>
           <div className="divider-line" />
           <p className="counselling-intro">
-            In today's fast-paced world, the need for counselling and emotional support for children is growing significantly. Increased stress, academic pressure, peer influence, and digital exposure can affect a child's confidence, emotional health, and overall development. At AHWS, we believe a child's life is a triangle — with the child at the centre, the parents on one side, the school on the other, and family values as the base.
+            In today's fast-paced world, the need for counselling and emotional support for children is growing significantly. Increased stress, academic pressure, peer influence and digital exposure can affect a child's confidence, emotional health and overall development. At AHWS, we believe a child's life is a triangle — with the child at the centre, the parents on one side, the school on the other and family values as the base.
           </p>
           <div className="counselling-grid">
             <div className="counselling-profile-card">
@@ -316,7 +316,7 @@ export default function About() {
               <h3>Dr. Rashmi Bajaj Singh</h3>
               <p className="counsellor-title">School Counsellor & Parental Coach</p>
               <p className="counsellor-exp">📅 28+ Years of Experience in Education & Guidance</p>
-              <p className="counsellor-bio">A dedicated Counsellor and Parental Coach supporting our learners' emotional and holistic development. Dr. Singh provides individual and group counselling sessions, storytelling activities, and life-skill programs.</p>
+              <p className="counsellor-bio">A dedicated Counsellor and Parental Coach supporting our learners' emotional and holistic development. Dr. Singh provides individual and group counselling sessions, storytelling activities and life-skill programmes.</p>
             </div>
             <div className="counselling-services">
               <div className="counselling-services-col">
@@ -324,7 +324,7 @@ export default function About() {
                 <ul>
                   <li>✓ Understand and positively express their feelings</li>
                   <li>✓ Build empathy and emotional resilience</li>
-                  <li>✓ Manage stress, anger, and behaviour challenges</li>
+                  <li>✓ Manage stress, anger and behaviour challenges</li>
                   <li>✓ Boost confidence and foster healthy relationships</li>
                   <li>✓ Storytelling and life-skill activities</li>
                 </ul>
@@ -350,7 +350,7 @@ export default function About() {
                   📥 Download Form
                 </a>
               </div>
-              <p className="counselling-tagline">Let's build together emotionally strong, confident, and happy children & families.</p>
+              <p className="counselling-tagline">Let's build together emotionally strong, confident and happy children & families.</p>
             </div>
           </div>
         </div>

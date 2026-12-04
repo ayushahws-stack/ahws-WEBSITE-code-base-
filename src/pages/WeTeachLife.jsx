@@ -41,7 +41,7 @@ const sections = [
     accent: '#FFC700',
     image: './images/new%20AHWS%20Website%20Photos/We%20Teach%20Life/Parent%20and%20child%20interacting%20happily%20at%20school/WhatsApp%20Image%202026-07-18%20at%2011.01.05%20AM%20(2).jpeg',
     fallback: './WEBSITE GALLERY/RWA Health Check-up Camp (28-09-2025)/WhatsApp Image 2025-09-28 at 1.50.55 PM.jpeg',
-    body: `We know that parents are a child's first and most important teachers. Your hopes for your child, the values you want them to carry and the future you imagine for them all matter to us. We do not try to take your place. We work alongside you, as trusted partners who can support your child's learning and growth.\n\nWe value your thoughts, we listen to your concerns and we welcome your involvement in your child's education. We believe children benefit most when families and schools work as partners. When you choose Academic Heights World School, you place an important trust in us, and we take that trust seriously. Your hopes for your child become part of what we work towards every day.`,
+    body: `We know that parents are a child's first and most important teachers. Your hopes for your child, the values you want them to carry and the future you imagine for them all matter to us. We do not try to take your place. We work alongside you, as trusted partners who can support your child's learning and growth.\n\nWe value your thoughts, we listen to your concerns and we welcome your involvement in your child's education. We believe children benefit most when families and schools work as partners. When you choose Academic Heights World School, you place an important trust in us and we take that trust seriously. Your hopes for your child become part of what we work towards every day.`,
   },
   {
     id: 'educators',
@@ -87,7 +87,7 @@ const sections = [
     accent: '#002147',
     image: './images/new%20AHWS%20Website%20Photos/We%20Teach%20Life/Students%20planting%20trees%20or%20in%20the%20green%20campus/20250724_085658.jpg',
     fallback: './images/Green campus.png',
-    body: `Children learn best when they feel safe, comfortable and inspired by the space around them. At Academic Heights World School, our environment is designed to encourage curiosity, creativity and a sense of discovery. Our classrooms are airy and welcoming, our green spaces give children room to breathe, and every part of the campus is planned with their experience in mind.\n\nA thoughtful learning environment can help children feel calmer, stay focused and enjoy their time at school. We take pride in keeping our spaces clean, comfortable and well equipped for learning, while also giving students opportunities to spend time outdoors and connect with nature. We want every child to walk into school each day feeling that they are in a place where they can learn and belong.`,
+    body: `Children learn best when they feel safe, comfortable and inspired by the space around them. At Academic Heights World School, our environment is designed to encourage curiosity, creativity and a sense of discovery. Our classrooms are airy and welcoming, our green spaces give children room to breathe and every part of the campus is planned with their experience in mind.\n\nA thoughtful learning environment can help children feel calmer, stay focused and enjoy their time at school. We take pride in keeping our spaces clean, comfortable and well equipped for learning, while also giving students opportunities to spend time outdoors and connect with nature. We want every child to walk into school each day feeling that they are in a place where they can learn and belong.`,
   },
   {
     id: 'skills',
@@ -143,7 +143,7 @@ const sections = [
         <path d="M12 21l-1.5-1.35C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.5 11.15L12 21z" stroke="#002147" strokeWidth="1.8" fill="#fff0f0"/>
       </svg>
     ),
-    quote: 'In ordinary life, we hardly realize that we receive a great deal more than we give, and that it is only with gratitude that life becomes rich.',
+    quote: 'In ordinary life, we hardly realise that we receive a great deal more than we give and that it is only with gratitude that life becomes rich.',
     quoteBy: 'Dietrich Bonhoeffer',
     accent: '#002147',
     image: './WEBSITE GALLERY/Sports Day (17-02-2026)/IMG_20260217_101527.jpeg',

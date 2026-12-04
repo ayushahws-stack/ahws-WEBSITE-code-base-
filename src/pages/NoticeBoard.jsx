@@ -20,12 +20,12 @@ export default function NoticeBoard() {
   ].map(notice => ({ ...notice, isNew: isRecent(notice.day, notice.month) }));
 
   const upcomingEvents = [
-    { date: 'August 15, 2026', name: 'Independence Day Celebration', desc: 'Flag hoisting ceremony followed by cultural performances, patriotic songs, and a special address by the chief guest.', venue: '📍 School Main Ground' },
-    { date: 'September 5, 2026', name: "Teacher's Day Celebration", desc: 'Students honour their teachers with heartfelt performances, skits, and a special assembly dedicated to educators.', venue: '📍 School Auditorium' },
-    { date: 'October 10, 2026', name: 'Annual Sports Day', desc: 'A day of athletic excellence featuring track & field events, inter-house competitions, and march past.', venue: '📍 Sports Complex' },
+    { date: 'August 15, 2026', name: 'Independence Day Celebration', desc: 'Flag hoisting ceremony followed by cultural performances, patriotic songs and a special address by the chief guest.', venue: '📍 School Main Ground' },
+    { date: 'September 5, 2026', name: "Teacher's Day Celebration", desc: 'Students honour their teachers with heartfelt performances, skits and a special assembly dedicated to educators.', venue: '📍 School Auditorium' },
+    { date: 'October 10, 2026', name: 'Annual Sports Day', desc: 'A day of athletic excellence featuring track & field events, inter-house competitions and march past.', venue: '📍 Sports Complex' },
     { date: 'November 8, 2026', name: 'Science Exhibition', desc: 'Students showcase innovative science projects and working models across all disciplines.', venue: '📍 Science Block' },
-    { date: 'December 18, 2026', name: 'Annual Day Function', desc: 'Grand cultural extravaganza featuring dance, drama, music performances, and prize distribution ceremony.', venue: '📍 School Auditorium' },
-    { date: 'December 24, 2026', name: 'Winter Carnival', desc: 'A fun-filled carnival with food stalls, games, art exhibitions, and a special Secret Santa activity.', venue: '📍 School Campus' },
+    { date: 'December 18, 2026', name: 'Annual Day Function', desc: 'Grand cultural extravaganza featuring dance, drama, music performances and prize distribution ceremony.', venue: '📍 School Auditorium' },
+    { date: 'December 24, 2026', name: 'Winter Carnival', desc: 'A fun-filled carnival with food stalls, games, art exhibitions and a special Secret Santa activity.', venue: '📍 School Campus' },
   ]
 
   const circulars = [

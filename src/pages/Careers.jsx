@@ -24,7 +24,7 @@ export default function Careers() {
             <div className="divider-line"></div>
             <p>
               At Academic Heights World School, we believe that exceptional educators are the heart of a great school. 
-              We are constantly looking for passionate, innovative, and dedicated professionals to join our community.
+              We are constantly looking for passionate, innovative and dedicated professionals to join our community.
             </p>
           </div>
         </div>
@@ -38,17 +38,17 @@ export default function Careers() {
             <div className="culture-card">
               <div className="culture-icon">🧘</div>
               <h4>Mindfulness &amp; Wellness</h4>
-              <p>School life can be demanding, which is why we actively prioritize our team’s mental and emotional health with regular breathing exercises and mindfulness sessions on campus to unwind and recharge.</p>
+              <p>School life can be demanding, which is why we actively prioritise our team’s mental and emotional health with regular breathing exercises and mindfulness sessions on campus to unwind and recharge.</p>
             </div>
             <div className="culture-card">
               <div className="culture-icon">💻</div>
               <h4>Tech Training Without Headaches</h4>
-              <p>We use advanced daily classroom technologies (Bright Class, 360 App, PRI Smart, and X-Wall). We provide structured, hands-on, casual training sessions to ensure all staff are fully confident and comfortable without tech-induced stress.</p>
+              <p>We use advanced daily classroom technologies (Bright Class, 360 App, PRI Smart and X-Wall). We provide structured, hands-on, casual training sessions to ensure all staff are fully confident and comfortable without tech-induced stress.</p>
             </div>
             <div className="culture-card">
               <div className="culture-icon">✨</div>
               <h4>Holistic Skill Enrichment</h4>
-              <p>We host non-standard training workshops covering AI tools, public speaking, grooming, makeup tutorials, and key life skills. We build a supportive environment for teachers to grow as individuals, not just employees.</p>
+              <p>We host non-standard training workshops covering AI tools, public speaking, grooming, makeup tutorials and key life skills. We build a supportive environment for teachers to grow as individuals, not just employees.</p>
             </div>
           </div>
         </div>

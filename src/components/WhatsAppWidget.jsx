@@ -2,7 +2,7 @@ import './WhatsAppWidget.css';
 
 export default function WhatsAppWidget() {
   const phoneNumber = "918860455000";
-  const message = "Hello Academic Heights World School, I would like to inquire about admission for my child.";
+  const message = "Hello Academic Heights World School, I would like to enquire about admission for my child.";
   
   const encodedMessage = encodeURIComponent(message);
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;

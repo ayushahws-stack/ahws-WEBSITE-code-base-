@@ -25,7 +25,7 @@ export default function FloatingEnquiry() {
     const phone = formData.get('phone')
     const studentClass = formData.get('studentClass')
 
-    let msg = `Hello Academic Heights World School, I would like to inquire about admission for my child.\n\n*Enquiry Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nClass: ${studentClass}`
+    let msg = `Hello Academic Heights World School, I would like to enquire about admission for my child.\n\n*Enquiry Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nClass: ${studentClass}`
 
     const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`
     window.open(whatsappUrl, '_blank')

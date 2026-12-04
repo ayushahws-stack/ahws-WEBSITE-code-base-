@@ -31,8 +31,8 @@ export default function Admission() {
   }
 
     const steps = [
-    { num: '01', title: 'Online Inquiry', desc: 'Fill the online inquiry form on our website to begin the admission journey at AHWS.', link: '#enquiry-form', linkText: 'Fill Enquiry Form' },
-    { num: '02', title: 'Campus Visit', desc: 'Experience our campus, facilities, and vibrant learning environment firsthand.', link: '/#/gallery', linkText: 'Explore Campus' },
+    { num: '01', title: 'Online Enquiry', desc: 'Fill the online enquiry form on our website to begin the admission journey at AHWS.', link: '#enquiry-form', linkText: 'Fill Enquiry Form' },
+    { num: '02', title: 'Campus Visit', desc: 'Experience our campus, facilities and vibrant learning environment firsthand.', link: '/#/gallery', linkText: 'Explore Campus' },
     { 
       num: '03', 
       title: 'Application', 
@@ -44,7 +44,7 @@ export default function Admission() {
     },
     { num: '04', title: 'Interactive Session', desc: 'Connect with parents in an interactive session to understand your child better.' },
     { num: '05', title: 'Decision', desc: 'We will promptly communicate our decision via email or phone.' },
-    { num: '06', title: 'Enrollment', desc: 'Confirm acceptance and complete enrollment to secure your child\'s place at AHWS.' },
+    { num: '06', title: 'Enrolment', desc: 'Confirm acceptance and complete enrolment to secure your child\'s place at AHWS.' },
   ]
 
   return (
@@ -279,7 +279,7 @@ export default function Admission() {
             <h2 className="section-title">🎥 Age Criteria Explained by Principal Ma'am</h2>
             <div className="divider-line" />
             <p className="process-intro" style={{ textAlign: 'center', maxWidth: '800px', margin: '0 auto 36px' }}>
-              Watch <strong>Ms. Rachna Anand</strong> (Principal, AHWS) explain the age criteria, class eligibility guidelines, and admission rules for the academic session.
+              Watch <strong>Ms. Rachna Anand</strong> (Principal, AHWS) explain the age criteria, class eligibility guidelines and admission rules for the academic session.
             </p>
 
             <div style={{ textAlign: 'center', marginBottom: '36px' }}>
@@ -335,7 +335,7 @@ export default function Admission() {
           <p className="process-intro">
             We are deeply honoured that you are considering AHWS as the best CBSE school in Delhi for your child's education.
             Our admission process is designed to identify students who align with our values, contribute to fostering a diverse
-            and inclusive community, and possess a strong enthusiasm for learning.
+            and inclusive community and possess a strong enthusiasm for learning.
           </p>
           <div className="steps-grid">
             {steps.map((step, i) => (
@@ -448,7 +448,7 @@ export default function Admission() {
         isOpen={showPopup} 
         onClose={() => setShowPopup(false)}
         title="Application Received"
-        message="Thank you! We have successfully received your admission enquiry. A counselor will reach out to guide you through the next steps."
+        message="Thank you! We have successfully received your admission enquiry. A counsellor will reach out to guide you through the next steps."
         buttonText="Done"
       />
     </main>

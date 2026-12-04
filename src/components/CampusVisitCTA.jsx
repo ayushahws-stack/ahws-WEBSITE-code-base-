@@ -83,7 +83,7 @@ export default function CampusVisitCTA() {
         <div className="container cv-container">
           <div className="cv-content">
             <h2>Experience AHWS Firsthand</h2>
-            <p>Walk through our smart classrooms, science labs, and world-class sports arena. See where your child will learn, explore, and thrive.</p>
+            <p>Walk through our smart classrooms, science labs and world-class sports arena. See where your child will learn, explore and thrive.</p>
             <button className="btn-primary-cv" onClick={() => setShowModal(true)}>
               📅 Book a Campus Visit
             </button>

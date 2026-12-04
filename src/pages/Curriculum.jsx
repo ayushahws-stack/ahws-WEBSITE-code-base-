@@ -78,7 +78,7 @@ export default function Curriculum() {
       code: 'S-360 APP',
       icon: '📱',
       title: '360° Support App',
-      desc: 'Our 360° Support App is a user-friendly automation platform that streamlines all school needs for students, parents, teachers, and management.'
+      desc: 'Our 360° Support App is a user-friendly automation platform that streamlines all school needs for students, parents, teachers and management.'
     },
     {
       num: 5,
@@ -92,14 +92,14 @@ export default function Curriculum() {
       code: 'STAR',
       icon: '📋',
       title: 'Teacher Assistive Reckoner',
-      desc: 'STAR is an all-in-one guide for teachers, simplifying lesson planning, assessments, and curriculum alignment for efficient teaching.'
+      desc: 'STAR is an all-in-one guide for teachers, simplifying lesson planning, assessments and curriculum alignment for efficient teaching.'
     },
     {
       num: 7,
       code: 'STORE',
       icon: '🎒',
       title: 'Resource Essentials',
-      desc: 'STORE is a suite of teaching aids with customizable tools and interactive resources like puppets, masks, and concept cards to engage students effectively.'
+      desc: 'STORE is a suite of teaching aids with customisable tools and interactive resources like puppets, masks and concept cards to engage students effectively.'
     }
   ]
 
@@ -111,7 +111,7 @@ export default function Curriculum() {
       classes: '5 Years (Age 3-8)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Pre-primary%20students%20(Age%203-8)%20engaging%20in%20play/20260401_120414.jpg',
       fallback: './WEBSITE GALLERY/other images/Kids walking to school .png',
-      desc: 'Play-based & joyful learning. Focuses on holistic child development — building curiosity, motor skills, social habits, and foundational language & numeracy.',
+      desc: 'Play-based & joyful learning. Focuses on holistic child development — building curiosity, motor skills, social habits and foundational language & numeracy.',
     },
     {
       icon: '🔍',
@@ -119,7 +119,7 @@ export default function Curriculum() {
       classes: '3 Years (Age 8-11)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Primary%20students/IMG_8601.jpg',
       fallback: './WEBSITE GALLERY/other images/Kids walking to school .png',
-      desc: 'Discovery and Interactive Learning. Building a strong base in foundational literacy, numeracy, and cognitive skills through thematic and inquiry-based approaches.',
+      desc: 'Discovery and Interactive Learning. Building a strong base in foundational literacy, numeracy and cognitive skills through thematic and inquiry-based approaches.',
     },
     {
       icon: '🧪',
@@ -127,7 +127,7 @@ export default function Curriculum() {
       classes: '3 Years (Age 11-14)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Primary%20students/IMG_8602.jpg',
       fallback: './WEBSITE GALLERY/other images/science lab.jpeg',
-      desc: 'Learning by experience and analysis. Emphasis on conceptual understanding across Sciences, Mathematics, Social Studies, and Languages with project-based learning.',
+      desc: 'Learning by experience and analysis. Emphasis on conceptual understanding across Sciences, Mathematics, Social Studies and Languages with project-based learning.',
     },
     {
       icon: '🧠',
@@ -135,13 +135,13 @@ export default function Curriculum() {
       classes: '4 Years (Age 14-18)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Senior%20students%20(Age%2014-18)%20in%20a%20lab%20or%20studying/CAM%20%201%201899T01.JPG',
       fallback: './WEBSITE GALLERY/other images/science lab.jpeg',
-      desc: 'Multidisciplinary learning & Critical thinking. Rigorous preparation complemented by career counselling, competitive exam guidance, and specialized stream options.',
+      desc: 'Multidisciplinary learning & Critical thinking. Rigorous preparation complemented by career counselling, competitive exam guidance and specialised stream options.',
     },
   ]
 
   const pedagogyApproaches = [
-    { icon: '🤝', title: 'Thematic Approach (8 Themes)', desc: 'Eight unifying themes designed to help learners become sensitive, compassionate, confident, and globally responsible citizens.' },
-    { icon: '🎯', title: 'Project & Inquiry-Based Learning', desc: 'Encouraging exploration, discovery, and critical thinking through curiosity-driven projects and real-world problem solving.' },
+    { icon: '🤝', title: 'Thematic Approach (8 Themes)', desc: 'Eight unifying themes designed to help learners become sensitive, compassionate, confident and globally responsible citizens.' },
+    { icon: '🎯', title: 'Project & Inquiry-Based Learning', desc: 'Encouraging exploration, discovery and critical thinking through curiosity-driven projects and real-world problem solving.' },
     { icon: '🧩', title: 'Multiple Intelligences Framework', desc: 'Responding to different learning styles based on Howard Gardner\'s theory of Multiple Intelligences.' },
     { icon: '🎨', title: 'Art Integrated Education', desc: 'Combining visual arts, music, movement & drama to make academic concepts meaningful and memorable.' },
     { icon: '💻', title: 'Education 4.0 & Smart Tech', desc: 'Rethinking education for the 21st century with technology, digital interactive tools & experiential learning.' },
@@ -174,7 +174,7 @@ export default function Curriculum() {
           <h2 className="section-title">The SPROUT Curriculum</h2>
           <div className="divider-line" />
           <p className="acad-subtitle">
-            <strong>SPROUT is our exclusively in-house designed curriculum.</strong> Aligned with <strong>NEP-2020</strong>, <strong>NCF-2023</strong>, and the <strong>NIPUN Bharat Mission</strong>, our SPROUT curriculum holistically develops every learner 360° — integrating scholastic pedagogies, life skills, value education, critical thinking, and future-ready abilities into practical real-life experiences.
+            <strong>SPROUT is our exclusively in-house designed curriculum.</strong> Aligned with <strong>NEP-2020</strong>, <strong>NCF-2023</strong> and the <strong>NIPUN Bharat Mission</strong>, our SPROUT curriculum holistically develops every learner 360° — integrating scholastic pedagogies, life skills, value education, critical thinking and future-ready abilities into practical real-life experiences.
           </p>
 
           {/* 🌟 Visual Hallmark of Our SPROUT Curriculum (Arrow & Circle Rows) */}
@@ -226,7 +226,7 @@ export default function Curriculum() {
           <div ref={sproutLayersRef} className="sprout-layers-section" style={{ marginTop: '56px' }}>
             <div className="sprout-layers-header">
               <h3 className="sub-section-title">7 Layers Of SPROUT Curriculum</h3>
-              <p className="sub-section-desc">Designed for lasting impact — tap any card below to explore each layer's specialized learning tools and technology.</p>
+              <p className="sub-section-desc">Designed for lasting impact — tap any card below to explore each layer's specialised learning tools and technology.</p>
             </div>
 
             <div className="sprout-7layers-grid">
@@ -277,7 +277,7 @@ export default function Curriculum() {
               <span className="infographic-badge">Holistic Student Progression</span>
               <h3 className="infographic-title">Child Growth Through SPROUT</h3>
               <p style={{ color: 'var(--text-muted)', marginTop: '8px', fontSize: '0.98rem' }}>
-                Demonstrating how our children grow in intellect, creativity, social responsibility, and character through our integrated SPROUT curriculum.
+                Demonstrating how our children grow in intellect, creativity, social responsibility and character through our integrated SPROUT curriculum.
               </p>
             </div>
             <div className="infographic-img-wrap" style={{ background: '#ffffff', padding: '16px', borderRadius: '16px' }}>
@@ -307,9 +307,9 @@ export default function Curriculum() {
             {[
               { num: '01', title: 'LEARN', desc: 'Absorbing core concepts through engaging, developmentally appropriate foundational pedagogy.' },
               { num: '02', title: 'EXPLORE', desc: 'Investigating ideas deeply through project-based discovery and curiosity-driven inquiry.' },
-              { num: '03', title: 'CREATE', desc: 'Applying integrated knowledge to construct original thoughts, prototypes, and real-world solutions.' },
-              { num: '04', title: 'COLLABORATE', desc: 'Working dynamically alongside peers to develop teamwork, empathy, and social intelligence.' },
-              { num: '05', title: 'LEAD', desc: 'Taking initiative, communicating confidently, and owning personal educational milestones.' },
+              { num: '03', title: 'CREATE', desc: 'Applying integrated knowledge to construct original thoughts, prototypes and real-world solutions.' },
+              { num: '04', title: 'COLLABORATE', desc: 'Working dynamically alongside peers to develop teamwork, empathy and social intelligence.' },
+              { num: '05', title: 'LEAD', desc: 'Taking initiative, communicating confidently and owning personal educational milestones.' },
               { num: '06', title: 'THRIVE', desc: 'Achieving holistic academic success and building the resilience required for a dynamic future.' }
             ].map((item, idx) => (
               <div key={idx} className="learning-journey-card">

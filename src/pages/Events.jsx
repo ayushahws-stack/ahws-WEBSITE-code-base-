@@ -11,7 +11,7 @@ export default function Events() {
       img: './images/education_4_chronicle_2026.png',
       title: 'Embracing the Future with Education 4.0 – Academic Heights Chronicle',
       date: 'July 31, 2026',
-      desc: 'The Academic Heights Chronicle feature highlighting Education 4.0, STEM & AI Robotics labs, Early Childhood Development, Pickleball sports, and green sustainability at AHWS Pitampura.',
+      desc: 'The Academic Heights Chronicle feature highlighting Education 4.0, STEM & AI Robotics labs, Early Childhood Development, Pickleball sports and green sustainability at AHWS Pitampura.',
       objectPosition: 'center 15%',
       images: [
         './images/education_4_chronicle_2026.png'
@@ -21,7 +21,7 @@ export default function Events() {
       img: './images/times_of_india_nov_2025.jpeg',
       title: 'Times of India Feature – Learners Step Into a World of Creativity',
       date: 'November 22, 2025',
-      desc: 'Delhi Times featured AHWS Pitampura highlighting our 21st-century experiential learning, green campus initiatives, STEAM education, and leadership of Director Ms. Rosy Ahuja.',
+      desc: 'Delhi Times featured AHWS Pitampura highlighting our 21st-century experiential learning, green campus initiatives, STEAM education and leadership of Director Ms. Rosy Ahuja.',
       objectPosition: 'center 65%',
       images: [
         './images/times_of_india_nov_2025.jpeg'
@@ -31,7 +31,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/687A3097.jpeg',
       title: 'Jungan Fest 2026',
       date: 'January 17, 2026',
-      desc: 'A spectacular cultural fest celebrating Indian heritage, music, and traditions, with participation from students across all classes.',
+      desc: 'A spectacular cultural fest celebrating Indian heritage, music and traditions, with participation from students across all classes.',
       images: [
         './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/687A3097.jpeg',
         './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/3193ff19-f360-452b-a3eb-b062a47d4bfc.jpeg',
@@ -42,7 +42,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Sports%20Day%20(17-02-2026)/IMG_20260217_101527.jpeg',
       title: 'Sports Day – TEJAS 2026',
       date: 'February 17, 2026',
-      desc: 'A thrilling day of athletic competitions, inter-house rivalries, march past, and prize distribution celebrating sporting excellence.',
+      desc: 'A thrilling day of athletic competitions, inter-house rivalries, march past and prize distribution celebrating sporting excellence.',
       images: [
         './WEBSITE%20GALLERY/Sports%20Day%20(17-02-2026)/IMG_20260217_101527.jpeg',
         './WEBSITE%20GALLERY/Sports%20Day%20(17-02-2026)/IMG_20260217_114341.jpeg',
@@ -62,7 +62,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Lohri%20Celebration%20(13-01-2026)/WhatsApp%20Image%202026-01-13%20at%206.07.50%20PM%20(1).jpeg',
       title: 'Lohri Celebration',
       date: 'January 13, 2026',
-      desc: 'A joyful Lohri celebration with folk music, bonfire rituals, and traditional Punjabi performances by students and staff.',
+      desc: 'A joyful Lohri celebration with folk music, bonfire rituals and traditional Punjabi performances by students and staff.',
       images: [
         './WEBSITE%20GALLERY/Lohri%20Celebration%20(13-01-2026)/WhatsApp%20Image%202026-01-13%20at%206.07.50%20PM%20(1).jpeg',
         './WEBSITE%20GALLERY/Lohri%20Celebration%20(13-01-2026)/WhatsApp%20Image%202026-01-13%20at%206.07.50%20PM.jpeg',
@@ -84,7 +84,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_083911.jpeg',
       title: 'Gurupurab Celebration',
       date: 'November 4, 2025',
-      desc: 'A devotional assembly honouring the teachings of Guru Nanak Dev Ji, with hymns, speeches, and a langar organized by students.',
+      desc: 'A devotional assembly honouring the teachings of Guru Nanak Dev Ji, with hymns, speeches and a langar organised by students.',
       images: [
         './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_083911.jpeg',
         './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_084202.jpeg',
@@ -98,7 +98,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Solar%20Energy%20Powered%20School%20Award%202025/081e6c19-4d56-4f1d-9ccf-50dda8f3d28b.jpeg',
       title: 'Solar Energy Powered School Award 2025',
       date: 'November 20, 2025',
-      desc: 'AHWS was honored with the prestigious Solar Energy Powered School Award 2025 in recognition of our 100% eco-friendly green campus and sustainable solar energy initiatives.',
+      desc: 'AHWS was honoured with the prestigious Solar Energy Powered School Award 2025 in recognition of our 100% eco-friendly green campus and sustainable solar energy initiatives.',
       images: [
         './WEBSITE%20GALLERY/Solar%20Energy%20Powered%20School%20Award%202025/081e6c19-4d56-4f1d-9ccf-50dda8f3d28b.jpeg',
         './WEBSITE%20GALLERY/Solar%20Energy%20Powered%20School%20Award%202025/4043249e-44a8-4295-9870-7849253df924.jpeg',
@@ -129,7 +129,7 @@ export default function Events() {
     },
     {
       img: './WEBSITE%20GALLERY/Meet%20with%20Hon%E2%80%99ble%20Dy.%20CM%20Mr.%20Pravesh%20Verma%20Ji%20(11-09-2025)/WhatsApp%20Image%202025-09-11%20at%207.24.32%20PM%20(1).jpeg',
-      title: "Hon'ble Dy. CM Mr. Pravesh Verma Ji Meeting & Honor",
+      title: "Hon'ble Dy. CM Mr. Pravesh Verma Ji Meeting & Honour",
       date: 'September 11, 2025',
       desc: "School leadership met with Hon'ble Deputy CM Mr. Pravesh Verma Ji to present AHWS academic milestones and model school developments in Delhi.",
       images: [
@@ -139,7 +139,7 @@ export default function Events() {
     },
     {
       img: './WEBSITE%20GALLERY/Meet%20with%20Hon%E2%80%99ble%20Environment%20Minister%20Mr.%20Manjinder%20Singh%20Sirsa%20Ji%20(15-09-2025)/3839dfa7-7664-40db-ba31-2ecb4448e3c4.jpeg',
-      title: "Environment Minister Mr. Manjinder Singh Sirsa Ji Honor",
+      title: "Environment Minister Mr. Manjinder Singh Sirsa Ji Honour",
       date: 'September 15, 2025',
       desc: 'AHWS leadership met with Environment Minister Mr. Manjinder Singh Sirsa Ji to showcase our eco-friendly green initiatives and campus sustainability practices.',
       images: [
@@ -183,7 +183,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Kids%20Awards/Hanvika%20Dewan%20Creative.png',
       title: 'Hanvika Dewan',
       date: '2026',
-      desc: 'Won Top Honors in the Zonal English Declamation & Literary Excellence Competition 2026.',
+      desc: 'Won Top Honours in the Zonal English Declamation & Literary Excellence Competition 2026.',
       images: ['./WEBSITE%20GALLERY/Kids%20Awards/Hanvika%20Dewan%20Creative.png']
     },
     {
@@ -259,7 +259,7 @@ export default function Events() {
           <h2 className="section-title" id="awards">🏆 Awards &amp; Accolades</h2>
           <div className="divider-line" />
           <p className="acad-subtitle" style={{ textAlign: 'center', marginBottom: '40px' }}>
-            Recognized for academic brilliance, green sustainability, and educational excellence across Delhi NCR. Click any card to view event photo gallery.
+            Recognised for academic brilliance, green sustainability and educational excellence across Delhi NCR. Click any card to view event photo gallery.
           </p>
           <div className="highlights-grid">
             {awards.map((award, i) => (
@@ -302,7 +302,7 @@ export default function Events() {
           <h2 className="section-title" id="recent-news">📰 Recent News &amp; Event Highlights</h2>
           <div className="divider-line" />
           <p className="acad-subtitle" style={{ textAlign: 'center', marginBottom: '40px' }}>
-            Explore photos, stories, and cultural celebrations from recent school events at Academic Heights World School. Click any card to view event photo gallery.
+            Explore photos, stories and cultural celebrations from recent school events at Academic Heights World School. Click any card to view event photo gallery.
           </p>
           <div className="highlights-grid">
             {pastEvents.map((pe, i) => (

@@ -231,25 +231,25 @@ const dayTimeline = [
   {
     time: "02",
     title: "Blessings & Values",
-    desc: "The day begins spiritually by seeking blessings from Maa Saraswati to instill gratitude.",
+    desc: "The day begins spiritually by seeking blessings from Maa Saraswati to instil gratitude.",
     icon: "🙏"
   },
   {
     time: "03",
     title: "Fruit Break",
-    desc: "Prioritizing health and nutrition, children enjoy seasonal fruits to energize themselves.",
+    desc: "Prioritising health and nutrition, children enjoy seasonal fruits to energise themselves.",
     icon: "🍎"
   },
   {
     time: "04",
     title: "Circle Time",
-    desc: "A safe space for sharing thoughts, memories, and giggles, helping align their bodies and souls.",
+    desc: "A safe space for sharing thoughts, memories and giggles, helping align their bodies and souls.",
     icon: "💬"
   },
   {
     time: "05",
     title: "Concept Introduction",
-    desc: "Academics taught through hands-on MI tools, Interactive Panels, and our X-Wall.",
+    desc: "Academics taught through hands-on MI tools, Interactive Panels and our X-Wall.",
     icon: "💡"
   },
   {
@@ -261,7 +261,7 @@ const dayTimeline = [
   {
     time: "07",
     title: "Learning by Exploring",
-    desc: "Rotational activities like robotics, library, taekwondo, music, and yoga for holistic growth.",
+    desc: "Rotational activities like robotics, library, taekwondo, music and yoga for holistic growth.",
     icon: "🎨"
   },
   {
@@ -317,7 +317,7 @@ export default function Home() {
     {
       icon: '🌱',
       title: 'Learning Beyond the Textbook',
-      description: 'Experiential, inquiry-based learning through hands-on DIY kits, field trips, and real-world project discovery.',
+      description: 'Experiential, inquiry-based learning through hands-on DIY kits, field trips and real-world project discovery.',
       bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
       points: [
         'Hands-On DIY SILK Learning Kits',
@@ -329,10 +329,10 @@ export default function Home() {
     {
       icon: '💡',
       title: 'Competency & Skills Development',
-      description: 'Fostering 21st-century 4C skills — Critical Thinking, Creativity, Collaboration, and Communication.',
+      description: 'Fostering 21st-century 4C skills — Critical Thinking, Creativity, Collaboration and Communication.',
       bgGradient: 'linear-gradient(135deg, #b71c1c 0%, #c62828 100%)',
       points: [
-        'Decode Startup Entrepreneurship Program',
+        'Decode Startup Entrepreneurship Programme',
         'Kaushal Vikas Practical Skill Training',
         'WordsWorth Digital Language Lab',
         'Public Speaking & Leadership Workshops'
@@ -341,7 +341,7 @@ export default function Home() {
     {
       icon: '💻',
       title: 'Technology with Purpose',
-      description: 'Smart 3D classrooms, AI & Robotics innovation labs, and digital tools designed to deepen understanding.',
+      description: 'Smart 3D classrooms, AI & Robotics innovation labs and digital tools designed to deepen understanding.',
       bgGradient: 'linear-gradient(135deg, #1A237E 0%, #283593 100%)',
       points: [
         'Interactive 3D Smart Boards in Every Classroom',
@@ -353,7 +353,7 @@ export default function Home() {
     {
       icon: '🏆',
       title: 'Sports, Arts, Theatre & Well-being',
-      description: 'Comprehensive 9-sport portfolio, dedicated performing arts studios, and holistic physical wellness programmes.',
+      description: 'Comprehensive 9-sport portfolio, dedicated performing arts studios and holistic physical wellness programmes.',
       bgGradient: 'linear-gradient(135deg, #E65100 0%, #EF6C00 100%)',
       points: [
         'Pickleball, Cricket, Taekwondo & Athletics',
@@ -365,7 +365,7 @@ export default function Home() {
     {
       icon: '🤝',
       title: 'Personalised Guidance & Mentoring',
-      description: 'Dedicated student counselling, career guidance, and mentor-mentee support so every child thrives.',
+      description: 'Dedicated student counselling, career guidance and mentor-mentee support so every child thrives.',
       bgGradient: 'linear-gradient(135deg, #4a148c 0%, #7b1fa2 100%)',
       points: [
         'In-House Professional Child Counselling',
@@ -382,7 +382,7 @@ export default function Home() {
       icon: './images/gallery/other images/Sprout logo.png',
       title: 'SPROUT Curriculum',
       tagline: 'Our exclusive in-house curriculum aligned with NEP-2020',
-      desc: 'Our signature, in-house SPROUT curriculum integrates scholastic and co-scholastic pedagogies, life skills, value education, critical thinking, and future-ready abilities - aligned with NEP-2020, NCF-2023, and the NIPUN Bharat Mission.',
+      desc: 'Our signature, in-house SPROUT curriculum integrates scholastic and co-scholastic pedagogies, life skills, value education, critical thinking and future-ready abilities - aligned with NEP-2020, NCF-2023 and the NIPUN Bharat Mission.',
       hero: true,
     },
     {
@@ -412,7 +412,7 @@ export default function Home() {
       icon: './images/gallery/other images/360 app logo .png',
       title: '360° Mobile App',
       tagline: 'Complete Parent & School Automation',
-      desc: 'Fully encompassing automation solution with role-customized portals for parents, teachers, and students. Monitor daily progress, attendance, academic reports, and school communications in real-time.',
+      desc: 'Fully encompassing automation solution with role-customised portals for parents, teachers and students. Monitor daily progress, attendance, academic reports and school communications in real-time.',
       hero: true,
     },
     {
@@ -439,42 +439,42 @@ export default function Home() {
     { 
       title: 'Smart Classrooms', 
       icon: '💻', 
-      desc: 'Interactive digital boards, ergonomic seating, and 3D digital learning tools.',
+      desc: 'Interactive digital boards, ergonomic seating and 3D digital learning tools.',
       image: './images/pages/Home/Students using Smart Classrooms/IMG_8540.jpg',
       fallback: './images/gallery/other images/smart class room with 3D modes in the smart screen .jpeg'
     },
     { 
       title: 'Science Laboratories', 
       icon: '🔬', 
-      desc: 'Fully equipped Physics, Chemistry, Composite, and Biology labs with advanced safety features.',
+      desc: 'Fully equipped Physics, Chemistry, Composite and Biology labs with advanced safety features.',
       image: './images/pages/Home/Science Experiment/20251030_104810.jpg.jpeg',
       fallback: './images/gallery/other images/science lab.jpeg'
     },
     { 
       title: 'Robotics Lab', 
       icon: '🤖', 
-      desc: 'Hands-on robotics kits and coding tools for designing, building, and programming practical robots.',
+      desc: 'Hands-on robotics kits and coding tools for designing, building and programming practical robots.',
       image: './images/pages/Home/Students working in Robotics & AI Lab/AI.jpeg',
       fallback: './images/gallery/other images/robotics lab.jpeg'
     },
     { 
       title: 'Library', 
       icon: '📚', 
-      desc: 'A vast collection of academic books, journals, fiction, and digital resources.',
+      desc: 'A vast collection of academic books, journals, fiction and digital resources.',
       image: './images/pages/Home/Students reading in the Library/IMG-20260712-WA0217.jpg',
       fallback: './images/common/library 1.jpeg'
     },
     { 
       title: 'Sports', 
       icon: '🏅', 
-      desc: 'Pickleball court, outdoor basketball court, outdoor football field, and cricket nets.',
+      desc: 'Pickleball court, outdoor basketball court, outdoor football field and cricket nets.',
       image: './images/pages/Home/Sports/CAM  1 1696T01.JPG',
       fallback: './images/common/Basketball 1.jpeg'
     },
     { 
       title: 'Art & Music Studios', 
       icon: '🎨', 
-      desc: 'Dedicated spaces for painting, sculpture, classical music, and dance.',
+      desc: 'Dedicated spaces for painting, sculpture, classical music and dance.',
       image: './images/pages/Home/Students in Art & Music Studios/CAM  1 1935T01.JPG',
       fallback: './images/gallery/other images/kid making art.jpeg'
     },
@@ -489,7 +489,7 @@ export default function Home() {
       speaker: 'AHWS Parent Community',
       youtubeId: 'l4U246_1EXg',
       src: './images/pages/Home/Testimonials/20260324_095112 (1).mp4',
-      highlight: 'Warm atmosphere, personalized care, and foundational excellence.'
+      highlight: 'Warm atmosphere, personalised care and foundational excellence.'
     },
     {
       id: 2,
@@ -509,7 +509,7 @@ export default function Home() {
       speaker: 'AHWS Parent Feedback',
       youtubeId: 'Cl6OWcZ0phc',
       src: './images/pages/Home/Testimonials/20260324_095911.mp4',
-      highlight: 'Equal focus on academic rigor, sports, and arts development.'
+      highlight: 'Equal focus on academic rigour, sports and arts development.'
     },
     {
       id: 4,
@@ -519,7 +519,7 @@ export default function Home() {
       speaker: 'Early Childhood Parent',
       youtubeId: 'vCmW2C53S8s',
       src: './images/pages/Home/Testimonials/20260324_111900.mp4',
-      highlight: 'Safe campus environment, attentive teachers, and caring mentorship.'
+      highlight: 'Safe campus environment, attentive teachers and caring mentorship.'
     },
     {
       id: 5,
@@ -539,7 +539,7 @@ export default function Home() {
       speaker: 'AHWS Parent Community',
       youtubeId: 'RZt2xw9BJW0',
       src: './images/pages/Home/Testimonials/20260324_112451.mp4',
-      highlight: 'Inculcating core moral values, discipline, and compassionate outlook.'
+      highlight: 'Inculcating core moral values, discipline and compassionate outlook.'
     },
     {
       id: 7,
@@ -617,7 +617,7 @@ export default function Home() {
               Choosing the Right School is One of the Most Important Decisions
             </h1>
             <p className="hero-description">
-              At Academic Heights World School, we nurture curious, confident, and grounded learners through conceptual, experiential, and competency-based education.
+              At Academic Heights World School, we nurture curious, confident and grounded learners through conceptual, experiential and competency-based education.
             </p>
             <div className="hero-cta-group">
               <button 
@@ -661,14 +661,14 @@ export default function Home() {
                 <span className="pulse-dot" />
                 <strong>360° Virtual Tour</strong> — Coming Soon!
               </div>
-              <p>Experience an immersive digital walkthrough of our campus, smart classrooms, robotics labs, and athletic arena from home.</p>
+              <p>Experience an immersive digital walkthrough of our campus, smart classrooms, robotics labs and athletic arena from home.</p>
               <Link to="/facilities" className="infra-vt-link">Explore Facilities &amp; Virtual Tour →</Link>
             </div>
           </div>
           <p className="infra-intro">
             At Academic Heights World School, we believe that the right environment is crucial for effective learning.
             Our campus is thoughtfully designed to provide students with state-of-the-art facilities that cater to
-            academic, athletic, and artistic pursuits.
+            academic, athletic and artistic pursuits.
           </p>
           <div className="infra-grid">
             {infraItems.map((item, i) => (
@@ -715,7 +715,7 @@ export default function Home() {
           <div className="unified-visit-box">
             <h2 className="unified-visit-title">Experience AHWS Firsthand</h2>
             <p className="unified-visit-desc">
-              Walk through our smart classrooms, science labs, and world-class sports arena. See where your child will learn, explore, and thrive.
+              Walk through our smart classrooms, science labs and world-class sports arena. See where your child will learn, explore and thrive.
             </p>
             <button
               type="button"
@@ -732,17 +732,17 @@ export default function Home() {
             <div className="mv-card">
               <div className="mv-icon">🎯</div>
               <h3>Our Mission</h3>
-              <p>To provide a world-class education that empowers students with knowledge, skills, and values to excel academically and become compassionate, responsible global citizens who contribute meaningfully to society.</p>
+              <p>To provide a world-class education that empowers students with knowledge, skills and values to excel academically and become compassionate, responsible global citizens who contribute meaningfully to society.</p>
             </div>
             <div className="mv-card">
               <div className="mv-icon">🔭</div>
               <h3>Our Vision</h3>
-              <p>To be the leading educational institution in India, recognized for nurturing innovative thinkers, ethical leaders, and lifelong learners through cutting-edge technology, holistic development, and academic excellence.</p>
+              <p>To be the leading educational institution in India, recognised for nurturing innovative thinkers, ethical leaders and lifelong learners through cutting-edge technology, holistic development and academic excellence.</p>
             </div>
             <div className="mv-card">
               <div className="mv-icon">💎</div>
               <h3>Our Values</h3>
-              <p>Excellence, Integrity, Innovation, Compassion, and Collaboration — these core values guide every aspect of our educational approach, shaping students into well-rounded individuals ready for tomorrow's challenges.</p>
+              <p>Excellence, Integrity, Innovation, Compassion and Collaboration — these core values guide every aspect of our educational approach, shaping students into well-rounded individuals ready for tomorrow's challenges.</p>
             </div>
           </div>
         </div>
@@ -808,7 +808,7 @@ export default function Home() {
             <h2 className="section-title">Voices of Academic Heights</h2>
             <div className="divider-line" />
             <p className="section-subtitle">
-              Authentic stories, heartfelt experiences, and firsthand impressions shared by parents and students from our campus community.
+              Authentic stories, heartfelt experiences and firsthand impressions shared by parents and students from our campus community.
             </p>
           </div>
 
@@ -924,7 +924,7 @@ export default function Home() {
         isOpen={showPopup} 
         onClose={() => setShowPopup(false)}
         title="We're Thrilled to Connect!"
-        message="Your enquiry has been successfully submitted. Our admissions counselors will be in touch with you very soon to answer all your questions."
+        message="Your enquiry has been successfully submitted. Our admissions counsellors will be in touch with you very soon to answer all your questions."
         buttonText="Done"
       />
 
@@ -960,7 +960,7 @@ export default function Home() {
                 const phone = form.elements['modal-phone'].value;
                 const studentClass = form.elements['modal-class'].value;
 
-                const msg = `Hello Academic Heights World School, I would like to inquire about admission for my child.\n\n*Enquiry Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nClass: ${studentClass}`;
+                const msg = `Hello Academic Heights World School, I would like to enquire about admission for my child.\n\n*Enquiry Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nClass: ${studentClass}`;
                 
                 const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`;
                 window.open(whatsappUrl, '_blank')
