@@ -1029,112 +1029,45 @@ select.hf-input {
   gap: 24px;
 }
 
-/* 3D Flip Card Container */
-.bento-flip-card {
-  perspective: 1000px;
-  height: 340px;
-  user-select: none;
-}
-.bento-flip-card.bento-hero {
-  grid-column: span 2;
-}
-.bento-flip-card.bento-full {
-  grid-column: 1 / -1;
-}
-
-.bento-flip-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-  transform-style: preserve-3d;
-}
-
-.bento-flip-card.is-flipped .bento-flip-inner {
-  transform: rotateY(180deg);
-}
-
-.bento-flip-front,
-.bento-flip-back {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-}
-
-/* Front Face */
-.bento-flip-front {
+/* Normal Bento Card */
+.bento-card {
   background: #152844;
   border: 1.5px solid rgba(255, 199, 0, 0.25);
-  padding: 28px 22px 96px 22px;
+  border-radius: 20px;
+  padding: 28px 22px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   transition: all 0.35s ease;
+  height: 100%;
 }
 
-.bento-flip-card:hover .bento-flip-front {
+.bento-card:hover {
   background: #1c3356;
   border-color: #FFC700;
+  transform: translateY(-4px);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), 0 0 25px rgba(255, 199, 0, 0.2);
 }
 
-/* Hero Front Face */
-.bento-flip-card.bento-hero .bento-flip-front {
+.bento-card.bento-hero {
+  grid-column: span 2;
   flex-direction: row;
   text-align: left;
-  padding: 32px 30px 96px 30px;
+  padding: 32px 30px;
   background: linear-gradient(135deg, #1b3558 0%, #142742 100%);
   border: 2px solid rgba(255, 199, 0, 0.45);
 }
 
-.bento-flip-card.bento-hero:hover .bento-flip-front {
+.bento-card.bento-hero:hover {
   background: linear-gradient(135deg, #22426e 0%, #1a3254 100%);
   border-color: #FFC700;
 }
 
-/* Back Face */
-.bento-flip-back {
-  transform: rotateY(180deg);
-  background: #003366;
-  border: 2px solid #FFC700;
-}
-
-.bento-back-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.bento-back-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(0, 33, 71, 0.95) 0%, rgba(0, 33, 71, 0.45) 50%, transparent 100%);
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: center;
-  padding: 24px 20px 68px 20px;
-  color: #ffffff;
-  pointer-events: none;
-}
-.bento-back-overlay h4 {
-  font-size: 1.08rem;
-  line-height: 1.3;
-  font-weight: 800;
-  color: #FFC700;
-  margin: 0;
-  text-shadow: 0 2px 4px rgba(0,0,0,0.6);
-  text-align: center;
-  pointer-events: auto;
+.bento-card.bento-full {
+  grid-column: 1 / -1;
 }
 
 /* Icon Container */
@@ -1153,7 +1086,7 @@ select.hf-input {
   align-items: center;
   justify-content: center;
 }
-.bento-flip-card:hover .bento-icon-wrap {
+.bento-card:hover .bento-icon-wrap {
   transform: scale(1.08);
   box-shadow: 0 8px 24px rgba(255, 199, 0, 0.3);
 }
@@ -1173,7 +1106,7 @@ select.hf-input {
 }
 
 /* Hero specific icon tweaks */
-.bento-flip-card.bento-hero .bento-icon-wrap {
+.bento-card.bento-hero .bento-icon-wrap {
   width: 120px;
   min-width: 120px;
   height: 120px;
@@ -1181,7 +1114,7 @@ select.hf-input {
   margin-right: 26px;
   padding: 12px;
 }
-.bento-flip-card.bento-hero .bento-text {
+.bento-card.bento-hero .bento-text {
   flex: 1;
 }
 
@@ -1195,7 +1128,7 @@ select.hf-input {
   margin-bottom: 8px;
   text-shadow: 0 2px 4px rgba(0,0,0,0.3);
 }
-.bento-flip-card.bento-hero .bento-title {
+.bento-card.bento-hero .bento-title {
   font-size: 1.35rem;
 }
 .bento-tagline {
@@ -1214,72 +1147,12 @@ select.hf-input {
   border-top: 1px solid rgba(255, 199, 0, 0.2);
 }
 
-.bento-flip-hint {
-  position: absolute;
-  bottom: 26px;
-  left: 50%;
-  transform: translateX(-50%);
-  padding: 10px 20px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: #FFC700;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  opacity: 0.9;
-  background: rgba(0, 33, 71, 0.15);
-  border: 1px solid rgba(255, 199, 0, 0.4);
-  border-radius: 50px;
-  white-space: nowrap;
-  transition: opacity 0.3s ease, transform 0.3s ease, background 0.3s ease;
-}
-.bento-flip-hint:hover {
-  opacity: 1;
-  background: rgba(0, 33, 71, 0.35);
-  transform: translateX(-50%) scale(1.05) !important;
-}
-.bento-flip-hint:active {
-  transform: translateX(-50%) scale(0.97) !important;
-}
-
-/* Swiper on the back of bento card */
-.bento-back-swiper {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  inset: 0;
-}
-.bento-back-swiper .swiper-slide {
-  width: 100%;
-  height: 100%;
-}
-.bento-back-swiper .bento-back-img {
-  position: static;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.bento-back-swiper .swiper-button-next,
-.bento-back-swiper .swiper-button-prev {
-  color: #FFC700 !important;
-  background: rgba(0,33,71,0.7);
-  width: 36px !important;
-  height: 36px !important;
-  border-radius: 50%;
-}
-.bento-back-swiper .swiper-button-next::after,
-.bento-back-swiper .swiper-button-prev::after {
-  font-size: 14px !important;
-}
-.bento-back-swiper .swiper-pagination-bullet-active {
-  background: #FFC700 !important;
-}
-
 /* Responsive */
 @media (max-width: 1024px) {
   .bento-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .bento-flip-card.bento-hero {
+  .bento-card.bento-hero {
     grid-column: span 2;
   }
 }
@@ -1288,41 +1161,18 @@ select.hf-input {
   .bento-grid {
     grid-template-columns: 1fr;
   }
-  .bento-flip-card {
-    height: 400px;
-  }
-  .bento-flip-card.bento-hero {
+  .bento-card.bento-hero {
     grid-column: span 1;
-    min-height: 520px;
-    height: auto;
-  }
-  .bento-flip-card.bento-hero .bento-flip-front {
     flex-direction: column;
     text-align: center;
-    padding: 28px 22px 24px 22px;
+    padding: 28px 22px;
   }
-  .bento-flip-card.bento-hero .bento-icon-wrap {
+  .bento-card.bento-hero .bento-icon-wrap {
     margin-right: 0;
     margin-bottom: 18px;
     width: 96px;
     min-width: 96px;
     height: 96px;
-  }
-  /* Flip hint — detach from absolute positioning so it sits below content */
-  .bento-flip-card.bento-hero .bento-flip-hint {
-    position: relative;
-    bottom: auto;
-    left: auto;
-    transform: none;
-    margin-top: 20px;
-    width: 100%;
-    text-align: center;
-  }
-  .bento-flip-card.bento-hero .bento-flip-hint:hover {
-    transform: scale(1.05) !important;
-  }
-  .bento-flip-card.bento-hero .bento-flip-hint:active {
-    transform: scale(0.97) !important;
   }
   /* Video modal — prevent overflow on short phones */
   .video-modal-box {

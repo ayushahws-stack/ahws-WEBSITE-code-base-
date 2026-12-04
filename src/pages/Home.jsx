@@ -120,102 +120,23 @@ function FlippableInfraCard({ item }) {
   )
 }
 
-/* ✨ Flippable Bento Card ✨ */
-function FlippableBentoCard({ item }) {
-  const [isFlipped, setIsFlipped] = useState(false)
-
-  // Support both a single image (item.image) and multiple images (item.images[])
-  const images = item.images
-    ? item.images
-    : item.image
-    ? [item.image]
-    : []
-
+/* ✨ Bento Card ✨ */
+function BentoCard({ item }) {
   return (
     <div
-      className={`bento-flip-card ${item.hero ? 'bento-hero' : ''} ${item.fullWidth ? 'bento-full' : ''} ${isFlipped ? 'is-flipped' : ''}`}
+      className={`bento-card ${item.hero ? 'bento-hero' : ''} ${item.fullWidth ? 'bento-full' : ''}`}
     >
-      <div className="bento-flip-inner">
-        {/* Front Face: Info */}
-        <div className="bento-flip-front">
-          <div className="bento-icon-wrap">
-            {typeof item.icon === 'string' && (item.icon.includes('/') || item.icon.includes('.')) ? (
-              <img src={item.icon} alt={item.title} loading="lazy" />
-            ) : (
-              <span className="bento-icon-glyph" role="img" aria-label={item.title}>{item.icon}</span>
-            )}
-          </div>
-          <div className="bento-content-wrap" style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
-            <div className="bento-text">
-              <h4 className="bento-title">{item.title}</h4>
-              <p className="bento-tagline">{item.tagline}</p>
-              {item.desc && <p className="bento-desc">{item.desc}</p>}
-            </div>
-            {images.length > 0 && (
-              <button
-                className="bento-flip-hint flip-btn"
-                onClick={() => setIsFlipped(true)}
-                aria-label={`View photo of ${item.title}`}
-              >
-                📸 Click for Photo{images.length > 1 ? ` (${images.length} photos)` : ''}
-              </button>
-            )}
-          </div>
-        </div>
-
-        {/* Back Face: Image or Swiper Gallery */}
-        <div className="bento-flip-back">
-          {images.length > 1 ? (
-            <Swiper
-              modules={[Navigation, Pagination]}
-              navigation
-              pagination={{ clickable: true }}
-              loop
-              className="bento-back-swiper"
-              onClick={(e) => e.stopPropagation()}
-            >
-              {images.map((src, idx) => (
-                <SwiperSlide key={idx}>
-                  <img 
-                    src={src} 
-                    alt={`${item.title} ${idx + 1}`} 
-                    className="bento-back-img" 
-                    loading="lazy" 
-                    onError={(e) => {
-                      if (item.fallback && e.currentTarget.src !== item.fallback) {
-                        e.currentTarget.onerror = null;
-                        e.currentTarget.src = item.fallback;
-                      }
-                    }}
-                  />
-                </SwiperSlide>
-              ))}
-            </Swiper>
-          ) : images.length === 1 ? (
-            <img 
-              src={images[0]} 
-              alt={item.title} 
-              className="bento-back-img" 
-              loading="lazy" 
-              onError={(e) => {
-                if (item.fallback && e.currentTarget.src !== item.fallback) {
-                  e.currentTarget.onerror = null;
-                  e.currentTarget.src = item.fallback;
-                }
-              }}
-            />
-          ) : null}
-          <div className="bento-back-overlay">
-            <h4>{item.title}</h4>
-            <button
-              className="flip-hint-back flip-btn"
-              onClick={() => setIsFlipped(false)}
-              aria-label={`View info about ${item.title}`}
-            >
-              ℹ️ Click for Info
-            </button>
-          </div>
-        </div>
+      <div className="bento-icon-wrap">
+        {typeof item.icon === 'string' && (item.icon.includes('/') || item.icon.includes('.')) ? (
+          <img src={item.icon} alt={item.title} loading="lazy" />
+        ) : (
+          <span className="bento-icon-glyph" role="img" aria-label={item.title}>{item.icon}</span>
+        )}
+      </div>
+      <div className="bento-text">
+        <h4 className="bento-title">{item.title}</h4>
+        <p className="bento-tagline">{item.tagline}</p>
+        {item.desc && <p className="bento-desc">{item.desc}</p>}
       </div>
     </div>
   )
@@ -378,7 +299,6 @@ export default function Home() {
 
   const uniquenessData = [
     {
-      image: './images/gallery/other images/Sprout infographic.png',
       icon: './images/gallery/other images/Sprout logo.png',
       title: 'SPROUT Curriculum',
       tagline: 'Our exclusive in-house curriculum aligned with NEP-2020',
@@ -386,29 +306,21 @@ export default function Home() {
       hero: true,
     },
     {
-      image: './images/pages/Home/Students using Smart Classrooms/IMG_8540.jpg',
-      fallback: './images/gallery/other images/smart class room with 3D modes in the smart screen .jpeg',
       icon: '🖊️',
       title: 'X-Wall & Speak-O-Pen',
       tagline: 'Immersive learning wall + smart pronunciation tools for language mastery.',
     },
     {
-      image: './images/pages/Home/Students using Smart Classrooms/IMG_8541.jpg',
-      fallback: './images/gallery/other images/smart class room with 3D modes in the smart screen .jpeg',
       icon: '🖥️',
       title: 'AI-Powered Smart Classrooms',
       tagline: 'Interactive classrooms with immersive 3D learning experiences.',
     },
     {
-      image: './images/pages/Home/Students working in Robotics & AI Lab/AI.jpeg',
-      fallback: './images/gallery/other images/robotics lab.jpeg',
       icon: '🤖',
       title: 'AI and Robotics Lab',
       tagline: 'Hands-on STEM learning with real robotic kits and programming.',
     },
     {
-      image: './images/pages/About/360 Degree/Home.jpeg',
-      fallback: './images/gallery/other images/Technology_and_App_010.jpg',
       icon: './images/gallery/other images/360 app logo .png',
       title: '360° Mobile App',
       tagline: 'Complete Parent & School Automation',
@@ -416,16 +328,12 @@ export default function Home() {
       hero: true,
     },
     {
-      image: './images/pages/Home/Students in Art & Music Studios/CAM  1 1935T01.JPG',
-      fallback: './images/gallery/other images/kids Dance .jpg',
       icon: '🎭',
       title: 'Performing Arts',
       tagline: 'Creative & Artistic Excellence',
       desc: 'Theatre, Dance, Music & Art with professional coaches and stage exposure.',
     },
     {
-      image: './images/pages/Home/Sports/CAM  1 1696T01.JPG',
-      fallback: './images/common/Basketball 1.jpeg',
       icon: '🏅',
       title: '9-Sport Portfolio',
       tagline: 'Comprehensive Athletics Infrastructure',
@@ -769,7 +677,7 @@ export default function Home() {
           <div className="divider-line" />
           <div className="bento-grid">
             {uniquenessData.map((item, i) => (
-              <FlippableBentoCard key={i} item={item} />
+              <BentoCard key={i} item={item} />
             ))}
           </div>
         </div>
