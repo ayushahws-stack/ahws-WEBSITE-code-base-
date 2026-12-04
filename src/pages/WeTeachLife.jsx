@@ -25,7 +25,9 @@ const sections = [
 • Student-Led Book Drives with local library projects
 • Handmade Paper Bag Drives distributed across Pitampura markets to combat single-use plastics
 • Eco-Awareness & Swachh Bharat Cleanliness Campaigns
-• Intergenerational visits to local eldercare and RWA Health Check-up Camps We encourage parents, teachers and students to work closely together because children grow best when the people around them are connected. Here, your child will have people who know them, encourage them and stand by them.`,
+• Intergenerational visits to local eldercare and RWA Health Check-up Camps
+
+We encourage parents, teachers and students to work closely together because children grow best when the people around them are connected. Here, your child will have people who know them, encourage them and stand by them.`,
   },
   {
     id: 'parents',

@@ -31,7 +31,7 @@ export default function Admission() {
   }
 
     const steps = [
-    { num: '01', title: 'Online Enquiry', desc: 'Fill the online enquiry form on our website to begin the admission journey at AHWS.', link: '#enquiry-form', linkText: 'Fill Enquiry Form' },
+    { num: '01', title: 'Online Enquiry', desc: 'Fill in the online enquiry form on our website to begin the admission journey at AHWS.', link: '#enquiry-form', linkText: 'Fill Enquiry Form' },
     { num: '02', title: 'Campus Visit', desc: 'Experience our campus, facilities and vibrant learning environment firsthand.', link: '/#/gallery', linkText: 'Explore Campus' },
     { 
       num: '03', 
@@ -315,7 +315,7 @@ export default function Admission() {
             <div className="age-criteria-summary" style={{ maxWidth: '800px', margin: '32px auto 0', padding: '24px 28px', background: 'rgba(0, 33, 71, 0.04)', borderRadius: '12px', borderLeft: '4px solid #002147' }}>
               <h3 style={{ color: '#002147', fontSize: '1.1rem', marginBottom: '12px' }}>Age Criteria at a Glance — Session 2027–28</h3>
               <p style={{ color: '#475569', lineHeight: '1.7', fontSize: '0.95rem', margin: 0 }}>
-                Admission eligibility at Academic Heights World School, Pitampura is determined by the child's age as on 31st March of the academic year.
+                Admission eligibility at Academic Heights World School, Pitampura is determined by the child's age as of 31st March of the academic year.
                 For <strong>Nursery</strong>, the child should be <strong>3+ years</strong>; for <strong>KG (Kindergarten)</strong>, <strong>4+ years</strong>;
                 and for <strong>Class 1</strong>, <strong>6+ years</strong> as per CBSE and Delhi DOE guidelines.
                 Age relaxation, if any, is subject to the school's admission policy. For the complete age-class mapping and Date of Birth cutoff details,

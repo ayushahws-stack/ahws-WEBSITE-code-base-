@@ -112,7 +112,7 @@ export default function Wellbeing() {
     {
       title: "Health & Nutrition",
       icon: "\uD83C\uDF4E",
-      desc: "Our 'Nourish Room' and robust physical education programmes ensure students develop healthy eating habits. We conduct regular health checkups and promote a balanced, active lifestyle."
+      desc: "Our 'Nourish Room' and robust physical education programmes ensure students develop healthy eating habits. We conduct regular health check-ups and promote a balanced, active lifestyle."
     },
     {
       title: "Values & Character Building",

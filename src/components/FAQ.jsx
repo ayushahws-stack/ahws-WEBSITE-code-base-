@@ -15,7 +15,7 @@ const faqData = [
     answer: "Yes, our curriculum is aligned with the CBSE framework. Along with academics, we give importance to experiential learning, activities, values, creativity and life skills. We focus on conceptual understanding, activity-based learning and overall development to make learning engaging and meaningful for children."
   },
   {
-    question: "What is the age criteria for admission?",
+    question: "What are the age criteria for admission?",
     answer: "Our age criteria are as per the school’s admission policy and applicable guidelines. The required age varies according to the class. Please provide your child’s date of birth to our admissions team and they will guide you regarding the appropriate class for admission."
   },
   {
@@ -40,7 +40,7 @@ const faqData = [
     answer: "Yes, sibling concessions may be applicable as per the school’s current policy."
   },
   {
-    question: "What are the school’s and per-class strength?",
+    question: "What is the school’s total and per-class student strength?",
     answer: "Our school maintains a balanced student strength so that every child gets proper attention and opportunities to participate. Our school has approximately 500 students and the strength of each class is around 15-20 students per section."
   },
   {
@@ -60,7 +60,7 @@ const faqData = [
     answer: "Children are supervised by designated teachers and school staff during breaks and other common-area activities. We ensure that students are appropriately monitored and guided throughout the school day."
   },
   {
-    question: "Is transport facility available?",
+    question: "Is a transport facility available?",
     answer: "Yes, transport facilities may be available depending on the school’s routes and policies. The exact route, availability and charges depend on that process."
   },
   {

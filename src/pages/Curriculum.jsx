@@ -25,16 +25,16 @@ export default function Curriculum() {
   const hallmarkItems = [
     {
       circleText: "Aligns with NEP 2020",
-      arrowText: "Our curriculum focuses on 5 domains of Development for the child.",
+      arrowText: "Our curriculum focuses on 5 domains of development for the child.",
       isReverse: false
     },
     {
       circleText: "Tech and Value Based",
-      arrowText: "We understand the needs of digital age learners and equip them with value based education.",
+      arrowText: "We understand the needs of digital age learners and equip them with value-based education.",
       isReverse: true
     },
     {
-      circleText: "Fosters Multiple Intelligence",
+      circleText: "Fosters Multiple Intelligences",
       arrowText: "We are equipped to cater to the needs of various learners.",
       isReverse: false
     },
@@ -44,7 +44,7 @@ export default function Curriculum() {
       isReverse: true
     },
     {
-      circleText: "Promote STEAM Education",
+      circleText: "Promotes STEAM Education",
       arrowText: "We facilitate STEAM (Science, Technology, Engineering, Arts, Mathematics) Education.",
       isReverse: false
     }
@@ -64,7 +64,7 @@ export default function Curriculum() {
       code: 'S-SPEAK-O-PEN',
       icon: '🖊️',
       title: 'Interactive Audio Pen',
-      desc: 'Our Speak-O-Pen uses advanced audio technology to enhance learning, offering 6 lac+ files for improved comprehension and pronunciation.'
+      desc: 'Our Speak-O-Pen uses advanced audio technology to enhance learning, offering 6 lakh+ files for improved comprehension and pronunciation.'
     },
     {
       num: 3,
@@ -135,7 +135,7 @@ export default function Curriculum() {
       classes: '4 Years (Age 14-18)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Senior%20students%20(Age%2014-18)%20in%20a%20lab%20or%20studying/CAM%20%201%201899T01.JPG',
       fallback: './WEBSITE GALLERY/other images/science lab.jpeg',
-      desc: 'Multidisciplinary learning & Critical thinking. Rigorous preparation complemented by career counselling, competitive exam guidance and specialised stream options.',
+      desc: 'Multidisciplinary learning & critical thinking. Rigorous preparation complemented by career counselling, competitive exam guidance and specialised stream options.',
     },
   ]
 
@@ -225,7 +225,7 @@ export default function Curriculum() {
           {/* 🌟 7 Layers of SPROUT (Interactive 3D Flip Cards with Numbers) */}
           <div ref={sproutLayersRef} className="sprout-layers-section" style={{ marginTop: '56px' }}>
             <div className="sprout-layers-header">
-              <h3 className="sub-section-title">7 Layers Of SPROUT Curriculum</h3>
+              <h3 className="sub-section-title">7 Layers of SPROUT Curriculum</h3>
               <p className="sub-section-desc">Designed for lasting impact — tap any card below to explore each layer's specialised learning tools and technology.</p>
             </div>
 

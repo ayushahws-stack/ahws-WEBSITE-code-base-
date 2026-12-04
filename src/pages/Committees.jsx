@@ -10,7 +10,7 @@ export default function Committees() {
         <div className="container">
           <div className="notice-box">
             <span className="notice-icon">🛡️</span>
-            <p><strong>Notice:</strong> The safety and well-being of our students is our highest priority. The following committees are active as per CBSE guidelines.</p>
+            <p><strong>Notice:</strong> The safety and well-being of our students are our highest priority. The following committees are active as per CBSE guidelines.</p>
           </div>
         </div>
       </section>
@@ -34,7 +34,7 @@ export default function Committees() {
                     </tr>
                   </thead>
                   <tbody>
-                    <tr><td>Ms. Rachna Anand</td><td>Chair Person (Principal)</td></tr>
+                    <tr><td>Ms. Rachna Anand</td><td>Chairperson (Principal)</td></tr>
                     <tr><td>Ms. Manpreet</td><td>Nodal Teacher (Coordinator)</td></tr>
                     <tr><td>Dr. Rashmi Bajaj</td><td>Counsellor</td></tr>
                     <tr><td>Ms. Deepshikha Gupta</td><td>NGO Representative</td></tr>
@@ -62,16 +62,16 @@ export default function Committees() {
                     </tr>
                   </thead>
                   <tbody>
-                    <tr><td>Ms. Rachna Anand</td><td>Chair Person (Principal)</td></tr>
+                    <tr><td>Ms. Rachna Anand</td><td>Chairperson (Principal)</td></tr>
                     <tr><td>Ms. Sandeep Gulati</td><td>Coordinator</td></tr>
                     <tr><td>Ms. Manpreet</td><td>Coordinator</td></tr>
                     <tr><td>Dr. Rashmi Bajaj</td><td>Counsellor</td></tr>
                     <tr><td>Ms. Deepshikha Gupta</td><td>NGO Representative</td></tr>
-                    <tr><td>Ms. Meenu Marwah</td><td>Admin Incharge</td></tr>
+                    <tr><td>Ms. Meenu Marwah</td><td>Admin In-Charge</td></tr>
                     <tr><td>Mr. Akash</td><td>Lawyer / Legal Representative</td></tr>
                   </tbody>
                 </table>
-                <p style={{ fontSize: '0.85rem', fontStyle: 'italic', color: 'var(--text-muted)', marginTop: '12px' }}>* Wherever required, the class leaders/Sports In charge will be co-opted.</p>
+                <p style={{ fontSize: '0.85rem', fontStyle: 'italic', color: 'var(--text-muted)', marginTop: '12px' }}>* Wherever required, the class leaders/Sports In-Charge will be co-opted.</p>
               </div>
             </div>
 
@@ -127,7 +127,7 @@ export default function Committees() {
                     <tr><td>Dr. Rashmi Bajaj</td><td>Counsellor</td></tr>
                     <tr><td>Ms. Veena Bajpai</td><td>PGT Teacher</td></tr>
                     <tr><td>Mr. Sachin Solanki</td><td>PET Teacher</td></tr>
-                    <tr><td>Mr. Deepak Sanoria</td><td>Transport Incharge</td></tr>
+                    <tr><td>Mr. Deepak Sanoria</td><td>Transport In-Charge</td></tr>
                     <tr><td>Dr. Akanksha</td><td>Medical Practitioner</td></tr>
                     <tr><td>Mr. Akash</td><td>Legal Representative</td></tr>
                     <tr><td>PTA Members</td><td>Parent Representatives</td></tr>
@@ -152,7 +152,7 @@ export default function Committees() {
                   </thead>
                   <tbody>
                     <tr><td>Ms. Rachna Anand</td><td>Principal</td></tr>
-                    <tr><td>Mr. Deepak Sanoria</td><td>Nodal Teacher Incharge</td></tr>
+                    <tr><td>Mr. Deepak Sanoria</td><td>Nodal Teacher In-Charge</td></tr>
                     <tr><td>Ms. Veena Bajpai</td><td>Health Coordinator</td></tr>
                     <tr><td>Mr. Rajesh Kumar Singh</td><td>PTA Member</td></tr>
                     <tr><td>Swati / Hiten</td><td>Student Members</td></tr>

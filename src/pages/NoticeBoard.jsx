@@ -16,7 +16,7 @@ export default function NoticeBoard() {
     { day: '20', month: 'Jun', title: 'Annual Day Announcement', desc: 'The Annual Day celebration is scheduled for December 18th, 2026. Rehearsals begin in November.' },
     { day: '15', month: 'Jun', title: 'Fee Payment Reminder', desc: 'Parents are requested to clear all pending fee dues for the current quarter by June 30th, 2026.' },
     { day: '10', month: 'Jun', title: 'Admissions Open 2027–28', desc: 'Applications are now being accepted for Nursery to Class IX for the academic session 2027–28.' },
-    { day: '05', month: 'Jun', title: 'Holiday Notice – Eid ul-Adha', desc: 'School will remain closed on June 7th & 8th, 2026 on account of Eid ul-Adha. Regular classes resume June 9th.' },
+    { day: '05', month: 'Jun', title: 'Holiday Notice – Eid ul-Adha', desc: 'School will remain closed on June 7th & 8th, 2026 on account of Eid ul-Adha. Regular classes resume on June 9th.' },
   ].map(notice => ({ ...notice, isNew: isRecent(notice.day, notice.month) }));
 
   const upcomingEvents = [

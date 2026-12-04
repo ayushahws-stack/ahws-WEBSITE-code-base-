@@ -129,7 +129,7 @@ export default function Infrastructure() {
               <div className="lab-card-content">
                 <div className="lab-icon">🔬</div>
                 <h3>Science Lab</h3>
-                <p>Fully equipped, highly safe and well-ventilated laboratory with comprehensive chemical stocks, microscope stations and modern apparatus.</p>
+                <p>A fully equipped, highly safe and well-ventilated laboratory with comprehensive chemical stocks, microscope stations and modern apparatus.</p>
               </div>
             </div>
             <div className="lab-card fadeInUp delay-1">
@@ -268,7 +268,7 @@ export default function Infrastructure() {
                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="6" width="18" height="14" rx="2" ry="2"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 9v6M9 12h6"/></svg>
               </span>
               <h4>First-Aid Medical Room</h4>
-              <p>Fully equipped medical room with trained support staff to handle health issues or emergencies immediately.</p>
+              <p>A fully equipped medical room with trained support staff to handle health issues or emergencies immediately.</p>
             </div>
             <div className="safety-card">
               <span className="safety-card-icon">

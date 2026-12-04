@@ -218,7 +218,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Kids%20Awards/Saksham%20Sharma%20Creative.png',
       title: 'Saksham Sharma',
       date: '2026',
-      desc: 'Crowned Gold Medalist in the Zonal Inter-School Chess & Tactical Sports Championship 2026.',
+      desc: 'Crowned Gold Medallist in the Zonal Inter-School Chess & Tactical Sports Championship 2026.',
       images: ['./WEBSITE%20GALLERY/Kids%20Awards/Saksham%20Sharma%20Creative.png']
     },
   ]
@@ -344,7 +344,7 @@ export default function Events() {
           <div className="calendar-banner" style={{ background: 'linear-gradient(135deg, #002147, #004080)' }}>
             <div className="calendar-text">
               <h3>📌 Official School Notice Board &amp; Circulars</h3>
-              <p>Looking for recent notices, academic planner 2027-28, upcoming event dates, or school circulars?</p>
+              <p>Looking for recent notices, the 2027–28 academic planner, upcoming event dates, or school circulars?</p>
             </div>
             <Link 
               to="/notice-board" 
