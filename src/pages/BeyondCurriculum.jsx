@@ -141,7 +141,7 @@ export default function BeyondCurriculum() {
         <div className="container">
           <h2 className="section-title">Co-Scholastic &amp; Special Programmes</h2>
           <div className="divider-line" />
-          <p className="acad-subtitle">Transformative programmes that build confidence, creativity and enterprise — preparing students not just for exams, but for life.</p>
+          <p className="acad-subtitle">Transformative programmes that build confidence, creativity and enterprise, preparing students not just for exams, but for life.</p>
           <div ref={programsRef} className={`programs-grid-2x2 ${programsInView ? 'in-view' : ''}`}>
             {coScholasticPrograms.map((prog, i) => (
               <div key={i} className="program-card-v2">
@@ -223,7 +223,7 @@ export default function BeyondCurriculum() {
             ))}
           </div>
           <p className="acad-faculty-desc">
-            Our educators are the backbone of AHWS. Every faculty member holds a postgraduate or doctoral degree in their respective discipline and is trained in modern pedagogical techniques, ICT integration and inclusive education. We have <strong>11 PGT specialists</strong>, <strong>5 TGT teachers</strong> and <strong>9 PRT educators</strong> — each supported by continuous professional development workshops, mindfulness training and AI/tech upskilling sessions. Our in-house Counsellor, <strong>Dr. Rashmi Bajaj Singh</strong>, brings over <strong>28 years of experience</strong> in guidance and holistic student development.
+            Our educators are the backbone of AHWS. Every faculty member holds a postgraduate or doctoral degree in their respective discipline and is trained in modern pedagogical techniques, ICT integration and inclusive education. We have <strong>11 PGT specialists</strong>, <strong>5 TGT teachers</strong> and <strong>9 PRT educators</strong>, each supported by continuous professional development workshops, mindfulness training and AI/tech upskilling sessions. Our in-house Counsellor, <strong>Dr. Rashmi Bajaj Singh</strong>, brings over <strong>28 years of experience</strong> in guidance and holistic student development.
           </p>
         </div>
       </section>

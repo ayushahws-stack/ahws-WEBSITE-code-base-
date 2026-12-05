@@ -213,7 +213,7 @@ export default function Home() {
     {
       icon: '🌱',
       title: 'Learning Beyond the Textbook',
-      description: 'Experiential, inquiry-based learning through hands-on DIY kits, field trips and real-world project discovery.',
+      description: 'Experiential, hands-on learning through DIY kits, field trips and real-world project discovery.',
       bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
       points: [
         'SILK Take-Home Activity Kits',
@@ -225,7 +225,7 @@ export default function Home() {
     {
       icon: '💡',
       title: 'Competency & Skills Development',
-      description: <>Fostering 21<sup>st</sup>-century 4C skills — Critical Thinking, Creativity, Collaboration and Communication.</>,
+      description: <>Fostering 21<sup>st</sup>-century 4C skills: Critical Thinking, Creativity, Collaboration and Communication.</>,
       bgGradient: 'linear-gradient(135deg, #b71c1c 0%, #c62828 100%)',
       points: [
         'Decode Startup Entrepreneurship Programme',
@@ -277,7 +277,7 @@ export default function Home() {
       icon: './images/gallery/other images/Sprout logo.png',
       title: 'SPROUT Curriculum',
       tagline: 'Our exclusive in-house curriculum aligned with NEP-2020',
-      desc: 'Our signature, in-house SPROUT curriculum integrates scholastic and co-scholastic pedagogies, life skills, value education, critical thinking and future-ready abilities - aligned with NEP-2020, NCF-2023 and the NIPUN Bharat Mission.',
+      desc: 'Our signature, in-house SPROUT curriculum integrates scholastic and co-scholastic pedagogies, life skills, value education, critical thinking and future-ready abilities, aligned with NEP-2020, NCF-2023 and the NIPUN Bharat Mission.',
       hero: true,
     },
     {
@@ -312,7 +312,7 @@ export default function Home() {
       icon: '🏅',
       title: '9-Sport Portfolio',
       tagline: 'Comprehensive Athletics Infrastructure',
-      desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo & Chess - dedicated coaching and professional athletic infrastructure for all-round physical excellence.',
+      desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo & Chess, with dedicated coaching and professional athletic infrastructure for all-round physical excellence.',
       hero: true,
       fullWidth: true,
     },
@@ -542,7 +542,7 @@ export default function Home() {
             <div className="infra-vt-inner">
               <div className="infra-vt-tag">
                 <span className="pulse-dot" />
-                <strong>360° Virtual Tour</strong> — Now Live!
+                <strong>360° Virtual Tour</strong> (Now Live!)
               </div>
               <p>Experience an immersive digital walkthrough of our campus, smart classrooms, robotics labs and athletic arena from home.</p>
               <div className="infra-vt-preview-wrap">
@@ -638,7 +638,7 @@ export default function Home() {
             <div className="mv-card">
               <div className="mv-icon">💎</div>
               <h3>Our Values</h3>
-              <p>Excellence, Integrity, Innovation, Compassion and Collaboration — these core values guide every aspect of our educational approach, shaping students into well-rounded individuals ready for tomorrow's challenges.</p>
+              <p>Excellence, Integrity, Innovation, Compassion and Collaboration: these core values guide every aspect of our educational approach, shaping students into well-rounded individuals ready for tomorrow's challenges.</p>
             </div>
           </div>
         </div>
@@ -661,7 +661,7 @@ export default function Home() {
       <section className="uniqueness-section" id="uniqueness">
         <div className="container">
           <h2 className="section-title">UNIQUENESS DEFINED</h2>
-          <p className="uniqueness-subtitle">What sets Academic Heights World School apart — 7 pillars of educational excellence.</p>
+          <p className="uniqueness-subtitle">What sets Academic Heights World School apart: 7 pillars of educational excellence.</p>
           <div className="divider-line" />
           <div className="bento-grid">
             {uniquenessData.map((item, i) => (

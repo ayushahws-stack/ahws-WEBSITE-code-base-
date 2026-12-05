@@ -112,9 +112,9 @@ export default function About() {
           <div className="divider-line" />
           <div className="journey-grid">
             <div className="journey-text">
-              <p>Academic Heights World School takes pride in upholding the tradition of <strong>Bachpan Play School</strong> and <strong>Academic Heights World School (AHWS)</strong> — both of which have carved a distinguished name in the arena of education throughout India. AHWS was established in 2009 and marked the beginning of a remarkable institution where time-honoured legacy gracefully evolved to align with the demands of the 21<sup>st</sup> century.</p>
-              <p>AHWS is a proud member of the <strong>120+ school Academic Heights Chain</strong> across India. We believe education is vital to creating all-round personalities who serve society in the coming years. We put strong emphasis on developing students' curiosity, reasoning skills, communication and leadership abilities — fostering creative thinking where learners interact and discover through hands-on experiences.</p>
-              <p>Technology plays a vital role in our school. Through modern teaching techniques, a forward-thinking curriculum and leading technology, we equip our students with the necessary skills for today's fast-changing world. Our methodology encompasses <strong>holistic development</strong> — intellectually, emotionally, socially and physically — shaping compassionate and well-adjusted individuals alongside academic excellence.</p>
+              <p>Academic Heights World School takes pride in upholding the tradition of <strong>Bachpan Play School</strong> and <strong>Academic Heights World School (AHWS)</strong>, both of which have carved a distinguished name in the arena of education throughout India. AHWS was established in 2009 and marked the beginning of a remarkable institution where time-honoured legacy gracefully evolved to align with the demands of the 21<sup>st</sup> century.</p>
+              <p>AHWS is a proud member of the <strong>120+ school Academic Heights Chain</strong> across India. We believe education is vital to creating all-round personalities who serve society in the coming years. We put strong emphasis on developing students' curiosity, reasoning skills, communication and leadership abilities, fostering creative thinking where learners interact and discover through hands-on experiences.</p>
+              <p>Technology plays a vital role in our school. Through modern teaching techniques, a forward-thinking curriculum and leading technology, we equip our students with the necessary skills for today's fast-changing world. Our methodology encompasses <strong>holistic development</strong> (intellectually, emotionally, socially and physically), shaping compassionate and well-adjusted individuals alongside academic excellence.</p>
               <p>Our goal is to prepare students for the demands of tomorrow. As part of a unified brand family incorporating Bachpan Play School, Academic Heights World School and <strong>Rishihood University</strong>, we offer a seamless educational pathway from Playgroup all the way to Higher Education, ensuring continuous, guided growth for every learner.</p>
             </div>
             <div className="journey-images-wrap">
@@ -141,7 +141,7 @@ export default function About() {
               { 
                 icon: '🏫', 
                 title: 'Seamless Pathway', 
-                desc: 'Playgroup to Higher Education — a continuous, guided journey under our unified brand umbrella with Rishihood University.',
+                desc: 'Playgroup to Higher Education: a continuous, guided journey under our unified brand umbrella with Rishihood University.',
                 bgGradient: 'linear-gradient(135deg, #880e4f 0%, #ad1457 100%)',
                 points: ['Bachpan Play School foundational entry', 'Smooth stage-wise academic transitions', 'Long-term mentorship through Class XII', 'Direct higher-education connect']
               },
@@ -162,7 +162,7 @@ export default function About() {
               { 
                 icon: '🏋️', 
                 title: '9-Sport Portfolio', 
-                desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo and Chess — for all-round athletic excellence.',
+                desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo and Chess for all-round athletic excellence.',
                 bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
                 points: ['Dedicated certified sports coaches', 'CBSE Zonal & National level participation', 'Annual Tejas Sports Meet & house games', 'Purpose-built outdoor courts & indoor arenas']
               },
@@ -176,7 +176,7 @@ export default function About() {
               { 
                 icon: '🚀', 
                 title: 'Decode Startup', 
-                desc: 'Students pitch real business ideas to investors and receive initial funding — building entrepreneurs while still in school.',
+                desc: 'Students pitch real business ideas to investors and receive initial funding, building entrepreneurs while still in school.',
                 bgGradient: 'linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%)',
                 points: ['Financial & innovation literacy', 'Business modelling & market research', 'Mentorship from industry professionals', 'Hands-on prototyping & team leadership']
               },
@@ -275,7 +275,7 @@ export default function About() {
           <h2 className="section-title">Counselling & Parent Support</h2>
           <div className="divider-line" />
           <p className="counselling-intro">
-            In today's fast-paced world, the need for counselling and emotional support for children is growing significantly. Increased stress, academic pressure, peer influence and digital exposure can affect a child's confidence, emotional health and overall development. At AHWS, we believe a child's life is a triangle — with the child at the centre, the parents on one side, the school on the other and family values as the base.
+            In today's fast-paced world, the need for counselling and emotional support for children is growing significantly. Increased stress, academic pressure, peer influence and digital exposure can affect a child's confidence, emotional health and overall development. At AHWS, we believe a child's life is a triangle, with the child at the centre, the parents on one side, the school on the other and family values as the base.
           </p>
           <div className="counselling-grid">
             <div className="counselling-profile-card">

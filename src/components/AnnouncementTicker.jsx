@@ -6,7 +6,7 @@ const announcements = [
   { text: '📢 Admissions Open! Apply Now', link: '/admission', isNew: true },
   { text: '🏆 AHWS ranked among Top Schools in Delhi NCR', link: '/about', isNew: true },
   { text: '📅 Summer Vacation: June 1 - July 5, 2026', link: '/events', isNew: false },
-  { text: '📋 PTM scheduled for July 12, 2026 — All parents are requested to attend', link: '/events', isNew: false },
+  { text: '📋 PTM scheduled for July 12, 2026. All parents are requested to attend.', link: '/events', isNew: false },
   { text: '🎯 Annual Sports Day on August 15, 2026', link: '/events', isNew: false },
 ]
 
