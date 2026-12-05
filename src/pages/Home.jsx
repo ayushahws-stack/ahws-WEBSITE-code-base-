@@ -613,17 +613,17 @@ export default function Home() {
             </button>
           </div>
 
-          {/* 3. Mission, Vision & Values */}
+          {/* 3. Vision, Mission & Values */}
           <div className="mv-grid">
-            <div className="mv-card">
-              <div className="mv-icon">🎯</div>
-              <h3>Our Mission</h3>
-              <p>To provide a world-class education that empowers students with knowledge, skills and values to excel academically and become compassionate, responsible global citizens who contribute meaningfully to society.</p>
-            </div>
             <div className="mv-card">
               <div className="mv-icon">🔭</div>
               <h3>Our Vision</h3>
               <p>To be the leading educational institution in India, recognised for nurturing innovative thinkers, ethical leaders and lifelong learners through cutting-edge technology, holistic development and academic excellence.</p>
+            </div>
+            <div className="mv-card">
+              <div className="mv-icon">🎯</div>
+              <h3>Our Mission</h3>
+              <p>To provide a world-class education that empowers students with knowledge, skills and values to excel academically and become compassionate, responsible global citizens who contribute meaningfully to society.</p>
             </div>
             <div className="mv-card">
               <div className="mv-icon">💎</div>
