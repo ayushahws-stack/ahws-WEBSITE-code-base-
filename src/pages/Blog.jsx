@@ -28,7 +28,7 @@ export default function Blog() {
       id: 3,
       title: 'Extracurricular Activities: Shaping Well-Rounded Personalities', 
       category: 'Student Life',
-      excerpt: 'Why sports, performing arts and music are just as crucial as mathematics and science in early child development.', 
+      excerpt: 'Why sports, visual & performing arts and music are just as crucial as mathematics and science in early child development.', 
       img: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/CAM%20%201%201935T01.JPG' 
     },
     { 

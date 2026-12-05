@@ -154,7 +154,7 @@ export default function About() {
               },
               { 
                 icon: '🎭', 
-                title: 'Performing Arts', 
+                title: 'Visual & Performing Arts', 
                 desc: 'Theatre, Dance, Music & Art programmes with professional teachers, external competitions and stage exposure from an early age.',
                 bgGradient: 'linear-gradient(135deg, #4a148c 0%, #6a1b9a 100%)',
                 points: ['Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Sculpture Studios', 'Annual Day & Inter-School Showcases']

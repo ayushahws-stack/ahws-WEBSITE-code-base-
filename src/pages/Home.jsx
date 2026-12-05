@@ -249,11 +249,11 @@ export default function Home() {
     {
       icon: '🏆',
       title: 'Sports, Arts, Theatre & Well-being',
-      description: 'Comprehensive 9-sport portfolio, dedicated performing arts studios and holistic physical wellness programmes.',
+      description: 'Comprehensive 9-sport portfolio, dedicated visual & performing arts studios and holistic physical wellness programmes.',
       bgGradient: 'linear-gradient(135deg, #E65100 0%, #EF6C00 100%)',
       points: [
         'Pickleball, Cricket, Taekwondo & Athletics',
-        'Performing Arts, Music & Theatre Studio',
+        'Visual & Performing Arts, Music & Theatre Studio',
         'Zonal & National Level Competition Platform',
         'Certified Coaches & Annual Tejas Sports Meet'
       ]
@@ -304,7 +304,7 @@ export default function Home() {
     },
     {
       icon: '🎭',
-      title: 'Performing Arts',
+      title: 'Visual & Performing Arts',
       tagline: 'Creative & Artistic Excellence',
       desc: 'Theatre, Dance, Music & Art with professional coaches and stage exposure.',
     },
