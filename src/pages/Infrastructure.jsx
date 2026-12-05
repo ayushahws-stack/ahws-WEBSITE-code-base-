@@ -45,6 +45,16 @@ export default function Infrastructure() {
                 <span>Lush Green Campus</span>
               </div>
             </div>
+            <div className="vt-preview-wrap">
+              <iframe
+                src="https://ahwschool.dharamgraphics.in/"
+                title="Academic Heights World School 360° Virtual Tour"
+                className="vt-preview-iframe"
+                loading="lazy"
+                allowFullScreen
+                allow="xr-spatial-tracking; gyroscope; accelerometer; fullscreen"
+              />
+            </div>
             <div className="virtual-tour-status">
               <a
                 href="https://ahwschool.dharamgraphics.in/"

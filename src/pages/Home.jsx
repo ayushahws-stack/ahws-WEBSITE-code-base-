@@ -545,8 +545,18 @@ export default function Home() {
                 <strong>360° Virtual Tour</strong> — Now Live!
               </div>
               <p>Experience an immersive digital walkthrough of our campus, smart classrooms, robotics labs and athletic arena from home.</p>
-              <div style={{ display: 'flex', gap: '18px', flexWrap: 'wrap', justifyContent: 'center' }}>
-                <a href="https://ahwschool.dharamgraphics.in/" target="_blank" rel="noopener noreferrer" className="infra-vt-link">Launch 360° Virtual Tour ↗</a>
+              <div className="infra-vt-preview-wrap">
+                <iframe
+                  src="https://ahwschool.dharamgraphics.in/"
+                  title="Academic Heights World School 360° Virtual Tour Preview"
+                  className="infra-vt-iframe"
+                  loading="lazy"
+                  allowFullScreen
+                  allow="xr-spatial-tracking; gyroscope; accelerometer; fullscreen"
+                />
+              </div>
+              <div className="infra-vt-actions">
+                <a href="https://ahwschool.dharamgraphics.in/" target="_blank" rel="noopener noreferrer" className="infra-vt-link infra-vt-link-primary">Launch 360° Virtual Tour ↗</a>
                 <Link to="/facilities" className="infra-vt-link">Explore All Facilities →</Link>
               </div>
             </div>
