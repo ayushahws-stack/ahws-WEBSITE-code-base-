@@ -145,7 +145,7 @@ const dayTimeline = [
   {
     time: "05",
     title: "Concept Introduction",
-    desc: "Academics taught through hands-on MI tools, Interactive Panels and our X-Wall.",
+    desc: "Academics taught through hands-on MI tools, Interactive Panels and our Edutainment Wall.",
     icon: "💡"
   },
   {
@@ -204,7 +204,7 @@ export default function Home() {
       description: 'Rigorous CBSE curriculum aligned with NEP-2020 and NCF-2023, ensuring conceptual clarity and academic excellence at every stage.',
       bgGradient: 'linear-gradient(135deg, #0b2545 0%, #134074 100%)',
       points: [
-        'NEP 2020 & NCF 2023 Compliant SPROUT Curriculum',
+        'In-House SPROUT Curriculum Framework',
         'Concept-First Mastery-Based Learning',
         'Speak-O-Pen Interactive Language Technology',
         'Consistently Strong CBSE Board Results'
@@ -216,10 +216,10 @@ export default function Home() {
       description: 'Experiential, inquiry-based learning through hands-on DIY kits, field trips and real-world project discovery.',
       bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
       points: [
-        'Hands-On DIY SILK Learning Kits',
-        'Field Trips & Outdoor Exploration',
-        'Project-Based Problem Solving',
-        'Real-World Application & Inquiry'
+        'SILK Take-Home Activity Kits',
+        'Educational Excursions & Nature Walks',
+        'Cross-Curricular Thematic Projects',
+        'Curiosity-Driven Lab Experiments'
       ]
     },
     {
@@ -240,9 +240,9 @@ export default function Home() {
       description: 'Smart 3D classrooms, AI & Robotics innovation labs and digital tools designed to deepen understanding.',
       bgGradient: 'linear-gradient(135deg, #1A237E 0%, #283593 100%)',
       points: [
-        'Interactive 3D Smart Boards in Every Classroom',
-        'Robotics & AI Innovation Labs',
-        'X-Wall Interactive Learning Panels',
+        'HD Interactive Panels in Every Classroom',
+        'Coding, Sensors & Microcontroller Projects',
+        'Edutainment Wall Interactive Learning',
         '360° Real-Time Parent Mobile App Access'
       ]
     },
@@ -255,7 +255,7 @@ export default function Home() {
         'Pickleball, Cricket, Taekwondo & Athletics',
         'Performing Arts, Music & Theatre Studio',
         'Zonal & National Level Competition Platform',
-        'Holistic Physical & Emotional Well-being'
+        'Certified Coaches & Annual Tejas Sports Meet'
       ]
     },
     {
@@ -282,7 +282,7 @@ export default function Home() {
     },
     {
       icon: '🖊️',
-      title: 'X-Wall & Speak-O-Pen',
+      title: 'Edutainment Wall & Speak-O-Pen',
       tagline: 'Immersive learning wall + smart pronunciation tools for language mastery.',
     },
     {

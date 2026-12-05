@@ -143,42 +143,42 @@ export default function About() {
                 title: 'Seamless Pathway', 
                 desc: 'Playgroup to Higher Education — a continuous, guided journey under our unified brand umbrella with Rishihood University.',
                 bgGradient: 'linear-gradient(135deg, #880e4f 0%, #ad1457 100%)',
-                points: ['Playgroup to Higher Education', 'Unified Group: Bachpan, AHWS & Rishihood', 'Continuous Guided Mentorship', 'Smooth Transitioning Across Stages']
+                points: ['Bachpan Play School foundational entry', 'Smooth stage-wise academic transitions', 'Long-term mentorship through Class XII', 'Direct higher-education connect']
               },
               { 
                 icon: '🤖', 
                 title: 'Future-Ready Tech', 
-                desc: 'Smart classrooms, X-Wall, Speak-O-Pen, AI Labs and Robotics integration woven into the daily curriculum for every student.',
+                desc: 'Smart classrooms, Edutainment Wall, Speak-O-Pen, AI Labs and Robotics integration woven into the daily curriculum for every student.',
                 bgGradient: 'linear-gradient(135deg, #0d47a1 0%, #1565c0 100%)',
-                points: ['AI & Robotics Integration', 'X-Wall Interactive Learning Wall', 'Speak-O-Pen Smart Pronunciation', 'Smart Classrooms with 3D Tech']
+                points: ['3D immersive visual learning modules', 'Hands-on coding & robotics kits', 'Audio-assisted smart pronunciation', 'Gamified Edutainment Wall activities']
               },
               { 
                 icon: '🎭', 
                 title: 'Performing Arts', 
                 desc: 'Theatre, Dance, Music & Art programmes with professional teachers, external competitions and stage exposure from an early age.',
                 bgGradient: 'linear-gradient(135deg, #4a148c 0%, #6a1b9a 100%)',
-                points: ['Theatre & Stage Performance', 'Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Sculpture Studios']
+                points: ['Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Sculpture Studios', 'Annual Day & Inter-School Showcases']
               },
               { 
                 icon: '🏋️', 
                 title: '9-Sport Portfolio', 
                 desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo and Chess — for all-round athletic excellence.',
                 bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
-                points: ['Pickleball & Tennis Courts', 'Outdoor Basketball & Football', 'Cricket Nets & Volleyball', 'Taekwondo & Strategic Chess']
+                points: ['Dedicated certified sports coaches', 'CBSE Zonal & National level participation', 'Annual Tejas Sports Meet & house games', 'Purpose-built outdoor courts & indoor arenas']
               },
               { 
                 icon: '🧠', 
                 title: 'Counselling Support', 
                 desc: 'In-house counsellor Dr. Rashmi Bajaj Singh (28+ yrs exp) provides individual, group and parent enrichment sessions year-round.',
                 bgGradient: 'linear-gradient(135deg, #e65100 0%, #f57c00 100%)',
-                points: ['28+ Yrs Experienced In-House Counsellor', 'Individual & Group Student Sessions', 'Parent Enrichment Workshops', 'Behavioural & Emotional Guidance']
+                points: ['Behavioural & emotional guidance', 'Stress & exam-anxiety management', 'Confidential one-on-one student care', 'Age-appropriate life-skills & storytelling']
               },
               { 
                 icon: '🚀', 
                 title: 'Decode Startup', 
                 desc: 'Students pitch real business ideas to investors and receive initial funding — building entrepreneurs while still in school.',
                 bgGradient: 'linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%)',
-                points: ['Entrepreneurship in School', 'Real Business Idea Pitching', 'Initial Seed Funding Support', 'Financial & Innovation Literacy']
+                points: ['Financial & innovation literacy', 'Business modelling & market research', 'Mentorship from industry professionals', 'Hands-on prototyping & team leadership']
               },
             ].map((item, i) => (
               <WhyCard key={i} item={item} />
