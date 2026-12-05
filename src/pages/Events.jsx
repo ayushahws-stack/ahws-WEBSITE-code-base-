@@ -21,7 +21,7 @@ export default function Events() {
       img: './images/times_of_india_nov_2025.jpeg',
       title: 'Times of India Feature – Learners Step Into a World of Creativity',
       date: 'November 22, 2025',
-      desc: <>Delhi Times featured AHWS Pitampura highlighting our 21<sup>st</sup>-century experiential learning, green campus initiatives, STEAM education and leadership of Director Ms. Rosy Ahuja.</>,
+      desc: <>Delhi Times featured AHWS Pitampura highlighting our 21<sup>st</sup> century experiential learning, green campus initiatives, STEAM education and leadership of Director Ms. Rosy Ahuja.</>,
       objectPosition: 'center 65%',
       images: [
         './images/times_of_india_nov_2025.jpeg'
