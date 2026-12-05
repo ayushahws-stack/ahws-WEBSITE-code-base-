@@ -56,7 +56,7 @@ export default function About() {
       {/* Leadership Messages */}
       <section className="leadership-section" id="leadership">
         <div className="container">
-          <h2 className="section-title">Leadership With Vision</h2>
+          <h2 className="section-title">Leadership with Vision</h2>
           <div className="divider-line" />
           <div className="leadership-grid">
             {leaders.map((leader, idx) => (

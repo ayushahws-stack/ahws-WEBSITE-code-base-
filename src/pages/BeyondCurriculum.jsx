@@ -54,7 +54,7 @@ export default function BeyondCurriculum() {
   const coScholasticPrograms = [
     {
       icon: '🚀',
-      title: 'Decode Startup — Entrepreneurial Leadership',
+      title: 'Decode Startup: Entrepreneurial Leadership',
       tag: 'Enterprise & Leadership',
       desc: 'Our signature Decode Startup programme helps students grow into future leaders by enabling them to design, implement and present business ideas to actual investors. Upon approval, concepts receive initial seed funding to turn ideas into feasible startup ventures.',
       image: './images/new%20AHWS%20Website%20Photos/Home/Students%20using%20Smart%20Classrooms/IMG_8540.jpg',
@@ -62,7 +62,7 @@ export default function BeyondCurriculum() {
     },
     {
       icon: '🎙️',
-      title: 'Wordsworth — Digital Language Lab',
+      title: 'Wordsworth: Digital Language Lab',
       tag: 'Linguistic Excellence',
       desc: 'Equipped with Words Worth, the most innovative language learning software, offering grade-specific content for extensive practice in vocabulary, pronunciation, spelling correction and elimination of mother tongue interference (MTI).',
       image: './WEBSITE GALLERY/other images/Computer lab.jpg'

@@ -34,7 +34,7 @@ export default function ContactUs() {
           <div className="contact-grid">
             {/* Info */}
             <div className="contact-info">
-              <h2 className="info-heading">Get In Touch</h2>
+              <h2 className="info-heading">Get in Touch</h2>
               <p className="info-intro">
                 We'd love to hear from you! Whether you have a question about admissions, curriculum, or anything else, our team is ready to answer all your questions.
               </p>

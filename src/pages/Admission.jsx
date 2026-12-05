@@ -313,7 +313,7 @@ export default function Admission() {
 
             {/* SEO-indexable age criteria summary */}
             <div className="age-criteria-summary" style={{ maxWidth: '800px', margin: '32px auto 0', padding: '24px 28px', background: 'rgba(0, 33, 71, 0.04)', borderRadius: '12px', borderLeft: '4px solid #002147' }}>
-              <h3 style={{ color: '#002147', fontSize: '1.1rem', marginBottom: '12px' }}>Age Criteria at a Glance — Session 2027–28</h3>
+              <h3 style={{ color: '#002147', fontSize: '1.1rem', marginBottom: '12px' }}>Age Criteria at a Glance (Session 2027–28)</h3>
               <p style={{ color: '#475569', lineHeight: '1.7', fontSize: '0.95rem', margin: 0 }}>
                 Admission eligibility at Academic Heights World School, Pitampura is determined by the child's age as of 31st March of the academic year.
                 For <strong>Nursery</strong>, the child should be <strong>3+ years</strong>; for <strong>KG (Kindergarten)</strong>, <strong>4+ years</strong>;

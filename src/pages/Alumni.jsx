@@ -93,7 +93,7 @@ export default function Alumni() {
             {/* Expandable Form */}
             {showForm && (
               <div id="alumni-reg-form" className="alumni-network-form-wrapper fade-in-up">
-                <h3 className="alumni-form-title">Join The Alumni Network</h3>
+                <h3 className="alumni-form-title">Join the Alumni Network</h3>
                 {status && <div className="form-status">{status}</div>}
 
                 <form onSubmit={handleSubmit} className="alumni-network-form">
