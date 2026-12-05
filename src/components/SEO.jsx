@@ -139,10 +139,12 @@ export default function SEO() {
       <meta name="description" content={meta.description} />
       <link rel="canonical" href={canonicalUrl} />
       
+      <meta property="og:type" content="website" />
       <meta property="og:site_name" content="Academic Heights World School" />
       <meta property="og:locale" content="en_IN" />
       <meta property="og:title" content={meta.title} />
       <meta property="og:description" content={meta.description} />
+      <meta property="og:image" content="https://ahws.edu.in/WEBSITE%20GALLERY/other%20images/AHWS%20logo.png" />
       <meta property="og:url" content={canonicalUrl} />
       
       <meta name="twitter:title" content={meta.title} />
