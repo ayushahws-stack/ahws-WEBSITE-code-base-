@@ -33,7 +33,7 @@ const routeMetadata = {
   },
   '/facilities': {
     title: 'Explore Facilities & 360° Virtual Tour | AHWS Pitampura',
-    description: 'Explore AHWS campus facilities and upcoming 360° virtual reality campus tour. Library, Science & AI Labs, Sports Arena and Smart Classrooms.'
+    description: 'Explore AHWS campus facilities and our immersive 360° virtual reality campus tour. Library, Science & AI Labs, Sports Arena and Smart Classrooms.'
   },
   '/gallery': {
     title: 'Photo & Video Gallery | Academic Heights World School',

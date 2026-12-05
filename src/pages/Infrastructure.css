@@ -531,6 +531,18 @@
   letter-spacing: 0.3px;
 }
 
+.vt-launch-btn {
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.vt-launch-btn:hover {
+  background: #FFD426;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 199, 0, 0.55);
+}
+
 @media (max-width: 768px) {
   .virtual-tour-card {
     padding: 34px 20px;

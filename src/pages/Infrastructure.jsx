@@ -9,7 +9,7 @@ export default function Infrastructure() {
     <main className="infrastructure-page">
       <PageBanner title="Infrastructure & Facilities" image="./WEBSITE GALLERY/other images/LIBRARY 01.png" />
       
-      {/* 360° Virtual Tour Showcase - Coming Soon */}
+      {/* 360° Virtual Tour Showcase */}
       <section className="virtual-tour-section" id="virtual-tour">
         <div className="container">
           <div className="virtual-tour-card">
@@ -17,11 +17,11 @@ export default function Infrastructure() {
               <span className="pulse-dot" />
               <span>360° Virtual Reality Tour</span>
             </div>
-            <h2 className="virtual-tour-title">360° Virtual Tour — Coming Soon</h2>
+            <h2 className="virtual-tour-title">360° Virtual Campus Tour</h2>
             <p className="virtual-tour-desc">
-              We are actively developing an immersive, ultra-high-definition 360° virtual campus tour of Academic Heights World School. 
-              Soon, parents and students will be able to take a self-guided walkthrough through our smart classrooms, science and AI innovation laboratories, 
-              library, basketball arena and green eco-campus from the comfort of their home on any mobile, desktop, or VR headset.
+              Explore Academic Heights World School through our immersive, ultra-high-definition 360° virtual campus tour.
+              Take a self-guided walkthrough through our smart classrooms, science and AI innovation laboratories,
+              library, basketball arena and green eco-campus from the comfort of your home on any mobile, desktop or VR headset.
             </p>
             <div className="virtual-tour-highlights">
               <div className="vt-highlight-item">
@@ -46,7 +46,14 @@ export default function Infrastructure() {
               </div>
             </div>
             <div className="virtual-tour-status">
-              <span className="vt-status-pill">🚀 Launching Soon • Experience AHWS from Anywhere</span>
+              <a
+                href="https://ahwschool.dharamgraphics.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="vt-status-pill vt-launch-btn"
+              >
+                🚀 Launch 360° Virtual Tour ↗
+              </a>
             </div>
           </div>
         </div>

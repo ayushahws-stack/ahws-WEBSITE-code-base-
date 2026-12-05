@@ -542,10 +542,13 @@ export default function Home() {
             <div className="infra-vt-inner">
               <div className="infra-vt-tag">
                 <span className="pulse-dot" />
-                <strong>360° Virtual Tour</strong> — Coming Soon!
+                <strong>360° Virtual Tour</strong> — Now Live!
               </div>
               <p>Experience an immersive digital walkthrough of our campus, smart classrooms, robotics labs and athletic arena from home.</p>
-              <Link to="/facilities" className="infra-vt-link">Explore Facilities &amp; Virtual Tour →</Link>
+              <div style={{ display: 'flex', gap: '18px', flexWrap: 'wrap', justifyContent: 'center' }}>
+                <a href="https://ahwschool.dharamgraphics.in/" target="_blank" rel="noopener noreferrer" className="infra-vt-link">Launch 360° Virtual Tour ↗</a>
+                <Link to="/facilities" className="infra-vt-link">Explore All Facilities →</Link>
+              </div>
             </div>
           </div>
           <p className="infra-intro">
