@@ -119,7 +119,7 @@ export default function Curriculum() {
       classes: '3 Years (Age 8-11)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Primary%20students/IMG_8601.jpg',
       fallback: './WEBSITE GALLERY/other images/Kids walking to school .png',
-      desc: 'Discovery and Interactive Learning. Building a strong base in foundational literacy, numeracy and cognitive skills through thematic and experiential approaches.',
+      desc: 'Discovery and Interactive Learning. Building a strong base in foundational literacy, numeracy and cognitive skills through thematic and inquiry based approaches.',
     },
     {
       icon: '🧪',
@@ -141,7 +141,7 @@ export default function Curriculum() {
 
   const pedagogyApproaches = [
     { icon: '🤝', title: 'Thematic Approach (8 Themes)', desc: 'Eight unifying themes designed to help learners become sensitive, compassionate, confident and globally responsible citizens.' },
-    { icon: '🎯', title: 'Project & Experiential Learning', desc: 'Encouraging exploration, discovery and critical thinking through curiosity-driven projects and real-world problem solving.' },
+    { icon: '🎯', title: 'Project & Inquiry Based Learning', desc: 'Encouraging exploration, discovery and critical thinking through curiosity-driven projects and real-world problem solving.' },
     { icon: '🧩', title: 'Multiple Intelligences Framework', desc: 'Responding to different learning styles based on Howard Gardner\'s theory of Multiple Intelligences.' },
     { icon: '🎨', title: 'Art Integrated Education', desc: 'Combining visual arts, music, movement & drama to make academic concepts meaningful and memorable.' },
     { icon: '💻', title: 'Education 4.0 & Smart Tech', desc: <>Rethinking education for the 21<sup>st</sup> century with technology, digital interactive tools &amp; experiential learning.</> },
@@ -306,7 +306,7 @@ export default function Curriculum() {
           <div className="learning-journey-grid">
             {[
               { num: '01', title: 'LEARN', desc: 'Absorbing core concepts through engaging, developmentally appropriate foundational pedagogy.' },
-              { num: '02', title: 'EXPLORE', desc: 'Investigating ideas deeply through project-based discovery and curiosity-driven exploration.' },
+              { num: '02', title: 'EXPLORE', desc: 'Investigating ideas deeply through project-based discovery and curiosity-driven inquiry.' },
               { num: '03', title: 'CREATE', desc: 'Applying integrated knowledge to construct original thoughts, prototypes and real-world solutions.' },
               { num: '04', title: 'COLLABORATE', desc: 'Working dynamically alongside peers to develop teamwork, empathy and social intelligence.' },
               { num: '05', title: 'LEAD', desc: 'Taking initiative, communicating confidently and owning personal educational milestones.' },

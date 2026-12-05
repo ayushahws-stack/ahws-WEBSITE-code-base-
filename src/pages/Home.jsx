@@ -213,7 +213,7 @@ export default function Home() {
     {
       icon: '🌱',
       title: 'Learning Beyond the Textbook',
-      description: 'Experiential, hands-on learning through DIY kits, field trips and real-world project discovery.',
+      description: 'Experiential, inquiry based learning through hands-on DIY kits, field trips and real-world project discovery.',
       bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
       points: [
         'SILK Take-Home Activity Kits',
