@@ -127,7 +127,7 @@ export default function Curriculum() {
       classes: '3 Years (Age 11-14)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Primary%20students/IMG_8602.jpg',
       fallback: './WEBSITE GALLERY/other images/science lab.jpeg',
-      desc: 'Learning by experience and analysis. Emphasis on conceptual understanding across Sciences, Mathematics, Social Studies and Languages with project-based learning.',
+      desc: 'Learning by experience and analysis. Emphasis on conceptual understanding across sciences, mathematics, social studies and languages with project-based learning.',
     },
     {
       icon: '🧠',

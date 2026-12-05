@@ -29,15 +29,15 @@ const routeMetadata = {
   },
   '/infrastructure': {
     title: 'World-Class Infrastructure & Facilities | AHWS',
-    description: 'Explore AHWS campus facilities: 150 CCTV cameras, 6,000+ book library, Science & AI Robotics labs, Basketball courts and air-conditioned smart classrooms.'
+    description: 'Explore AHWS campus facilities: 150 CCTV cameras, 6,000+ book library, science & AI robotics labs, basketball courts and air-conditioned smart classrooms.'
   },
   '/facilities': {
     title: 'Explore Facilities & 360° Virtual Tour | AHWS Pitampura',
-    description: 'Explore AHWS campus facilities and our immersive 360° virtual reality campus tour. Library, Science & AI Labs, Sports Arena and Smart Classrooms.'
+    description: 'Explore AHWS campus facilities and our immersive 360° virtual reality campus tour. library, science & AI labs, sports arena and smart classrooms.'
   },
   '/gallery': {
     title: 'Photo & Video Gallery | Academic Heights World School',
-    description: 'View photos and videos of AHWS Sports Day, Annual Celebrations, Science Exhibitions, Achievers and vibrant campus life.'
+    description: 'View photos and videos of AHWS Sports Day, annual celebrations, science exhibitions, achievers and vibrant campus life.'
   },
   '/events': {
     title: 'News & Event Highlights | AHWS Delhi',
@@ -57,7 +57,7 @@ const routeMetadata = {
   },
   '/mandatory-disclosure': {
     title: 'CBSE Mandatory Disclosure | Academic Heights World School',
-    description: 'Public transparency documents as per CBSE guidelines: Affiliation letters, NOC, Society registration, Building Safety, Fire Safety and DEO certificates.'
+    description: 'Public transparency documents as per CBSE guidelines: affiliation letters, NOC, society registration, building safety, fire safety and DEO certificates.'
   },
   '/careers': {
     title: 'Careers & Job Openings | Academic Heights World School',
@@ -93,7 +93,7 @@ const routeMetadata = {
   },
   '/tc-database': {
     title: 'Transfer Certificate Database | AHWS Pitampura',
-    description: 'Search and download student Transfer Certificates (TC) officially issued by Academic Heights World School.'
+    description: 'Search and download student transfer certificates (TC) officially issued by Academic Heights World School.'
   }
 };
 

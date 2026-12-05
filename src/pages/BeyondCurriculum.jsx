@@ -190,7 +190,7 @@ export default function BeyondCurriculum() {
             </div>
             <div style={{ background: '#F4F6F9', padding: '22px', borderRadius: '10px', borderLeft: '4px solid #D4AF37' }}>
               <h4 style={{ color: '#1B2A4A', fontWeight: '700', marginBottom: '8px' }}>CBSE Zonal Medals</h4>
-              <p style={{ color: '#555', fontSize: '0.9rem', lineHeight: '1.5' }}>Gold and Silver medallists in CBSE Zonal Taekwondo and Athletics championships.</p>
+              <p style={{ color: '#555', fontSize: '0.9rem', lineHeight: '1.5' }}>Gold and silver medallists in CBSE Zonal Taekwondo and Athletics championships.</p>
             </div>
             <div style={{ background: '#F4F6F9', padding: '22px', borderRadius: '10px', borderLeft: '4px solid #2E7D32' }}>
               <h4 style={{ color: '#1B2A4A', fontWeight: '700', marginBottom: '8px' }}>100% Student Participation</h4>

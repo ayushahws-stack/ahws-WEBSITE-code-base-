@@ -115,7 +115,7 @@ export default function About() {
               <p>Academic Heights World School takes pride in upholding the tradition of <strong>Bachpan Play School</strong> and <strong>Academic Heights World School (AHWS)</strong>, both of which have carved a distinguished name in the arena of education throughout India. AHWS was established in 2009 and marked the beginning of a remarkable institution where time-honoured legacy gracefully evolved to align with the demands of the 21<sup>st</sup> century.</p>
               <p>AHWS is a proud member of the <strong>120+ school Academic Heights Chain</strong> across India. We believe education is vital to creating all-round personalities who serve society in the coming years. We put strong emphasis on developing students' curiosity, reasoning skills, communication and leadership abilities, fostering creative thinking where learners interact and discover through hands-on experiences.</p>
               <p>Technology plays a vital role in our school. Through modern teaching techniques, a forward-thinking curriculum and leading technology, we equip our students with the necessary skills for today's fast-changing world. Our methodology encompasses <strong>holistic development</strong> (intellectually, emotionally, socially and physically), shaping compassionate and well-adjusted individuals alongside academic excellence.</p>
-              <p>Our goal is to prepare students for the demands of tomorrow. As part of a unified brand family incorporating Bachpan Play School, Academic Heights World School and <strong>Rishihood University</strong>, we offer a seamless educational pathway from Playgroup all the way to Higher Education, ensuring continuous, guided growth for every learner.</p>
+              <p>Our goal is to prepare students for the demands of tomorrow. As part of a unified brand family incorporating Bachpan Play School, Academic Heights World School and <strong>Rishihood University</strong>, we offer a seamless educational pathway from Playgroup all the way to higher education, ensuring continuous, guided growth for every learner.</p>
             </div>
             <div className="journey-images-wrap">
               <div className="journey-image">
@@ -141,21 +141,21 @@ export default function About() {
               { 
                 icon: '🏫', 
                 title: 'Seamless Pathway', 
-                desc: 'Playgroup to Higher Education: a continuous, guided journey under our unified brand umbrella with Rishihood University.',
+                desc: 'Playgroup to higher education: a continuous, guided journey under our unified brand umbrella with Rishihood University.',
                 bgGradient: 'linear-gradient(135deg, #880e4f 0%, #ad1457 100%)',
                 points: ['Bachpan Play School foundational entry', 'Smooth stage-wise academic transitions', 'Long-term mentorship through Class XII', 'Direct higher-education connect']
               },
               { 
                 icon: '🤖', 
                 title: 'Future-Ready Tech', 
-                desc: 'Smart classrooms, Edutainment Wall, Speak-O-Pen, AI Labs and Robotics integration woven into the daily curriculum for every student.',
+                desc: 'Smart classrooms, Edutainment Wall, Speak-O-Pen, AI labs and robotics integration woven into the daily curriculum for every student.',
                 bgGradient: 'linear-gradient(135deg, #0d47a1 0%, #1565c0 100%)',
                 points: ['3D immersive visual learning modules', 'Hands-on coding & robotics kits', 'Audio-assisted smart pronunciation', 'Gamified Edutainment Wall activities']
               },
               { 
                 icon: '🎭', 
                 title: 'Visual & Performing Arts', 
-                desc: 'Theatre, Dance, Music & Art programmes with professional teachers, external competitions and stage exposure from an early age.',
+                desc: 'Theatre, dance, music and art programmes with professional teachers, external competitions and stage exposure from an early age.',
                 bgGradient: 'linear-gradient(135deg, #4a148c 0%, #6a1b9a 100%)',
                 points: ['Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Sculpture Studios', 'Annual Day & Inter-School Showcases']
               },
@@ -291,7 +291,7 @@ export default function About() {
               <h3>Dr. Rashmi Bajaj Singh</h3>
               <p className="counsellor-title">School Counsellor & Parental Coach</p>
               <p className="counsellor-exp">📅 28+ Years of Experience in Education & Guidance</p>
-              <p className="counsellor-bio">A dedicated Counsellor and Parental Coach supporting our learners' emotional and holistic development. Dr. Singh provides individual and group counselling sessions, storytelling activities and life-skill programmes.</p>
+              <p className="counsellor-bio">A dedicated counsellor and parental coach supporting our learners' emotional and holistic development. Dr. Singh provides individual and group counselling sessions, storytelling activities and life-skill programmes.</p>
             </div>
             <div className="counselling-services">
               <div className="counselling-services-col">

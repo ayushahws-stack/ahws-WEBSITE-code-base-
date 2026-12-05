@@ -145,7 +145,7 @@ const dayTimeline = [
   {
     time: "05",
     title: "Concept Introduction",
-    desc: "Academics taught through hands-on MI tools, Interactive Panels and our Edutainment Wall.",
+    desc: "Academics taught through hands-on MI tools, interactive panels and our Edutainment Wall.",
     icon: "💡"
   },
   {
@@ -237,7 +237,7 @@ export default function Home() {
     {
       icon: '💻',
       title: 'Technology with Purpose',
-      description: 'Smart 3D classrooms, AI & Robotics innovation labs and digital tools designed to deepen understanding.',
+      description: 'Smart 3D classrooms, AI & robotics innovation labs and digital tools designed to deepen understanding.',
       bgGradient: 'linear-gradient(135deg, #1A237E 0%, #283593 100%)',
       points: [
         'HD Interactive Panels in Every Classroom',
@@ -306,7 +306,7 @@ export default function Home() {
       icon: '🎭',
       title: 'Visual & Performing Arts',
       tagline: 'Creative & Artistic Excellence',
-      desc: 'Theatre, Dance, Music & Art with professional coaches and stage exposure.',
+      desc: 'Theatre, dance, music and art with professional coaches and stage exposure.',
     },
     {
       icon: '🏅',
@@ -329,7 +329,7 @@ export default function Home() {
     { 
       title: 'Science Laboratories', 
       icon: '🔬', 
-      desc: 'Fully equipped Physics, Chemistry, Composite and Biology labs with advanced safety features.',
+      desc: 'Fully equipped physics, chemistry, composite and biology labs with advanced safety features.',
       image: './images/pages/Home/Science Experiment/20251030_104810.jpg.jpeg',
       fallback: './images/gallery/other images/science lab.jpeg'
     },
@@ -497,7 +497,7 @@ export default function Home() {
               Learn • Explore • Lead • Thrive
             </div>
             <h1 className="hero-main-title">
-              Choosing the Right School is One of the Most Important Decisions
+              Choosing the Right School is One of the Most Important Decision
             </h1>
             <p className="hero-description">
               At Academic Heights World School, we nurture curious, confident and grounded learners through conceptual, experiential and competency-based education.
@@ -638,7 +638,7 @@ export default function Home() {
             <div className="mv-card">
               <div className="mv-icon">💎</div>
               <h3>Our Values</h3>
-              <p>Excellence, Integrity, Innovation, Compassion and Collaboration: these core values guide every aspect of our educational approach, shaping students into well-rounded individuals ready for tomorrow's challenges.</p>
+              <p>Excellence, integrity, innovation, compassion and collaboration: these core values guide every aspect of our educational approach, shaping students into well-rounded individuals ready for tomorrow's challenges.</p>
             </div>
           </div>
         </div>
