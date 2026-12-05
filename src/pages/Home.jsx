@@ -225,7 +225,7 @@ export default function Home() {
     {
       icon: '💡',
       title: 'Competency & Skills Development',
-      description: 'Fostering 21st-century 4C skills — Critical Thinking, Creativity, Collaboration and Communication.',
+      description: <>Fostering 21<sup>st</sup>-century 4C skills — Critical Thinking, Creativity, Collaboration and Communication.</>,
       bgGradient: 'linear-gradient(135deg, #b71c1c 0%, #c62828 100%)',
       points: [
         'Decode Startup Entrepreneurship Programme',

@@ -144,7 +144,7 @@ export default function Curriculum() {
     { icon: '🎯', title: 'Project & Inquiry-Based Learning', desc: 'Encouraging exploration, discovery and critical thinking through curiosity-driven projects and real-world problem solving.' },
     { icon: '🧩', title: 'Multiple Intelligences Framework', desc: 'Responding to different learning styles based on Howard Gardner\'s theory of Multiple Intelligences.' },
     { icon: '🎨', title: 'Art Integrated Education', desc: 'Combining visual arts, music, movement & drama to make academic concepts meaningful and memorable.' },
-    { icon: '💻', title: 'Education 4.0 & Smart Tech', desc: 'Rethinking education for the 21st century with technology, digital interactive tools & experiential learning.' },
+    { icon: '💻', title: 'Education 4.0 & Smart Tech', desc: <>Rethinking education for the 21<sup>st</sup> century with technology, digital interactive tools &amp; experiential learning.</> },
     { icon: '🌱', title: 'NIPUN & NCF-2023 Compliance', desc: 'Full alignment with National Curriculum Framework (NCF-2023) and NIPUN Bharat Mission for foundational literacy.' },
   ]
 

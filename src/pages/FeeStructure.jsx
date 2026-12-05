@@ -76,7 +76,7 @@ const FeeStructure = () => {
 
           <div className="fee-actions">
             <Link to="/admission" className="btn btn-primary">Apply Now</Link>
-            <a href="https://ah5000.skeducations.com/" target="_blank" rel="noopener noreferrer" className="btn btn-outline">Pay via 360 App</a>
+            <a href="https://ah5000.skeducations.com/" target="_blank" rel="noopener noreferrer" className="btn btn-outline">Pay via 360° App</a>
           </div>
         </div>
       </section>

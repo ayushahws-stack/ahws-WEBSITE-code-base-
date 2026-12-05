@@ -68,7 +68,7 @@ export default function Footer() {
             <ul className="footer-links">
               <li>
                 <a href="https://ah5000.skeducations.com/" target="_blank" rel="noopener noreferrer" className="footer-link">
-                  <span className="link-arrow">›</span> 360 App Login
+                  <span className="link-arrow">›</span> 360° App Login
                 </a>
               </li><br />
               <li>

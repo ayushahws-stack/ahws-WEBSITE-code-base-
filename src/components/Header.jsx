@@ -236,7 +236,7 @@ export default function Header() {
           </div>
           <div className="topbar-right">
             <div className="topbar-portals">
-              <a href="https://ah5000.skeducations.com/" target="_blank" rel="noopener noreferrer" className="portal-link">360 App Login</a>
+              <a href="https://ah5000.skeducations.com/" target="_blank" rel="noopener noreferrer" className="portal-link">360° App Login</a>
             </div>
             <div className="topbar-social">
               <a href="https://www.facebook.com/profile.php?id=61555732875904" target="_blank" rel="noopener noreferrer" aria-label="Facebook">

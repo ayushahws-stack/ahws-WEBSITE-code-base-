@@ -125,7 +125,7 @@ export default function BeyondCurriculum() {
 
           {/* 21st Century Skills (The 4 C's) */}
           <div className="skills-21c-box" style={{ marginTop: '56px' }}>
-            <h3>21st Century Competencies (The 4 C's Framework)</h3>
+            <h3>21<sup>st</sup> Century Competencies (The 4 C's Framework)</h3>
             <div className="skills-21c-grid">
               <div className="skill-21c-pill"><span className="pill-emoji">🎨</span> Creativity &amp; Innovation</div>
               <div className="skill-21c-pill"><span className="pill-emoji">🤝</span> Collaboration &amp; Teamwork</div>

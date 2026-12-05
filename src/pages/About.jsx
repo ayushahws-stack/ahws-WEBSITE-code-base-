@@ -112,7 +112,7 @@ export default function About() {
           <div className="divider-line" />
           <div className="journey-grid">
             <div className="journey-text">
-              <p>Academic Heights World School takes pride in upholding the tradition of <strong>Bachpan Play School</strong> and <strong>Academic Heights World School (AHWS)</strong> — both of which have carved a distinguished name in the arena of education throughout India. AHWS was established in 2009 and marked the beginning of a remarkable institution where time-honoured legacy gracefully evolved to align with the demands of the 21st century.</p>
+              <p>Academic Heights World School takes pride in upholding the tradition of <strong>Bachpan Play School</strong> and <strong>Academic Heights World School (AHWS)</strong> — both of which have carved a distinguished name in the arena of education throughout India. AHWS was established in 2009 and marked the beginning of a remarkable institution where time-honoured legacy gracefully evolved to align with the demands of the 21<sup>st</sup> century.</p>
               <p>AHWS is a proud member of the <strong>120+ school Academic Heights Chain</strong> across India. We believe education is vital to creating all-round personalities who serve society in the coming years. We put strong emphasis on developing students' curiosity, reasoning skills, communication and leadership abilities — fostering creative thinking where learners interact and discover through hands-on experiences.</p>
               <p>Technology plays a vital role in our school. Through modern teaching techniques, a forward-thinking curriculum and leading technology, we equip our students with the necessary skills for today's fast-changing world. Our methodology encompasses <strong>holistic development</strong> — intellectually, emotionally, socially and physically — shaping compassionate and well-adjusted individuals alongside academic excellence.</p>
               <p>Our goal is to prepare students for the demands of tomorrow. As part of a unified brand family incorporating Bachpan Play School, Academic Heights World School and <strong>Rishihood University</strong>, we offer a seamless educational pathway from Playgroup all the way to Higher Education, ensuring continuous, guided growth for every learner.</p>
@@ -197,7 +197,7 @@ export default function About() {
               <h2 className="section-title" style={{ textAlign: 'left' }}>360° Mobile App</h2>
               <div className="divider-line" style={{ margin: '12px 0 24px' }} />
               <p className="app360-desc">
-                The 360 app was introduced to revolutionise children's education, enabling flexible study, anytime. It empowers parents to monitor their child's progress through teacher reports, for a holistic learning experience.
+                The 360° app was introduced to revolutionise children's education, enabling flexible study, anytime. It empowers parents to monitor their child's progress through teacher reports, for a holistic learning experience.
               </p>
               <h4 className="app360-subheading">AN ALL-IN-ONE SYSTEM FOR YOUR SCHOOL</h4>
               <p className="app360-desc">

@@ -69,7 +69,7 @@ const faqData = [
   },
   {
     question: "How do you communicate with parents about the child’s progress?",
-    answer: "Parents are regularly updated through our school communication app (AHWS 360 app), PTMs and teacher interactions. We believe that the school and parents should work as a team."
+    answer: "Parents are regularly updated through our school communication app (AHWS 360° app), PTMs and teacher interactions. We believe that the school and parents should work as a team."
   },
   {
     question: "How frequently are PTMs conducted?",

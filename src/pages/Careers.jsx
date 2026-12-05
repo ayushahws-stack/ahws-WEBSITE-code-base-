@@ -43,7 +43,7 @@ export default function Careers() {
             <div className="culture-card">
               <div className="culture-icon">💻</div>
               <h4>Tech Training Without Headaches</h4>
-              <p>We use advanced daily classroom technologies (Bright Class, 360 App, PRI Smart and Edutainment Wall). We provide structured, hands-on, casual training sessions to ensure all staff are fully confident and comfortable without tech-induced stress.</p>
+              <p>We use advanced daily classroom technologies (Bright Class, 360° App, PRI Smart and Edutainment Wall). We provide structured, hands-on, casual training sessions to ensure all staff are fully confident and comfortable without tech-induced stress.</p>
             </div>
             <div className="culture-card">
               <div className="culture-icon">✨</div>
