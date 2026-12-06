@@ -10,7 +10,7 @@ export default function Committees() {
         <div className="container">
           <div className="notice-box">
             <span className="notice-icon">🛡️</span>
-            <p><strong>Notice:</strong> The safety and well-being of our students are our highest priority. The following committees are active as per CBSE guidelines.</p>
+            <p><strong>Notice:</strong> The safety and well-being of our students is our highest priority. The following committees are active as per the CBSE guidelines.</p>
           </div>
         </div>
       </section>

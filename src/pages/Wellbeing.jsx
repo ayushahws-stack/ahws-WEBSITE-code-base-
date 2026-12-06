@@ -239,7 +239,6 @@ export default function Wellbeing() {
                     </div>
                   </div>
                   <h4>{c.name}</h4>
-                  <span className="counsellor-role">{c.role}</span>
                   <span className="counsellor-click-hint">Click to Enlarge Photo</span>
                 </div>
               ))}
@@ -306,7 +305,6 @@ export default function Wellbeing() {
                     </div>
                   </div>
                   <div className="cg-item-content">
-                    <h5>{s.title}</h5>
                     <span className="cg-tag-pill">{s.tag}</span>
                   </div>
                 </div>
