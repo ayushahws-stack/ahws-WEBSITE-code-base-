@@ -439,7 +439,7 @@ export default function Home() {
   const galleryImages = [
     { src: './images/pages/Home/Science Experiment/20251030_105844.jpg.jpeg', fallback: './images/gallery/other images/science lab.jpeg', alt: 'Science Lab', title: 'Science Laboratory' },
     { src: './images/pages/Home/Students working in Robotics & AI Lab/IMG_8552.jpg', fallback: './images/common/Robotics 1.jpeg', alt: 'Robotics Lab', title: 'Robotics & AI Innovation Lab' },
-    { src: './images/pages/We Teach Life/Students planting trees or in the green campus/20250724_085455.jpg', fallback: './images/common/Green campus.png', alt: 'Green Campus', title: 'Lush Green Eco-Campus' },
+    { src: './images/pages/We Teach Life/Students planting trees or in the green campus/20250724_085455.jpg', fallback: './images/common/Green campus.png', alt: 'Green Campus', title: 'Lush Green Campus' },
     { src: './images/pages/Home/Students reading in the Library/IMG-20260712-WA0218.jpg', fallback: './images/common/library 1.jpeg', alt: 'Library', title: 'Library & Resource Centre' },
     { src: './images/pages/Home/Students using Smart Classrooms/IMG_8541.jpg', fallback: './images/gallery/other images/smart class room with 3D modes in the smart screen .jpeg', alt: 'Classroom', title: 'Smart Classrooms' },
     { src: './images/pages/Home/Sports/CAM  1 1700T01.JPG', fallback: './images/common/Basketball 1.jpeg', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },

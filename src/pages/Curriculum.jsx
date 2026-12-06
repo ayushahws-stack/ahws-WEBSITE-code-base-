@@ -64,7 +64,7 @@ export default function Curriculum() {
       code: 'S-SPEAK-O-PEN',
       icon: '🖊️',
       title: 'Interactive Audio Pen',
-      desc: 'Our Speak-O-Pen uses advanced audio technology to enhance learning, offering 6 lakh+ files for improved comprehension and pronunciation.'
+      desc: 'Our Speak-O-Pen uses advanced audio technology to enhance learning, offering 6 lakh+ files for improved pronunciation and comprehension.'
     },
     {
       num: 3,

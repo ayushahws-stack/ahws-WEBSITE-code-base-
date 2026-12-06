@@ -230,8 +230,8 @@ export default function Infrastructure() {
                 onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./images/Green campus.png"; }}
               />
               <div className="amenity-content">
-                <h3>🌳 Lush Green Eco-Campus</h3>
-                <p>Spacious, eco-friendly green grounds providing a clean, inspiring environment for play, learning and outdoor activities.</p>
+                <h3>🌳 Lush Green Campus</h3>
+                <p>Spacious green grounds providing a clean, inspiring environment for play, learning and outdoor activities.</p>
               </div>
             </div>
             <div className="amenity-card fadeInUp delay-1">
@@ -243,14 +243,14 @@ export default function Infrastructure() {
               />
               <div className="amenity-content">
                 <h3>💡 Smart Classrooms</h3>
-                <p>Every classroom is fully air-conditioned and equipped with interactive smart boards and 3D learning models.</p>
+                <p>Every classroom is fully air-conditioned and equipped with AI-enabled interactive smart boards and 3D learning models.</p>
               </div>
             </div>
             <div className="amenity-card fadeInUp delay-2">
               <img src="./WEBSITE GALLERY/other images/First-Aid education.jpeg" alt="First Aid & Safety" className="amenity-card-img" />
               <div className="amenity-content">
                 <h3>🏥 Health &amp; Safety First</h3>
-                <p>Comprehensive first-aid education, a fully equipped medical room and active safety protocols for student well-being.</p>
+                <p>First-aid education, a specific medical room and active safety protocols for student well-being.</p>
               </div>
             </div>
           </div>
