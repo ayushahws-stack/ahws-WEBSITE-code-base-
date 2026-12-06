@@ -27,10 +27,57 @@
   font-size: 0.95rem;
 }
 
+.fee-class-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.fee-class-pill {
+  padding: 10px 22px;
+  border-radius: 50px;
+  background: var(--white);
+  color: var(--primary);
+  border: 1.5px solid var(--primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.fee-class-pill:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.fee-tables-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.fee-class-block {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.fee-class-title {
+  text-align: center;
+  color: var(--primary);
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-bottom: 18px;
+}
+
 .table-responsive {
   width: 100%;
-  max-width: 800px;
-  margin: 0 auto 40px auto;
+  max-width: 960px;
+  margin: 0 auto;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   box-shadow: var(--shadow);
@@ -41,12 +88,30 @@
 
 .fee-table {
   width: 100%;
-  min-width: 500px;
+  min-width: 640px;
   border-collapse: collapse;
 }
 
+.pdf-style-table th {
+  padding: 16px 18px;
+  background: var(--primary);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.pdf-style-table th:first-child {
+  text-align: left;
+}
+
+.pdf-style-table th:last-child {
+  border-right: none;
+}
+
 .pdf-style-table td {
-  padding: 16px 24px;
+  padding: 14px 18px;
   border-bottom: 1px solid var(--border);
   border-right: 1px solid var(--border);
   color: var(--text-dark);
@@ -58,28 +123,49 @@
 }
 
 .fee-label {
-  text-transform: uppercase;
-  width: 50%;
+  width: 28%;
+  text-align: left;
 }
 
 .fee-amount {
-  width: 25%;
+  width: 16%;
   text-align: center;
+  white-space: nowrap;
 }
 
 .fee-frequency {
-  width: 25%;
+  width: 16%;
   text-align: center;
   color: var(--text-muted);
 }
 
-.table-section-header td {
+.fee-duration-total {
+  width: 24%;
   text-align: center;
-  background: rgba(0, 33, 71, 0.05);
+  vertical-align: middle;
+  font-weight: 700;
+  color: var(--primary);
+  background: rgba(0, 33, 71, 0.03);
+  white-space: nowrap;
+}
+
+.fee-total-row td {
+  background: rgba(0, 33, 71, 0.06);
   font-weight: 800;
-  text-decoration: underline;
-  padding: 20px;
-  border-bottom: 1px solid var(--border);
+  color: var(--primary);
+  border-bottom: none;
+}
+
+.fee-total-label {
+  text-align: right;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.fee-total-amount {
+  text-align: center;
+  font-size: 1.05rem;
+  white-space: nowrap;
 }
 
 .fee-actions {
