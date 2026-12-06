@@ -47,7 +47,7 @@ export default function Blog() {
     },
     { 
       id: 6,
-      title: 'Language Mastery & Confidence in Words Worth Language Lab', 
+      title: 'Language Mastery & Confidence in Wordsworth Language Lab', 
       category: 'Technology & AI',
       excerpt: 'Eliminating mother tongue interference and developing fluent public speaking skills using interactive digital audio tools.', 
       img: './WEBSITE GALLERY/other images/Computer lab.jpg' 

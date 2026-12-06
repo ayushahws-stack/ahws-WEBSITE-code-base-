@@ -64,7 +64,7 @@ export default function BeyondCurriculum() {
       icon: '🎙️',
       title: 'Wordsworth: Digital Language Lab',
       tag: 'Linguistic Excellence',
-      desc: 'Equipped with Words Worth, the most innovative language learning software, offering grade-specific content for extensive practice in vocabulary, pronunciation, spelling correction and elimination of mother tongue interference (MTI).',
+      desc: 'Equipped with Wordsworth, the most innovative language learning software, offering grade-specific content for extensive practice in vocabulary, pronunciation, spelling correction and elimination of mother tongue interference (MTI).',
       image: './WEBSITE GALLERY/other images/Computer lab.jpg'
     },
     {
