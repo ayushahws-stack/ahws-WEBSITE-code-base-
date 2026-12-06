@@ -274,7 +274,7 @@ export default function Home() {
 
   const uniquenessData = [
     {
-      icon: './images/gallery/other images/Sprout logo.png',
+      icon: './WEBSITE GALLERY/other images/Sprout logo.png',
       title: 'SPROUT Curriculum',
       tagline: 'Our exclusive in-house curriculum aligned with NEP-2020',
       desc: 'Our signature, in-house SPROUT curriculum integrates scholastic and co-scholastic pedagogies, life skills, value education, critical thinking and future-ready abilities, aligned with NEP-2020, NCF-2023 and the NIPUN Bharat Mission.',
@@ -296,7 +296,7 @@ export default function Home() {
       tagline: 'Hands-on STEM learning with real robotic kits and programming.',
     },
     {
-      icon: './images/gallery/other images/360 app logo .png',
+      icon: './WEBSITE GALLERY/other images/360 app logo .png',
       title: '360° Mobile App',
       tagline: 'Complete Parent & School Automation',
       desc: 'Fully encompassing automation solution with role-customised portals for parents, teachers and students. Monitor daily progress, attendance, academic reports and school communications in real-time.',
@@ -323,43 +323,43 @@ export default function Home() {
       title: 'Smart Classrooms', 
       icon: '💻', 
       desc: 'Interactive digital boards, ergonomic seating and 3D digital learning tools.',
-      image: './images/pages/Home/Students using Smart Classrooms/IMG_8540.jpg',
-      fallback: './images/gallery/other images/smart class room with 3D modes in the smart screen .jpeg'
+      image: './images/new%20AHWS%20Website%20Photos/Home/Students using Smart Classrooms/IMG_8540.jpg',
+      fallback: './WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg'
     },
     { 
       title: 'Science Laboratories', 
       icon: '🔬', 
       desc: 'Fully equipped physics, chemistry, composite and biology labs with advanced safety features.',
-      image: './images/pages/Home/Science Experiment/20251030_104810.jpg.jpeg',
-      fallback: './images/gallery/other images/science lab.jpeg'
+      image: './images/new%20AHWS%20Website%20Photos/Home/Science Experiment/20251030_104810.jpg.jpeg',
+      fallback: './WEBSITE GALLERY/other images/science lab.jpeg'
     },
     { 
       title: 'Robotics Lab', 
       icon: '🤖', 
       desc: 'Hands-on robotics kits and coding tools for designing, building and programming practical robots.',
-      image: './images/pages/Home/Students working in Robotics & AI Lab/AI.jpeg',
-      fallback: './images/gallery/other images/robotics lab.jpeg'
+      image: './images/new%20AHWS%20Website%20Photos/Home/Students working in Robotics & AI Lab/AI.jpeg',
+      fallback: './WEBSITE GALLERY/other images/robotics lab.jpeg'
     },
     { 
       title: 'Library', 
       icon: '📚', 
       desc: 'A vast collection of academic books, journals, fiction and digital resources.',
-      image: './images/pages/Home/Students reading in the Library/IMG-20260712-WA0217.jpg',
-      fallback: './images/common/library 1.jpeg'
+      image: './images/new%20AHWS%20Website%20Photos/Home/Students reading in the Library/IMG-20260712-WA0217.jpg',
+      fallback: './images/library 1.jpeg'
     },
     { 
       title: 'Sports', 
       icon: '🏅', 
       desc: 'Pickleball court, outdoor basketball court, outdoor football field and cricket nets.',
-      image: './images/pages/Home/Sports/CAM  1 1696T01.JPG',
-      fallback: './images/common/Basketball 1.jpeg'
+      image: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM  1 1696T01.JPG',
+      fallback: './images/Basketball 1.jpeg'
     },
     { 
       title: 'Art & Music Studios', 
       icon: '🎨', 
       desc: 'Dedicated spaces for painting, sculpture, classical music and dance.',
-      image: './images/pages/Home/Students in Art & Music Studios/CAM  1 1935T01.JPG',
-      fallback: './images/gallery/other images/kid making art.jpeg'
+      image: './images/new%20AHWS%20Website%20Photos/Home/Students in Art & Music Studios/CAM  1 1935T01.JPG',
+      fallback: './WEBSITE GALLERY/other images/kid making art.jpeg'
     },
   ]
 
@@ -371,7 +371,7 @@ export default function Home() {
       duration: '0:29',
       speaker: 'AHWS Parent Community',
       youtubeId: 'l4U246_1EXg',
-      src: './images/pages/Home/Testimonials/20260324_095112 (1).mp4',
+      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_095112 (1).mp4',
       highlight: 'Warm atmosphere, personalised care and foundational excellence.'
     },
     {
@@ -381,7 +381,7 @@ export default function Home() {
       duration: '0:18',
       speaker: 'Primary Wing Parent',
       youtubeId: 'bE4JHoZbJl0',
-      src: './images/pages/Home/Testimonials/20260324_095326.mp4',
+      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_095326.mp4',
       highlight: 'Rapid improvement in spoken expression and social confidence.'
     },
     {
@@ -391,7 +391,7 @@ export default function Home() {
       duration: '0:22',
       speaker: 'AHWS Parent Feedback',
       youtubeId: 'Cl6OWcZ0phc',
-      src: './images/pages/Home/Testimonials/20260324_095911.mp4',
+      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_095911.mp4',
       highlight: 'Equal focus on academic rigour, sports and arts development.'
     },
     {
@@ -401,7 +401,7 @@ export default function Home() {
       duration: '0:23',
       speaker: 'Early Childhood Parent',
       youtubeId: 'vCmW2C53S8s',
-      src: './images/pages/Home/Testimonials/20260324_111900.mp4',
+      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_111900.mp4',
       highlight: 'Safe campus environment, attentive teachers and caring mentorship.'
     },
     {
@@ -411,7 +411,7 @@ export default function Home() {
       duration: '0:30',
       speaker: 'Middle Wing Parent',
       youtubeId: 'mqET9cpzXFo',
-      src: './images/pages/Home/Testimonials/20260324_112138.mp4',
+      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_112138.mp4',
       highlight: 'Hands-on practical projects that make children truly love school.'
     },
     {
@@ -421,7 +421,7 @@ export default function Home() {
       duration: '0:44',
       speaker: 'AHWS Parent Community',
       youtubeId: 'RZt2xw9BJW0',
-      src: './images/pages/Home/Testimonials/20260324_112451.mp4',
+      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_112451.mp4',
       highlight: 'Inculcating core moral values, discipline and compassionate outlook.'
     },
     {
@@ -431,18 +431,18 @@ export default function Home() {
       duration: '0:51',
       speaker: 'Senior Wing Parent',
       youtubeId: '38Sh-4oAPl8',
-      src: './images/pages/Home/Testimonials/20260324_113037.mp4',
+      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_113037.mp4',
       highlight: '360° holistic growth shaping children into well-rounded leaders.'
     }
   ]
 
   const galleryImages = [
-    { src: './images/pages/Home/Science Experiment/20251030_105844.jpg.jpeg', fallback: './images/gallery/other images/science lab.jpeg', alt: 'Science Lab', title: 'Science Laboratory' },
-    { src: './images/pages/Home/Students working in Robotics & AI Lab/IMG_8552.jpg', fallback: './images/common/Robotics 1.jpeg', alt: 'Robotics Lab', title: 'Robotics & AI Innovation Lab' },
-    { src: './images/pages/We Teach Life/Students planting trees or in the green campus/20250724_085455.jpg', fallback: './images/common/Green campus.png', alt: 'Green Campus', title: 'Lush Green Campus' },
-    { src: './images/pages/Home/Students reading in the Library/IMG-20260712-WA0218.jpg', fallback: './images/common/library 1.jpeg', alt: 'Library', title: 'Library & Resource Centre' },
-    { src: './images/pages/Home/Students using Smart Classrooms/IMG_8541.jpg', fallback: './images/gallery/other images/smart class room with 3D modes in the smart screen .jpeg', alt: 'Classroom', title: 'Smart Classrooms' },
-    { src: './images/pages/Home/Sports/CAM  1 1700T01.JPG', fallback: './images/common/Basketball 1.jpeg', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },
+    { src: './images/new%20AHWS%20Website%20Photos/Home/Science Experiment/20251030_105844.jpg.jpeg', fallback: './WEBSITE GALLERY/other images/science lab.jpeg', alt: 'Science Lab', title: 'Science Laboratory' },
+    { src: './images/new%20AHWS%20Website%20Photos/Home/Students working in Robotics & AI Lab/IMG_8552.jpg', fallback: './images/Robotics 1.jpeg', alt: 'Robotics Lab', title: 'Robotics & AI Innovation Lab' },
+    { src: './images/new%20AHWS%20Website%20Photos/We Teach Life/Students planting trees or in the green campus/20250724_085455.jpg', fallback: './images/Green campus.png', alt: 'Green Campus', title: 'Lush Green Campus' },
+    { src: './images/new%20AHWS%20Website%20Photos/Home/Students reading in the Library/IMG-20260712-WA0218.jpg', fallback: './images/library 1.jpeg', alt: 'Library', title: 'Library & Resource Centre' },
+    { src: './images/new%20AHWS%20Website%20Photos/Home/Students using Smart Classrooms/IMG_8541.jpg', fallback: './WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg', alt: 'Classroom', title: 'Smart Classrooms' },
+    { src: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM  1 1700T01.JPG', fallback: './images/Basketball 1.jpeg', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },
   ]
 
   return (
@@ -463,7 +463,7 @@ export default function Home() {
                 muted={isMuted}
                 loop
                 playsInline
-                poster="./images/gallery/other images/AHWS.png"
+                poster="./WEBSITE GALLERY/other images/AHWS.png"
                 onPlay={() => setIsPlaying(true)}
                 onPause={() => setIsPlaying(false)}
               >

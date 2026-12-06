@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
+import { Link } from 'react-router-dom'
 import './Wellbeing.css'
 import PageBanner from '../components/PageBanner'
 
@@ -72,14 +73,14 @@ export default function Wellbeing() {
       title: "Counsellor with Parent",
       tag: "Parent Counselling Session",
       image: "./images/counseling_support_parents.jpg",
-      fallback: "./WEBSITE GALLERY/other images/parents feedback.png",
+      fallback: "./WEBSITE GALLERY/other images/AHWS.png",
       desc: "Dedicated counselling and parental coaching sessions to support child development, address concerns and build nurturing home environments."
     },
     {
       title: "Counsellor with Student",
       tag: "Student Counselling Session",
       images: drRashmiStudentImages,
-      fallback: "./WEBSITE GALLERY/other images/well being 101.png",
+      fallback: "./WEBSITE GALLERY/other images/AHWS.png",
       desc: "Compassionate, confidential student guidance and emotional well-being sessions to foster self-confidence and personal resilience."
     }
   ]
@@ -311,7 +312,7 @@ export default function Wellbeing() {
               ))}
             </div>
 
-            <a href="/contact" className="btn-primary-ahws" style={{ marginTop: '30px' }}>Reach Out for Support</a>
+            <Link to="/contact" className="btn-primary-ahws" style={{ marginTop: '30px' }}>Reach Out for Support</Link>
           </div>
         </div>
       </section>
