@@ -85,7 +85,7 @@ export default function Infrastructure() {
                 <li>📚 Extensive collection of 6,000+ books across diverse genres</li>
                 <li>💻 Extensive digital resources and e-learning portals</li>
                 <li>🤫 Dedicated quiet reading zones for focused study &amp; research</li>
-                <li>📰 Daily national newspapers &amp; international periodicals</li>
+                <li>📰 Daily national newspapers</li>
               </ul>
             </div>
             <div className="library-gallery">
