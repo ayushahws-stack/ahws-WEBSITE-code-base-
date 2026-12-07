@@ -164,14 +164,14 @@ export default function About() {
                 title: '9-Sport Portfolio', 
                 desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo and Chess for all-round athletic excellence.',
                 bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
-                points: ['Dedicated certified sports coaches', 'CBSE Zonal & National level participation', 'Annual Tejas Sports Meet & house games', 'Purpose-built outdoor courts & indoor arenas']
+                points: ['Dedicated certified sports coaches', 'Zonal & National level participation', 'Annual Tejas Sports Meet', 'Purpose-built outdoor courts & indoor arenas']
               },
               { 
                 icon: '🧠', 
                 title: 'Counselling Support', 
                 desc: 'In-house counsellor Dr. Rashmi Bajaj Singh (28+ yrs exp) provides individual, group and parent enrichment sessions year-round.',
                 bgGradient: 'linear-gradient(135deg, #e65100 0%, #f57c00 100%)',
-                points: ['Behavioural & emotional guidance', 'Exam readiness & confidence building', 'Confidential one-on-one learner care', 'Age-appropriate life-skills & storytelling']
+                points: ['Behavioural & emotional guidance', 'Exam readiness & confidence building', 'Confidential one-on-one learner care', 'Collaborative parent enrichment workshops']
               },
               { 
                 icon: '🚀', 
