@@ -30,7 +30,7 @@ export default function About() {
       name: "Rosy Ahuja",
       role: "Director",
       image: "./images/Ms Rosy Ahuja.png",
-      quote: "Forever learning, forever achieving. The leitmotif of education is to sensitise students to the intricacies of life, giving wings to their dreams.",
+      quote: "Forever learning, forever achieving. The leitmotif of education is to sensitise learners to the intricacies of life, giving wings to their dreams.",
       focus: "Moving from knowledge to skills and wisdom, from competition to cooperation."
     },
     {
@@ -45,7 +45,7 @@ export default function About() {
       role: "Associate Director",
       image: "./images/Mr Harish Nagpal.png",
       quote: "Dreams are seeds. Education nurtures and actions make them bloom.",
-      focus: "Cultivating an environment where values meet excellence and students act with integrity."
+      focus: "Cultivating an environment where values meet excellence and learners act with integrity."
     }
   ];
 
@@ -113,9 +113,9 @@ export default function About() {
           <div className="journey-grid">
             <div className="journey-text">
               <p>Academic Heights World School takes pride in upholding the tradition of <strong>Bachpan Play School</strong> and <strong>Academic Heights World School (AHWS)</strong>, both of which have carved a distinguished name in the arena of education throughout India. AHWS was established in 2009 and marked the beginning of a remarkable institution where time-honoured legacy gracefully evolved to align with the demands of the 21<sup>st</sup> century.</p>
-              <p>AHWS is a proud member of the <strong>120+ school Academic Heights Chain</strong> across India. We believe education is vital to creating all-round personalities who serve society in the coming years. We put strong emphasis on developing students' curiosity, reasoning skills, communication and leadership abilities, fostering creative thinking where learners interact and discover through hands-on experiences.</p>
-              <p>Technology plays a vital role in our school. Through modern teaching techniques, a forward-thinking curriculum and leading technology, we equip our students with the necessary skills for today's fast-changing world. Our methodology encompasses <strong>holistic development</strong> (intellectually, emotionally, socially and physically), shaping compassionate and well-adjusted individuals alongside academic excellence.</p>
-              <p>Our goal is to prepare students for the demands of tomorrow. As part of a unified brand family incorporating Bachpan Play School, Academic Heights World School and <strong>Rishihood University</strong>, we offer a seamless educational pathway from Playgroup all the way to higher education, ensuring continuous, guided growth for every learner.</p>
+              <p>AHWS is a proud member of the <strong>120+ school Academic Heights Chain</strong> across India. We believe education is vital to creating all-round personalities who serve society in the coming years. We put strong emphasis on developing children's curiosity, reasoning skills, communication and leadership abilities, fostering creative thinking where learners interact and discover through hands-on experiences.</p>
+              <p>Technology plays a vital role in our school. Through modern teaching techniques, a forward-thinking curriculum and leading technology, we equip our learners with the necessary skills for today's fast-changing world. Our methodology encompasses <strong>holistic development</strong> (intellectually, emotionally, socially and physically), shaping compassionate and well-adjusted individuals alongside academic excellence.</p>
+              <p>Our goal is to prepare children for the demands of tomorrow. As part of a unified brand family incorporating Bachpan Play School, Academic Heights World School and <strong>Rishihood University</strong>, we offer a seamless educational pathway from Playgroup all the way to higher education, ensuring continuous, guided growth for every learner.</p>
             </div>
             <div className="journey-images-wrap">
               <div className="journey-image">
@@ -171,12 +171,12 @@ export default function About() {
                 title: 'Counselling Support', 
                 desc: 'In-house counsellor Dr. Rashmi Bajaj Singh (28+ yrs exp) provides individual, group and parent enrichment sessions year-round.',
                 bgGradient: 'linear-gradient(135deg, #e65100 0%, #f57c00 100%)',
-                points: ['Behavioural & emotional guidance', 'Exam readiness & confidence building', 'Confidential one-on-one student care', 'Age-appropriate life-skills & storytelling']
+                points: ['Behavioural & emotional guidance', 'Exam readiness & confidence building', 'Confidential one-on-one learner care', 'Age-appropriate life-skills & storytelling']
               },
               { 
                 icon: '🚀', 
                 title: 'Decode Startup', 
-                desc: 'Students pitch real business ideas to investors and receive initial funding, building entrepreneurs while still in school.',
+                desc: 'Learners pitch real business ideas to investors and receive initial funding, building entrepreneurs while still in school.',
                 bgGradient: 'linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%)',
                 points: ['Financial & innovation literacy', 'Business modelling & market research', 'Mentorship from industry professionals', 'Hands-on prototyping & team leadership']
               },
@@ -197,11 +197,11 @@ export default function About() {
               <h2 className="section-title" style={{ textAlign: 'left' }}>360° Mobile App</h2>
               <div className="divider-line" style={{ margin: '12px 0 24px' }} />
               <p className="app360-desc">
-                The 360° app was introduced to revolutionise children's education, enabling flexible study, anytime. It empowers parents to monitor their child's progress through teacher reports, for a holistic learning experience.
+                The 360° app was introduced to revolutionise children's education, enabling flexible study, anytime. It empowers parents to monitor their child's progress through educator reports, for a holistic learning experience.
               </p>
               <h4 className="app360-subheading">AN ALL-IN-ONE SYSTEM FOR YOUR SCHOOL</h4>
               <p className="app360-desc">
-                The Bachpan AHWS 360 Support App is a fully encompassing automation solution designed to meet the specific needs of our students, parents, educators and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
+                The Bachpan AHWS 360 Support App is a fully encompassing automation solution designed to meet the specific needs of our learners, parents, educators and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
               </p>
               <ul className="app360-features">
                 <li>✓ <span>Role-Defined Login Portal</span></li>
@@ -295,7 +295,7 @@ export default function About() {
             </div>
             <div className="counselling-services">
               <div className="counselling-services-col">
-                <h4>🧒 How We Help Students</h4>
+                <h4>🧒 How We Help Learners</h4>
                 <ul>
                   <li>✓ Understand and positively express their feelings</li>
                   <li>✓ Build empathy and emotional resilience</li>

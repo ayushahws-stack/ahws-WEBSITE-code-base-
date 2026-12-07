@@ -43,7 +43,7 @@ export default function Wellbeing() {
     {
       name: "Dr. Rekha Jha",
       role: "Counsellor",
-      badge: "Student Psychological Support",
+      badge: "Learner Psychological Support",
       image: "./images/Dr_Rekha_Jha.jpg",
       fallback: "./WEBSITE GALLERY/other images/AHWS.png",
       desc: "Empowering learners through active listening, mindfulness, self-regulation and holistic emotional wellbeing support."
@@ -51,10 +51,10 @@ export default function Wellbeing() {
     {
       name: "Ms. Urvashi",
       role: "Counsellor",
-      badge: "Student Wellbeing Specialist",
+      badge: "Learner Wellbeing Specialist",
       image: "./images/new%20AHWS%20Website%20Photos/Counselling/Urvashi.jpeg",
       fallback: "./images/Ms_Urvashi.jpg",
-      desc: "Dedicated to student emotional development, early pastoral care and positive behavioural coaching in a compassionate environment."
+      desc: "Dedicated to learner emotional development, early pastoral care and positive behavioural coaching in a compassionate environment."
     }
   ]
 
@@ -77,11 +77,11 @@ export default function Wellbeing() {
       desc: "Dedicated counselling and parental coaching sessions to support child development, address concerns and build nurturing home environments."
     },
     {
-      title: "Counsellor with Student",
-      tag: "Student Counselling Session",
+      title: "Counsellor with Learner",
+      tag: "Learner Counselling Session",
       images: drRashmiStudentImages,
       fallback: "./WEBSITE GALLERY/other images/AHWS.png",
-      desc: "Compassionate, confidential student guidance and emotional well-being sessions to foster self-confidence and personal resilience."
+      desc: "Compassionate, confidential learner guidance and emotional well-being sessions to foster self-confidence and personal resilience."
     }
   ]
 
@@ -101,24 +101,24 @@ export default function Wellbeing() {
       desc: "Our Mentor-Mentee programme ensures that every child is personally known, valued and guided. Faculty mentors provide academic support, emotional guidance and serve as the primary link between the school and parents."
     },
     {
-      title: "Student Well-being & Counselling",
+      title: "Learner Well-being & Counselling",
       icon: "\uD83E\uDDE0",
-      desc: "We provide dedicated on-campus counsellors and safe spaces where students can talk freely about academic challenges, peer relationships and emotional well-being without judgement."
+      desc: "We provide dedicated on-campus counsellors and safe spaces where learners can talk freely about academic challenges, peer relationships and emotional well-being without judgement."
     },
     {
       title: "Life Skills Education",
       icon: "\uD83C\uDF31",
-      desc: "Integrated into our daily curriculum, we teach essential life skills such as resilience, financial literacy, effective communication and critical problem-solving to prepare students for the real world."
+      desc: "Integrated into our daily curriculum, we teach essential life skills such as resilience, financial literacy, effective communication and critical problem-solving to prepare learners for the real world."
     },
     {
       title: "Health & Nutrition",
       icon: "\uD83C\uDF4E",
-      desc: "Our 'Nourish Room' and robust physical education programmes ensure students develop healthy eating habits. We conduct regular health check-ups and promote a balanced, active lifestyle."
+      desc: "Our 'Nourish Room' and robust physical education programmes ensure children develop healthy eating habits. We conduct regular health check-ups and promote a balanced, active lifestyle."
     },
     {
       title: "Values & Character Building",
       icon: "\uD83C\uDF1F",
-      desc: "Through our 'We Teach Life' initiative and daily mindfulness practices, we actively instil core values like empathy, respect, integrity and gratitude into our students' daily lives."
+      desc: "Through our 'We Teach Life' initiative and daily mindfulness practices, we actively instil core values like empathy, respect, integrity and gratitude into our children's daily lives."
     },
     {
       title: "Inclusion & Diversity",
@@ -165,8 +165,8 @@ export default function Wellbeing() {
             <div className="divider-line" />
             <p className="wb-lead-text">
               At Academic Heights World School, we believe that education extends far beyond academics. 
-              Our holistic approach prioritises the emotional, mental and physical well-being of every student. 
-              By providing robust mentoring and an inclusive, safe environment, we empower our students to grow into confident, resilient and compassionate individuals.
+              Our holistic approach prioritises the emotional, mental and physical well-being of every learner. 
+              By providing robust mentoring and an inclusive, safe environment, we empower our learners to grow into confident, resilient and compassionate individuals.
             </p>
           </div>
         </div>
@@ -191,7 +191,7 @@ export default function Wellbeing() {
         <div className="container">
           <div className="counsellor-box">
             <h2>Meet Our Wellness & Counselling Team</h2>
-            <p>Our dedicated wellness and counselling team provides expert guidance to support emotional health, mindfulness and personal development for both students and parents.</p>
+            <p>Our dedicated wellness and counselling team provides expert guidance to support emotional health, mindfulness and personal development for both learners and parents.</p>
             
             <div className="counsellor-profiles">
               {counsellors.map((c, idx) => (

@@ -91,7 +91,7 @@ export default function Results() {
             {[
               { icon: '🎯', value: '100%', label: 'Pass Rate' },
               { icon: '📊', value: '90%+', label: 'Scored Above 80%' },
-              { icon: '⭐', value: '15+', label: 'Students Scored 95%+' },
+              { icon: '⭐', value: '15+', label: 'Learners Scored 95%+' },
               { icon: '🏆', value: '85%', label: 'School Average' },
             ].map((stat, i) => (
               <div key={i} className="stat-card" style={{ animationDelay: `${i * 0.15}s` }}>
@@ -114,7 +114,7 @@ export default function Results() {
               <thead>
                 <tr>
                   <th>Subject</th>
-                  <th>Students Appeared</th>
+                  <th>Learners Appeared</th>
                   <th>Pass %</th>
                   <th>Average Marks</th>
                   <th>Highest Score</th>
@@ -146,7 +146,7 @@ export default function Results() {
               <thead>
                 <tr>
                   <th>Subject</th>
-                  <th>Students Appeared</th>
+                  <th>Learners Appeared</th>
                   <th>Pass %</th>
                   <th>Average Marks</th>
                   <th>Highest Score</th>

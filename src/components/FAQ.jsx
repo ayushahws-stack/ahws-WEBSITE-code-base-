@@ -40,12 +40,12 @@ const faqData = [
     answer: "Yes, sibling concessions may be applicable as per the school’s current policy."
   },
   {
-    question: "What is the school’s total and per-class student strength?",
-    answer: "Our school maintains a balanced student strength so that every child gets proper attention and opportunities to participate. Our school has approximately 500 students and the strength of each class is around 15-20 students per section."
+    question: "What is the school’s total and per-class learner strength?",
+    answer: "Our school maintains a balanced learner strength so that every child gets proper attention and opportunities to participate. Our school has approximately 500 learners and the strength of each class is around 15-20 learners per section."
   },
   {
-    question: "How many teachers are there in one classroom?",
-    answer: "We maintain an appropriate teacher-to-student ratio so that children receive proper guidance and attention. For the foundational age, we provide 2 mother teachers and 1 didi."
+    question: "How many educators are there in one classroom?",
+    answer: "We maintain an appropriate educator-to-learner ratio so that children receive proper guidance and attention. For the foundational age, we provide 2 mother educators and 1 didi."
   },
   {
     question: "What are the school timings?",
@@ -57,7 +57,7 @@ const faqData = [
   },
   {
     question: "Who supervises children during breaks?",
-    answer: "Children are supervised by designated teachers and school staff during breaks and other common-area activities. We ensure that students are appropriately monitored and guided throughout the school day."
+    answer: "Children are supervised by designated educators and school staff during breaks and other common-area activities. We ensure that children are appropriately monitored and guided throughout the school day."
   },
   {
     question: "Is a transport facility available?",
@@ -69,14 +69,14 @@ const faqData = [
   },
   {
     question: "How do you communicate with parents about the child’s progress?",
-    answer: "Parents are regularly updated through our school communication app (AHWS 360° app), PTMs and teacher interactions. We believe that the school and parents should work as a team."
+    answer: "Parents are regularly updated through our school communication app (AHWS 360° app), PTMs and educator interactions. We believe that the school and parents should work as a team."
   },
   {
     question: "How frequently are PTMs conducted?",
     answer: "PTMs are conducted periodically to discuss the child’s academic progress, participation, behaviour and overall development."
   },
   {
-    question: "How can parents communicate with teachers?",
+    question: "How can parents communicate with educators?",
     answer: "Parents can communicate through the school’s designated communication channels and during scheduled interactions/PTMs, while following the school’s communication guidelines and official WhatsApp groups."
   },
   {

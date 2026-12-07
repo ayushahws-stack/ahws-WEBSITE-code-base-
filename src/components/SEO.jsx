@@ -61,7 +61,7 @@ const routeMetadata = {
   },
   '/careers': {
     title: 'Careers & Job Openings | Academic Heights World School',
-    description: 'Join the team at AHWS Pitampura. We are recruiting PGT, TGT, PRT teachers, administrative staff and sports coaches.'
+    description: 'Join the team at AHWS Pitampura. We are recruiting PGT, TGT, PRT educators, administrative staff and sports coaches.'
   },
   '/contact': {
     title: 'Contact Us | Academic Heights World School Pitampura',
@@ -76,8 +76,8 @@ const routeMetadata = {
     description: 'Explore how AHWS imparts life skills, emotional intelligence and real-world leadership qualities through the We Teach Life initiative.'
   },
   '/well-being': {
-    title: 'Student Wellbeing & Counselling Support | AHWS Pitampura',
-    description: 'Learn about student mental health, emotional wellness, parent coaching and guidance under in-house counsellor Dr. Rashmi Bajaj Singh (28+ years experience) at AHWS.'
+    title: 'Learner Well-being & Counselling Support | AHWS Pitampura',
+    description: 'Learn about learner mental health, emotional wellness, parent coaching and guidance under in-house counsellor Dr. Rashmi Bajaj Singh (28+ years experience) at AHWS.'
   },
   '/faqs': {
     title: 'FAQs | Academic Heights World School Pitampura',
@@ -93,7 +93,7 @@ const routeMetadata = {
   },
   '/tc-database': {
     title: 'Transfer Certificate Database | AHWS Pitampura',
-    description: 'Search and download student transfer certificates (TC) officially issued by Academic Heights World School.'
+    description: 'Search and download learner transfer certificates (TC) officially issued by Academic Heights World School.'
   }
 };
 

@@ -10,12 +10,12 @@ export default function BeyondCurriculum() {
 
   // Enrichment Pillars (From SPROUT PPT Slide 6)
   const enrichmentPillars = [
-    { icon: '🛠️', title: 'Kaushal Vikas & Kaushal Bodh', desc: 'Experiential & competency-based skill development preparing students with practical real-world abilities.' },
+    { icon: '🛠️', title: 'Kaushal Vikas & Kaushal Bodh', desc: 'Experiential & competency-based skill development preparing learners with practical real-world abilities.' },
     { icon: '🎨', title: 'Art Integrated Education', desc: 'Music, movement, visual arts and theatrical expression integrated into daily academic concepts.' },
     { icon: '💖', title: 'Value-Based Education', desc: 'Instilling empathy, kindness, gratitude, integrity and social responsibility from early childhood.' },
     { icon: '🗣️', title: 'Language & Phonics', desc: 'Comprehensive listening, speaking, reading and writing programmes fostering multi-lingual fluency.' },
     { icon: '👨‍👩‍👧', title: 'Parent Partnership', desc: 'Active parent involvement through regular workshops, feedback forums and collaborative events.' },
-    { icon: '🏆', title: 'Co-Scholastic & Clubs', desc: 'Diverse student clubs building leadership, public speaking, enterprise and talent discovery.' },
+    { icon: '🏆', title: 'Co-Scholastic & Clubs', desc: 'Diverse learner clubs building leadership, public speaking, enterprise and talent discovery.' },
   ]
 
   const sportsPortfolio = [
@@ -49,7 +49,7 @@ export default function BeyondCurriculum() {
       icon: '🚀',
       title: 'Decode Startup: Entrepreneurial Leadership',
       tag: 'Enterprise & Leadership',
-      desc: 'Our signature Decode Startup programme helps students grow into future leaders by enabling them to design, implement and present business ideas to actual investors. Upon approval, concepts receive initial seed funding to turn ideas into feasible startup ventures.',
+      desc: 'Our signature Decode Startup programme helps learners grow into future leaders by enabling them to design, implement and present business ideas to actual investors. Upon approval, concepts receive initial seed funding to turn ideas into feasible startup ventures.',
       image: './images/new%20AHWS%20Website%20Photos/Home/Students%20using%20Smart%20Classrooms/IMG_8540.jpg',
       fallback: './WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg'
     },
@@ -64,7 +64,7 @@ export default function BeyondCurriculum() {
       icon: '🎭',
       title: 'Theatre & Performing Arts',
       tag: 'Stage Exposure & Empathy',
-      desc: 'Uniquely formulated to empower students to overcome stage fear, instil unshakeable self-confidence and master emotional expressiveness. Young performers tackle social issues on stage to build deep human empathy and community awareness.',
+      desc: 'Uniquely formulated to empower learners to overcome stage fear, instil unshakeable self-confidence and master emotional expressiveness. Young performers tackle social issues on stage to build deep human empathy and community awareness.',
       image: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/CAM%20%201%201935T01.JPG',
       fallback: './WEBSITE GALLERY/other images/kids Dance .jpg',
       imagePosition: 'center 20%'
@@ -73,7 +73,7 @@ export default function BeyondCurriculum() {
       icon: '🎨',
       title: 'Creativity & Expression through Art',
       tag: 'Visual Arts',
-      desc: 'Our Arts programme empowers students to express themselves freely, build confidence and develop their unique creativity. Young artists explore various mediums, bringing imagination to life.',
+      desc: 'Our Arts programme empowers learners to express themselves freely, build confidence and develop their unique creativity. Young artists explore various mediums, bringing imagination to life.',
       image: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/IMG_8588.jpg',
       fallback: './WEBSITE GALLERY/other images/kid making art.jpeg'
     },
@@ -81,7 +81,7 @@ export default function BeyondCurriculum() {
       icon: '🤖',
       title: 'Robotics & STEAM Innovation',
       tag: 'Tech & Innovation',
-      desc: 'Hands-on learning with robotic kits, microcontrollers and coding activities that empower students to master STEAM skills, logical reasoning and digital enterprise.',
+      desc: 'Hands-on learning with robotic kits, microcontrollers and coding activities that empower learners to master STEAM skills, logical reasoning and digital enterprise.',
       image: './images/new%20AHWS%20Website%20Photos/Beyond%20Curriculum/Robotics/IMG_8552.jpg',
       fallback: './images/Robotics 2.jpeg'
     },
@@ -89,7 +89,7 @@ export default function BeyondCurriculum() {
       icon: '🏆',
       title: 'Sports & Athletics Excellence',
       tag: 'Fitness & Sportsmanship',
-      desc: 'Comprehensive sports training under certified coaches. From track and field to tactical team sports, students build endurance, leadership and sportsmanship.',
+      desc: 'Comprehensive sports training under certified coaches. From track and field to tactical team sports, learners build endurance, leadership and sportsmanship.',
       image: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM%20%201%201696T01.JPG',
       fallback: './WEBSITE GALLERY/Sports Day (17-02-2026)/IMG_20260217_114341.jpeg'
     }
@@ -135,7 +135,7 @@ export default function BeyondCurriculum() {
         <div className="container">
           <h2 className="section-title">Co-Scholastic &amp; Special Programmes</h2>
           <div className="divider-line" />
-          <p className="acad-subtitle">Transformative programmes that build confidence, creativity and enterprise, preparing students not just for exams, but for life.</p>
+          <p className="acad-subtitle">Transformative programmes that build confidence, creativity and enterprise, preparing learners not just for exams, but for life.</p>
           <div ref={programsRef} className={`programs-grid-2x2 ${programsInView ? 'in-view' : ''}`}>
             {coScholasticPrograms.map((prog, i) => (
               <div key={i} className="program-card-v2">
@@ -173,7 +173,7 @@ export default function BeyondCurriculum() {
         <div className="container">
           <h2 className="section-title">Sports &amp; Athletic Excellence</h2>
           <div className="divider-line" />
-          <p className="acad-subtitle">At AHWS, students are guided by certified sports coaches and compete at zonal and national levels. Every student participates in our annual Tejas Sports Meet, building endurance, strategy and sportsmanship.</p>
+          <p className="acad-subtitle">At AHWS, learners are guided by certified sports coaches and compete at zonal and national levels. Every learner participates in our annual Tejas Sports Meet, building endurance, strategy and sportsmanship.</p>
 
           {/* Verified Sports Evidence Metrics */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '20px', margin: '30px 0 40px 0' }}>
@@ -186,8 +186,8 @@ export default function BeyondCurriculum() {
               <p style={{ color: '#555', fontSize: '0.9rem', lineHeight: '1.5' }}>Gold and silver medallists in CBSE Zonal Taekwondo and Athletics championships.</p>
             </div>
             <div style={{ background: '#F4F6F9', padding: '22px', borderRadius: '10px', borderLeft: '4px solid #2E7D32' }}>
-              <h4 style={{ color: '#1B2A4A', fontWeight: '700', marginBottom: '8px' }}>100% Student Participation</h4>
-              <p style={{ color: '#555', fontSize: '0.9rem', lineHeight: '1.5' }}>Every student competes in the annual Tejas Sports Meet and intra-house games.</p>
+              <h4 style={{ color: '#1B2A4A', fontWeight: '700', marginBottom: '8px' }}>100% Learner Participation</h4>
+              <p style={{ color: '#555', fontSize: '0.9rem', lineHeight: '1.5' }}>Every learner competes in the annual Tejas Sports Meet and intra-house games.</p>
             </div>
           </div>
 
@@ -209,7 +209,7 @@ export default function BeyondCurriculum() {
           <h2 className="section-title acad-faculty-title">Our Distinguished Faculty</h2>
           <div className="divider-line" />
           <p className="acad-faculty-desc">
-            At Academic Heights World School, under the visionary leadership of <strong>Mrs. Rachna Anand</strong>, Principal, we are committed to nurturing confident, compassionate and future-ready learners through a balanced approach to academic excellence, values and holistic development. Strengthening this vision, <strong>Ms. Sahibjeet Kaur</strong>, Academic Operation Leader, drives purposeful academic planning, curriculum implementation, innovative teaching-learning practices, competency-based education and continuous teacher development. Our distinguished faculty forms the backbone of AHWS, bringing subject expertise, professional commitment and a learner-centric approach, supported by ICT integration, inclusive education and continuous professional development. Further enriching our commitment to student well-being, <strong>Dr. Rashmi Bajaj Singh</strong>, In-house Counsellor, with over <strong>28 years of experience</strong> in guidance and holistic student development, provides counselling, emotional support and mindfulness initiatives. Together, our leadership, educators and counselling team strive to create an environment where every child feels valued, empowered and inspired to achieve their fullest potential.
+            At Academic Heights World School, under the visionary leadership of <strong>Mrs. Rachna Anand</strong>, Principal, we are committed to nurturing confident, compassionate and future-ready learners through a balanced approach to academic excellence, values and holistic development. Strengthening this vision, <strong>Ms. Sahibjeet Kaur</strong>, Academic Operation Leader, drives purposeful academic planning, curriculum implementation, innovative teaching-learning practices, competency-based education and continuous educator development. Our distinguished faculty forms the backbone of AHWS, bringing subject expertise, professional commitment and a learner-centric approach, supported by ICT integration, inclusive education and continuous professional development. Further enriching our commitment to learner well-being, <strong>Dr. Rashmi Bajaj Singh</strong>, In-house Counsellor, with over <strong>28 years of experience</strong> in guidance and holistic learner development, provides counselling, emotional support and mindfulness initiatives. Together, our leadership, educators and counselling team strive to create an environment where every child feels valued, empowered and inspired to achieve their fullest potential.
           </p>
         </div>
       </section>

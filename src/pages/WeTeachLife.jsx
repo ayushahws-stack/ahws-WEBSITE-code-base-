@@ -20,14 +20,14 @@ const sections = [
     accent: '#002147',
     image: './images/new%20AHWS%20Website%20Photos/We%20Teach%20Life/Students%20planting%20trees%20or%20in%20the%20green%20campus/20250724_085455.jpg',
     fallback: './WEBSITE GALLERY/AHWS Baby Show (02-10-2024)/DSC_0200.jpeg',
-    body: `A child's growth is closely connected to the strength of the community around them. At Academic Heights World School, we work to create an inclusive, caring community where every student, parent and teacher feels valued and genuinely part of something bigger. We believe children learn best when people respect one another, work together and share a sense of purpose.\n\nWhen you become part of the Academic Heights World School family, you become part of an active service community. Our students lead concrete ground initiatives, including:
+    body: `A child's growth is closely connected to the strength of the community around them. At Academic Heights World School, we work to create an inclusive, caring community where every learner, parent and educator feels valued and genuinely part of something bigger. We believe children learn best when people respect one another, work together and share a sense of purpose.\n\nWhen you become part of the Academic Heights World School family, you become part of an active service community. Our learners lead concrete ground initiatives, including:
 
-• Student-Led Book Drives with local library projects
+• Learner-Led Book Drives with local library projects
 • Handmade Paper Bag Drives distributed across Pitampura markets to combat single-use plastics
 • Eco-Awareness & Swachh Bharat Cleanliness Campaigns
 • Intergenerational visits to local eldercare and RWA Health Check-up Camps
 
-We encourage parents, teachers and students to work closely together because children grow best when the people around them are connected. Here, your child will have people who know them, encourage them and stand by them.`,
+We encourage parents, educators and learners to work closely together because children grow best when the people around them are connected. Here, your child will have people who know them, encourage them and stand by them.`,
   },
   {
     id: 'parents',
@@ -43,7 +43,7 @@ We encourage parents, teachers and students to work closely together because chi
     accent: '#FFC700',
     image: './images/new%20AHWS%20Website%20Photos/We%20Teach%20Life/Parent%20and%20child%20interacting%20happily%20at%20school/WhatsApp%20Image%202026-07-18%20at%2011.01.05%20AM%20(2).jpeg',
     fallback: './WEBSITE GALLERY/RWA Health Check-up Camp (28-09-2025)/WhatsApp Image 2025-09-28 at 1.50.55 PM.jpeg',
-    body: `We know that parents are a child's first and most important teachers. Your hopes for your child, the values you want them to carry and the future you imagine for them all matter to us. We do not try to take your place. We work alongside you, as trusted partners who can support your child's learning and growth.\n\nWe value your thoughts, we listen to your concerns and we welcome your involvement in your child's education. We believe children benefit most when families and schools work as partners. When you choose Academic Heights World School, you place an important trust in us and we take that trust seriously. Your hopes for your child become part of what we work towards every day.`,
+    body: `We know that parents are a child's first and most important educators. Your hopes for your child, the values you want them to carry and the future you imagine for them all matter to us. We do not try to take your place. We work alongside you, as trusted partners who can support your child's learning and growth.\n\nWe value your thoughts, we listen to your concerns and we welcome your involvement in your child's education. We believe children benefit most when families and schools work as partners. When you choose Academic Heights World School, you place an important trust in us and we take that trust seriously. Your hopes for your child become part of what we work towards every day.`,
   },
   {
     id: 'educators',
@@ -59,7 +59,7 @@ We encourage parents, teachers and students to work closely together because chi
     quoteBy: 'Henry Brooks Adams',
     accent: '#002147',
     image: './WEBSITE GALLERY/AHWS Baby Show (02-10-2024)/DSC_0257.jpeg',
-    body: `Behind every great student is a teacher who believes in them. At Academic Heights World School, our educators are more than instructors; they are mentors, guides and lifelong learners who genuinely enjoy helping young minds grow. We are proud of our dedicated team and the care they bring to each child, from everyday encouragement to meaningful individual attention.\n\nWe choose our educators for their knowledge, warmth and commitment to the whole child. They create classrooms where curiosity is encouraged, questions are welcomed and children feel comfortable being themselves. Your child will be known, listened to and challenged to grow by teachers who care about their progress and their potential.`,
+    body: `Behind every great learner is an educator who believes in them. At Academic Heights World School, our educators are more than instructors; they are mentors, guides and lifelong learners who genuinely enjoy helping young minds grow. We are proud of our dedicated team and the care they bring to each child, from everyday encouragement to meaningful individual attention.\n\nWe choose our educators for their knowledge, warmth and commitment to the whole child. They create classrooms where curiosity is encouraged, questions are welcomed and children feel comfortable being themselves. Your child will be known, listened to and challenged to grow by educators who care about their progress and their potential.`,
   },
   {
     id: 'helpers',
@@ -89,7 +89,7 @@ We encourage parents, teachers and students to work closely together because chi
     accent: '#002147',
     image: './images/new%20AHWS%20Website%20Photos/We%20Teach%20Life/Students%20planting%20trees%20or%20in%20the%20green%20campus/20250724_085658.jpg',
     fallback: './images/Green campus.png',
-    body: `Children learn best when they feel safe, comfortable and inspired by the space around them. At Academic Heights World School, our environment is designed to encourage curiosity, creativity and a sense of discovery. Our classrooms are airy and welcoming, our green spaces give children room to breathe and every part of the campus is planned with their experience in mind.\n\nA thoughtful learning environment can help children feel calmer, stay focused and enjoy their time at school. We take pride in keeping our spaces clean, comfortable and well equipped for learning, while also giving students opportunities to spend time outdoors and connect with nature. We want every child to walk into school each day feeling that they are in a place where they can learn and belong.`,
+    body: `Children learn best when they feel safe, comfortable and inspired by the space around them. At Academic Heights World School, our environment is designed to encourage curiosity, creativity and a sense of discovery. Our classrooms are airy and welcoming, our green spaces give children room to breathe and every part of the campus is planned with their experience in mind.\n\nA thoughtful learning environment can help children feel calmer, stay focused and enjoy their time at school. We take pride in keeping our spaces clean, comfortable and well equipped for learning, while also giving children opportunities to spend time outdoors and connect with nature. We want every child to walk into school each day feeling that they are in a place where they can learn and belong.`,
   },
   {
     id: 'skills',
@@ -104,7 +104,7 @@ We encourage parents, teachers and students to work closely together because chi
     accent: '#FFC700',
     image: './images/new%20AHWS%20Website%20Photos/Home/Students%20working%20in%20Robotics%20&%20AI%20Lab/AI.jpeg',
     fallback: './WEBSITE GALLERY/other images/Technology_and_App_010.jpg',
-    body: `In a changing world, knowledge alone is not enough. At Academic Heights World School, we also help students build practical skills they can carry into everyday life. These include critical thinking, problem-solving, communication, collaboration and the confident use of technology. Our learning experiences are designed to prepare children for real situations, not simply for tests.\n\nFrom learning how to think deeply and speak with confidence to creating art and working as part of a team, students are encouraged to build a broad range of abilities. Along the way, they develop confidence, flexibility and the belief that they can keep learning and improving. These are qualities that can continue to serve them long after school.`,
+    body: `In a changing world, knowledge alone is not enough. At Academic Heights World School, we also help learners build practical skills they can carry into everyday life. These include critical thinking, problem-solving, communication, collaboration and the confident use of technology. Our learning experiences are designed to prepare children for real situations, not simply for tests.\n\nFrom learning how to think deeply and speak with confidence to creating art and working as part of a team, learners are encouraged to build a broad range of abilities. Along the way, they develop confidence, flexibility and the belief that they can keep learning and improving. These are qualities that can continue to serve them long after school.`,
   },
   {
     id: 'extra-curricular',
@@ -120,7 +120,7 @@ We encourage parents, teachers and students to work closely together because chi
     accent: '#002147',
     image: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/CAM%20%201%201935T01.JPG',
     fallback: './WEBSITE GALLERY/other images/kid making art 02.png',
-    body: `We believe school should give children opportunities to discover interests beyond the regular classroom. At Academic Heights World School, our co-curricular activities give students space to try new things, discover what they enjoy and learn how to work with others. These experiences are an important part of becoming a confident, well-rounded individual.\n\nTaking part in activities outside the classroom teaches children how to cooperate, stay committed and keep going when something is difficult. It also gives them chances to build confidence, friendships and memories they will carry with them. With guidance from our staff, students can explore new interests at their own pace and discover new sides of themselves.`,
+    body: `We believe school should give children opportunities to discover interests beyond the regular classroom. At Academic Heights World School, our co-curricular activities give children space to try new things, discover what they enjoy and learn how to work with others. These experiences are an important part of becoming a confident, well-rounded individual.\n\nTaking part in activities outside the classroom teaches children how to cooperate, stay committed and keep going when something is difficult. It also gives them chances to build confidence, friendships and memories they will carry with them. With guidance from our staff, learners can explore new interests at their own pace and discover new sides of themselves.`,
   },
   {
     id: 'motivation',
@@ -135,7 +135,7 @@ We encourage parents, teachers and students to work closely together because chi
     quoteBy: 'Maya Angelou',
     accent: '#FFC700',
     image: './WEBSITE GALLERY/Dental Check-up Drive (13-05-2026)/IMG_1062.jpeg',
-    body: `A child's mindset can make a meaningful difference to how they approach learning and challenges. At Academic Heights World School, we want students to believe in their ability to grow, to keep going when things are difficult and to have the courage to try again. We celebrate effort and resilience, not just outcomes.\n\nThrough assemblies, stories, encouragement and personal mentoring, we help students develop the confidence to face challenges and pursue their goals. We teach them that setbacks are part of learning and that mistakes can become opportunities to improve. We want every child to leave Academic Heights World School with knowledge, but also with a strong belief in their own ability to learn and grow.`,
+    body: `A child's mindset can make a meaningful difference to how they approach learning and challenges. At Academic Heights World School, we want learners to believe in their ability to grow, to keep going when things are difficult and to have the courage to try again. We celebrate effort and resilience, not just outcomes.\n\nThrough assemblies, stories, encouragement and personal mentoring, we help learners develop the confidence to face challenges and pursue their goals. We teach them that setbacks are part of learning and that mistakes can become opportunities to improve. We want every child to leave Academic Heights World School with knowledge, but also with a strong belief in their own ability to learn and grow.`,
   },
   {
     id: 'gratitude',
@@ -149,7 +149,7 @@ We encourage parents, teachers and students to work closely together because chi
     quoteBy: 'Dietrich Bonhoeffer',
     accent: '#002147',
     image: './WEBSITE GALLERY/Sports Day (17-02-2026)/IMG_20260217_101527.jpeg',
-    body: `We believe gratitude can shape the way children see themselves, other people and the world around them. At Academic Heights World School, we encourage students to notice and appreciate the people, opportunities and experiences that enrich their lives. In doing so, we nurture kindness, empathy and a generous spirit.\n\nAs children learn to be grateful, they can become more aware of the people who support them and more thoughtful in the way they treat others. Gratitude can encourage empathy, resilience and a positive outlook through both good days and difficult ones. At Academic Heights World School, we want academic growth to go hand in hand with becoming a thoughtful, caring human being who can make a positive difference in the world.`,
+    body: `We believe gratitude can shape the way children see themselves, other people and the world around them. At Academic Heights World School, we encourage children to notice and appreciate the people, opportunities and experiences that enrich their lives. In doing so, we nurture kindness, empathy and a generous spirit.\n\nAs children learn to be grateful, they can become more aware of the people who support them and more thoughtful in the way they treat others. Gratitude can encourage empathy, resilience and a positive outlook through both good days and difficult ones. At Academic Heights World School, we want academic growth to go hand in hand with becoming a thoughtful, caring human being who can make a positive difference in the world.`,
   },
 ]
 

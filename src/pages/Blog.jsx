@@ -7,14 +7,14 @@ export default function Blog() {
   const [currentPage, setCurrentPage] = useState(1)
   const postsPerPage = 3
 
-  const categories = ['All', 'Academics & Pedagogy', 'Technology & AI', 'Student Life', 'Sports & Fitness']
+  const categories = ['All', 'Academics & Pedagogy', 'Technology & AI', 'Learner Life', 'Sports & Fitness']
 
   const allBlogs = [
     { 
       id: 1,
       title: 'The Importance of Holistic Education in the 21st Century', 
       category: 'Academics & Pedagogy',
-      excerpt: 'Discover how holistic education prepares students for future challenges beyond academic success, focusing on emotional intelligence and critical thinking.', 
+      excerpt: 'Discover how holistic education prepares learners for future challenges beyond academic success, focusing on emotional intelligence and critical thinking.', 
       img: './images/new%20AHWS%20Website%20Photos/Home/Students%20reading%20in%20the%20Library/IMG-20260712-WA0218.jpg' 
     },
     { 
@@ -27,7 +27,7 @@ export default function Blog() {
     { 
       id: 3,
       title: 'Extracurricular Activities: Shaping Well-Rounded Personalities', 
-      category: 'Student Life',
+      category: 'Learner Life',
       excerpt: 'Why sports, visual & performing arts and music are just as crucial as mathematics and science in early child development.', 
       img: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/CAM%20%201%201935T01.JPG' 
     },
@@ -55,7 +55,7 @@ export default function Blog() {
     { 
       id: 7,
       title: 'Overcoming Stage Fear Through Theatre & Expression', 
-      category: 'Student Life',
+      category: 'Learner Life',
       excerpt: 'How stage exposure and character portrayal help children build empathy, expressiveness and unshakeable self-confidence.', 
       img: './WEBSITE GALLERY/other images/kids Dance .jpg' 
     }

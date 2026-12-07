@@ -79,10 +79,10 @@ export default function Admission() {
                 
                 {/* Section 1: Student Details */}
                 <div className="form-section">
-                  <h4>1. Student Details</h4>
+                  <h4>1. Learner Details</h4>
                   <div className="form-row">
                     <div className="form-group">
-                      <label htmlFor="adm-studentname">Student's Full Name <span style={{ color: '#e74c3c' }}>*</span></label>
+                      <label htmlFor="adm-studentname">Child's Full Name <span style={{ color: '#e74c3c' }}>*</span></label>
                       <input
                         id="adm-studentname"
                         type="text" name="studentname" value={form.studentname}
@@ -337,7 +337,7 @@ export default function Admission() {
                       <td><strong>Lower KG</strong> (Balvatika 2 / Pre School 2)</td>
                       <td>
                         <strong>4+ years up to 5 years</strong>
-                        <span className="age-criteria-note">(For students promoted from Nursery (Balvatika 1 / Pre School 1) 2026 plus New Admissions)</span>
+                        <span className="age-criteria-note">(For learners promoted from Nursery (Balvatika 1 / Pre School 1) 2026 plus New Admissions)</span>
                       </td>
                     </tr>
                     <tr>
@@ -351,7 +351,7 @@ export default function Admission() {
                       <td><strong>Class I</strong></td>
                       <td>
                         <strong>5+ years up to 6 years</strong>
-                        <span className="age-criteria-note">(For students promoted from KG 2026–27)</span>
+                        <span className="age-criteria-note">(For learners promoted from KG 2026–27)</span>
                       </td>
                     </tr>
                   </tbody>
@@ -373,7 +373,7 @@ export default function Admission() {
           <div className="divider-line" />
           <p className="process-intro">
             We are deeply honoured that you are considering AHWS as the best CBSE school in Delhi for your child's education.
-            Our admission process is designed to identify students who align with our values, contribute to fostering a diverse
+            Our admission process is designed to identify learners who align with our values, contribute to fostering a diverse
             and inclusive community and possess a strong enthusiasm for learning.
           </p>
           <div className="steps-grid">

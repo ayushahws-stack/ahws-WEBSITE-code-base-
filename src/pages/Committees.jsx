@@ -10,7 +10,7 @@ export default function Committees() {
         <div className="container">
           <div className="notice-box">
             <span className="notice-icon">🛡️</span>
-            <p><strong>Notice:</strong> The safety and well-being of our students is our highest priority. The following committees are active as per the CBSE guidelines.</p>
+            <p><strong>Notice:</strong> The safety and well-being of our learners is our highest priority. The following committees are active as per the CBSE guidelines.</p>
           </div>
         </div>
       </section>
@@ -35,13 +35,13 @@ export default function Committees() {
                   </thead>
                   <tbody>
                     <tr><td>Ms. Rachna Anand</td><td>Chairperson (Principal)</td></tr>
-                    <tr><td>Ms. Manpreet</td><td>Nodal Teacher (Coordinator)</td></tr>
+                    <tr><td>Ms. Manpreet</td><td>Nodal Educator (Coordinator)</td></tr>
                     <tr><td>Dr. Rashmi Bajaj</td><td>Counsellor</td></tr>
                     <tr><td>Ms. Deepshikha Gupta</td><td>NGO Representative</td></tr>
-                    <tr><td>Ms. Veena Bajpai</td><td>PGT Teacher</td></tr>
-                    <tr><td>Mr. Deepak Sanoria</td><td>TGT Teacher</td></tr>
+                    <tr><td>Ms. Veena Bajpai</td><td>PGT Educator</td></tr>
+                    <tr><td>Mr. Deepak Sanoria</td><td>TGT Educator</td></tr>
                     <tr><td>Ms. Babita / Ms. Jyoti Sahu</td><td>Parent Representatives</td></tr>
-                    <tr><td>Hiten / Swati</td><td>Student Representatives (Class XII)</td></tr>
+                    <tr><td>Hiten / Swati</td><td>Learner Representatives (Class XII)</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -95,12 +95,12 @@ export default function Committees() {
                     <tr><td>Ms. Sandeep Gulati</td><td>Coordinator</td></tr>
                     <tr><td>Ms. Manpreet</td><td>Coordinator</td></tr>
                     <tr><td>Dr. Rashmi Bajaj</td><td>Counsellor</td></tr>
-                    <tr><td>Ms. Veena Bajpai</td><td>PGT Teacher</td></tr>
-                    <tr><td>Mr. Deepak Sanoria</td><td>TGT Teacher</td></tr>
+                    <tr><td>Ms. Veena Bajpai</td><td>PGT Educator</td></tr>
+                    <tr><td>Mr. Deepak Sanoria</td><td>TGT Educator</td></tr>
                     <tr><td>Mr. Rajesh Kumar Singh</td><td>PTA Representative</td></tr>
                     <tr><td>Dr. Akanksha</td><td>Medical Practitioner</td></tr>
                     <tr><td>Mr. Akash</td><td>Legal Representative</td></tr>
-                    <tr><td>Student Representatives</td><td>Class XI Students</td></tr>
+                    <tr><td>Learner Representatives</td><td>Class XI Learners</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -125,8 +125,8 @@ export default function Committees() {
                     <tr><td>Ms. Sandeep Gulati</td><td>Coordinator</td></tr>
                     <tr><td>Ms. Manpreet</td><td>Coordinator</td></tr>
                     <tr><td>Dr. Rashmi Bajaj</td><td>Counsellor</td></tr>
-                    <tr><td>Ms. Veena Bajpai</td><td>PGT Teacher</td></tr>
-                    <tr><td>Mr. Sachin Solanki</td><td>PET Teacher</td></tr>
+                    <tr><td>Ms. Veena Bajpai</td><td>PGT Educator</td></tr>
+                    <tr><td>Mr. Sachin Solanki</td><td>PET Educator</td></tr>
                     <tr><td>Mr. Deepak Sanoria</td><td>Transport In-Charge</td></tr>
                     <tr><td>Dr. Akanksha</td><td>Medical Practitioner</td></tr>
                     <tr><td>Mr. Akash</td><td>Legal Representative</td></tr>
@@ -152,11 +152,11 @@ export default function Committees() {
                   </thead>
                   <tbody>
                     <tr><td>Ms. Rachna Anand</td><td>Principal</td></tr>
-                    <tr><td>Mr. Deepak Sanoria</td><td>Nodal Teacher In-Charge</td></tr>
+                    <tr><td>Mr. Deepak Sanoria</td><td>Nodal Educator In-Charge</td></tr>
                     <tr><td>Ms. Veena Bajpai</td><td>Health Coordinator</td></tr>
                     <tr><td>Mr. Rajesh Kumar Singh</td><td>PTA Member</td></tr>
-                    <tr><td>Swati / Hiten</td><td>Student Members</td></tr>
-                    <tr><td>Dhruv / Mansi / Bhumika</td><td>Student Members</td></tr>
+                    <tr><td>Swati / Hiten</td><td>Learner Members</td></tr>
+                    <tr><td>Dhruv / Mansi / Bhumika</td><td>Learner Members</td></tr>
                   </tbody>
                 </table>
               </div>
@@ -169,7 +169,7 @@ export default function Committees() {
                 <p className="subtitle">We are here to listen and help</p>
               </div>
               <div className="committee-card-body grievance-info">
-                <p>Parents and students can reach out to the Grievance Redressal Cell for any concerns regarding academics, administration, or safety.</p>
+                <p>Parents and learners can reach out to the Grievance Redressal Cell for any concerns regarding academics, administration, or safety.</p>
                 <div className="contact-methods">
                   <div className="contact-method">
                     <strong>Email:</strong> <a href="mailto:info@ahws.edu.in" style={{ color: 'var(--primary)', fontWeight: 600 }}>info@ahws.edu.in</a>

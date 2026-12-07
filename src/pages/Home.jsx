@@ -261,13 +261,13 @@ export default function Home() {
     {
       icon: '🤝',
       title: 'Personalised Guidance & Mentoring',
-      description: 'Dedicated student counselling, career guidance and mentor-mentee support so every child thrives.',
+      description: 'Dedicated learner counselling, career guidance and mentor-mentee support so every child thrives.',
       bgGradient: 'linear-gradient(135deg, #4a148c 0%, #7b1fa2 100%)',
       points: [
         'In-House Professional Child Counselling',
         'Individual Academic & Emotional Support',
         'Stream Selection & Career Guidance',
-        'Strong Parent-Teacher Partnership Forums'
+        'Strong Parent-Educator Partnership Forums'
       ]
     },
   ]
@@ -299,7 +299,7 @@ export default function Home() {
       icon: './WEBSITE GALLERY/other images/360 app logo .png',
       title: '360° Mobile App',
       tagline: 'Complete Parent & School Automation',
-      desc: 'Fully encompassing automation solution with role-customised portals for parents, teachers and students. Monitor daily progress, attendance, academic reports and school communications in real-time.',
+      desc: 'Fully encompassing automation solution with role-customised portals for parents, educators and learners. Monitor daily progress, attendance, academic reports and school communications in real-time.',
       hero: true,
     },
     {
@@ -402,7 +402,7 @@ export default function Home() {
       speaker: 'Early Childhood Parent',
       youtubeId: 'vCmW2C53S8s',
       src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_111900.mp4',
-      highlight: 'Safe campus environment, attentive teachers and caring mentorship.'
+      highlight: 'Safe campus environment, attentive educators and caring mentorship.'
     },
     {
       id: 5,
@@ -416,7 +416,7 @@ export default function Home() {
     },
     {
       id: 6,
-      title: 'Student Growth, Values & Mentorship',
+      title: 'Learner Growth, Values & Mentorship',
       category: 'Parent Experience',
       duration: '0:44',
       speaker: 'AHWS Parent Community',
@@ -458,7 +458,7 @@ export default function Home() {
                 ref={heroVideoRef}
                 className="hero-video"
                 title="Academic Heights World School Campus Life"
-                aria-label="Montage video showing students and campus facilities at Academic Heights World School"
+                aria-label="Montage video showing learners and campus facilities at Academic Heights World School"
                 autoPlay
                 muted={isMuted}
                 loop
@@ -563,7 +563,7 @@ export default function Home() {
           </div>
           <p className="infra-intro">
             At Academic Heights World School, we believe that the right environment is crucial for effective learning.
-            Our campus is thoughtfully designed to provide students with state-of-the-art facilities that cater to
+            Our campus is thoughtfully designed to provide learners with state-of-the-art facilities that cater to
             academic, athletic and artistic pursuits.
           </p>
           <div className="infra-grid">
@@ -633,12 +633,12 @@ export default function Home() {
             <div className="mv-card">
               <div className="mv-icon">🎯</div>
               <h3>Our Mission</h3>
-              <p>To provide a world-class education that empowers students with knowledge, skills and values to excel academically and become compassionate, responsible global citizens who contribute meaningfully to society.</p>
+              <p>To provide a world-class education that empowers learners with knowledge, skills and values to excel academically and become compassionate, responsible global citizens who contribute meaningfully to society.</p>
             </div>
             <div className="mv-card">
               <div className="mv-icon">💎</div>
               <h3>Our Values</h3>
-              <p>Excellence, integrity, innovation, compassion and collaboration: these core values guide every aspect of our educational approach, shaping students into well-rounded individuals ready for tomorrow's challenges.</p>
+              <p>Excellence, integrity, innovation, compassion and collaboration: these core values guide every aspect of our educational approach, shaping learners into well-rounded individuals ready for tomorrow's challenges.</p>
             </div>
           </div>
         </div>
@@ -704,7 +704,7 @@ export default function Home() {
             <h2 className="section-title">Voices of Academic Heights</h2>
             <div className="divider-line" />
             <p className="section-subtitle">
-              Authentic stories, heartfelt experiences and firsthand impressions shared by parents and students from our campus community.
+              Authentic stories, heartfelt experiences and firsthand impressions shared by parents and learners from our campus community.
             </p>
           </div>
 

@@ -31,7 +31,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/687A3097.jpeg',
       title: 'Jungan Fest 2026',
       date: 'January 17, 2026',
-      desc: 'A spectacular cultural fest celebrating Indian heritage, music and traditions, with participation from students across all classes.',
+      desc: 'A spectacular cultural fest celebrating Indian heritage, music and traditions, with participation from learners across all classes.',
       images: [
         './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/687A3097.jpeg',
         './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/3193ff19-f360-452b-a3eb-b062a47d4bfc.jpeg',
@@ -62,7 +62,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Lohri%20Celebration%20(13-01-2026)/WhatsApp%20Image%202026-01-13%20at%206.07.50%20PM%20(1).jpeg',
       title: 'Lohri Celebration',
       date: 'January 13, 2026',
-      desc: 'A joyful Lohri celebration with folk music, bonfire rituals and traditional Punjabi performances by students and staff.',
+      desc: 'A joyful Lohri celebration with folk music, bonfire rituals and traditional Punjabi performances by learners and staff.',
       images: [
         './WEBSITE%20GALLERY/Lohri%20Celebration%20(13-01-2026)/WhatsApp%20Image%202026-01-13%20at%206.07.50%20PM%20(1).jpeg',
         './WEBSITE%20GALLERY/Lohri%20Celebration%20(13-01-2026)/WhatsApp%20Image%202026-01-13%20at%206.07.50%20PM.jpeg',
@@ -73,7 +73,7 @@ export default function Events() {
       img: "./WEBSITE%20GALLERY/Mother_s%20Day%20Celebration%20(16-05-2026)/IMG_1360.JPG",
       title: "Mother's Day Celebration",
       date: 'May 16, 2026',
-      desc: 'A heartwarming event where students and parents came together to celebrate the spirit of motherhood with activities and gratitude.',
+      desc: 'A heartwarming event where children and parents came together to celebrate the spirit of motherhood with activities and gratitude.',
       images: [
         "./WEBSITE%20GALLERY/Mother_s%20Day%20Celebration%20(16-05-2026)/IMG_1360.JPG",
         "./WEBSITE%20GALLERY/Mother_s%20Day%20Celebration%20(16-05-2026)/IMG_1371.JPG",
@@ -84,7 +84,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_083911.jpeg',
       title: 'Gurupurab Celebration',
       date: 'November 4, 2025',
-      desc: 'A devotional assembly honouring the teachings of Guru Nanak Dev Ji, with hymns, speeches and a langar organised by students.',
+      desc: 'A devotional assembly honouring the teachings of Guru Nanak Dev Ji, with hymns, speeches and a langar organised by learners.',
       images: [
         './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_083911.jpeg',
         './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_084202.jpeg',
@@ -120,7 +120,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Saina%20Nehwal%20and%20Bajrang%20Poonia/KUND1890.jpeg',
       title: 'Felicitated by Saina Nehwal & Bajrang Poonia',
       date: '2024',
-      desc: 'Olympic legends Saina Nehwal and Bajrang Poonia graced AHWS Mega Competitions 2024 to felicitate student champions and inspire sports excellence.',
+      desc: 'Olympic legends Saina Nehwal and Bajrang Poonia graced AHWS Mega Competitions 2024 to felicitate young champions and inspire sports excellence.',
       images: [
         './WEBSITE%20GALLERY/Saina%20Nehwal%20and%20Bajrang%20Poonia/KUND1890.jpeg',
         './WEBSITE%20GALLERY/Saina%20Nehwal%20and%20Bajrang%20Poonia/KUND1891.jpeg',

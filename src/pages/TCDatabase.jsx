@@ -30,7 +30,7 @@ export default function TCDatabase() {
             <div className="search-bar">
               <input 
                 type="text" 
-                placeholder="Search by Admission Number or Student Name..." 
+                placeholder="Search by Admission Number or Learner Name..." 
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 className="search-input"
@@ -47,7 +47,7 @@ export default function TCDatabase() {
                 <thead>
                   <tr>
                     <th>S.No</th>
-                    <th>Student Name</th>
+                    <th>Learner Name</th>
                     <th>Admission No.</th>
                     <th>Class Left</th>
                     <th>TC Date</th>

@@ -78,28 +78,28 @@ export default function Curriculum() {
       code: 'S-360 APP',
       icon: '📱',
       title: '360° Support App',
-      desc: 'Our 360° Support App is a user-friendly automation platform that streamlines all school needs for students, parents, teachers and management.'
+      desc: 'Our 360° Support App is a user-friendly automation platform that streamlines all school needs for learners, parents, educators and management.'
     },
     {
       num: 5,
       code: 'SILK',
       icon: '🧩',
       title: 'Learning At-Home Kit',
-      desc: 'SILK enhances parental involvement while supporting continued learning at home for students with fun, curriculum-based DIY activities.'
+      desc: 'SILK enhances parental involvement while supporting continued learning at home for children with fun, curriculum-based DIY activities.'
     },
     {
       num: 6,
       code: 'STAR',
       icon: '📋',
       title: 'Teacher Assistive Reckoner',
-      desc: 'STAR is an all-in-one guide for teachers, simplifying lesson planning, assessments and curriculum alignment for efficient teaching.'
+      desc: 'STAR is an all-in-one guide for educators, simplifying lesson planning, assessments and curriculum alignment for efficient teaching.'
     },
     {
       num: 7,
       code: 'STORE',
       icon: '🎒',
       title: 'Resource Essentials',
-      desc: 'STORE is a suite of teaching aids with customisable tools and interactive resources like puppets, masks and concept cards to engage students effectively.'
+      desc: 'STORE is a suite of teaching aids with customisable tools and interactive resources like puppets, masks and concept cards to engage learners effectively.'
     }
   ]
 
@@ -274,7 +274,7 @@ export default function Curriculum() {
           {/* Child Growth Through SPROUT SVG Infographic Card */}
           <div className="acad-infographic-card" style={{ marginTop: '48px' }}>
             <div className="infographic-header">
-              <span className="infographic-badge">Holistic Student Progression</span>
+              <span className="infographic-badge">Holistic Learner Progression</span>
               <h3 className="infographic-title">Child Growth Through SPROUT</h3>
               <p style={{ color: 'var(--text-muted)', marginTop: '8px', fontSize: '0.98rem' }}>
                 Demonstrating how our children grow in intellect, creativity, social responsibility and character through our integrated SPROUT curriculum.
@@ -299,7 +299,7 @@ export default function Curriculum() {
             <h2 className="section-title">The AHWS Learning Journey</h2>
             <div className="divider-line" />
             <p className="section-desc" style={{ marginTop: '15px' }}>
-              A continuous 6-step cycle empowering students from foundational concepts to future-ready success.
+              A continuous 6-step cycle empowering learners from foundational concepts to future-ready success.
             </p>
           </div>
           

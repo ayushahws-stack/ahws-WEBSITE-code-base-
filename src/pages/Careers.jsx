@@ -33,7 +33,7 @@ export default function Careers() {
       {/* Life at AHWS / Culture & Wellness */}
       <section className="culture-wellness-section">
         <div className="container">
-          <h3 className="section-subtitle">Work Culture &amp; Teacher Wellness</h3>
+          <h3 className="section-subtitle">Work Culture &amp; Educator Wellness</h3>
           <div className="culture-grid">
             <div className="culture-card">
               <div className="culture-icon">🧘</div>
@@ -48,7 +48,7 @@ export default function Careers() {
             <div className="culture-card">
               <div className="culture-icon">✨</div>
               <h4>Holistic Skill Enrichment</h4>
-              <p>We host non-standard training workshops covering AI tools, public speaking, grooming, makeup tutorials and key life skills. We build a supportive environment for teachers to grow as individuals, not just employees.</p>
+              <p>We host non-standard training workshops covering AI tools, public speaking, grooming, makeup tutorials and key life skills. We build a supportive environment for educators to grow as individuals, not just employees.</p>
             </div>
           </div>
         </div>
@@ -65,7 +65,7 @@ export default function Careers() {
             </div>
             <div className="job-card">
               <span className="job-badge">Teaching</span>
-              <h4>Primary & Pre-Primary Teachers</h4>
+              <h4>Primary & Pre-Primary Educators</h4>
               <p>Graduate with NTT / B.Ed. Excellent communication skills and passion for early childhood education.</p>
             </div>
             <div className="job-card">

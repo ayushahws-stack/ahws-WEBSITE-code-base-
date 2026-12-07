@@ -71,7 +71,7 @@ const photos = [
   },
   {
     id: 55,
-    title: 'Zonal Events Student Champions & Achievers',
+    title: 'Zonal Events Learner Champions & Achievers',
     category: 'Awards & Recognition',
     date: '2025–2026',
     folder: 'Kids Awards',
@@ -409,7 +409,7 @@ function imgUrl(folder, filename) {
 // ─── VIDEO DATA ─────────────────────────────────────────────────────────────
 const videos = [
   { id: 1, title: 'School Activities & Events', videoId: 'y9Ew2QONNPQ' },
-  { id: 2, title: 'Student Performances', videoId: 'aYty_Dx9YSE' },
+  { id: 2, title: 'Learner Performances', videoId: 'aYty_Dx9YSE' },
   { id: 3, title: 'Campus Tour & Highlights', videoId: '57_cDpB684M' },
   { id: 4, title: 'Sports & Extra-Curriculars', videoId: '61HyDdWNMcg' },
   { id: 5, title: 'Academic Achievements', videoId: 'zZhYZBR35BM' },

@@ -80,7 +80,7 @@ export default function Infrastructure() {
           <div className="library-content">
             <div className="library-text">
               <h3>Fostering a Lifelong Love for Reading</h3>
-              <p>Our expansive, well-stocked library serves as the intellectual heart of AHWS. Designed with peaceful reading nooks and modern digital cataloguing, it provides students with unlimited access to literature and research material.</p>
+              <p>Our expansive, well-stocked library serves as the intellectual heart of AHWS. Designed with peaceful reading nooks and modern digital cataloguing, it provides learners with unlimited access to literature and research material.</p>
               <ul className="feature-list">
                 <li>📚 Extensive collection of 6,000+ books across diverse genres</li>
                 <li>💻 Extensive digital resources and e-learning portals</li>
@@ -134,7 +134,7 @@ export default function Infrastructure() {
                   className="lab-video-badge-btn"
                   onClick={() => setSelectedLabVideo({
                     title: "Hands-on Practical Science Experiment",
-                    subtitle: "Authentic student experiment conducted in our fully equipped school science laboratory.",
+                    subtitle: "Authentic learner experiment conducted in our fully equipped school science laboratory.",
                     src: "./images/new%20AHWS%20Website%20Photos/Home/Science%20Experiment/WhatsApp%20Video%202025-09-02%20at%2009.22.51.mp4"
                   })}
                   title="Watch Science Lab Experiment in Action"
@@ -167,7 +167,7 @@ export default function Infrastructure() {
               <div className="lab-card-content">
                 <div className="lab-icon">🤖</div>
                 <h3>Robotics &amp; AI Innovation Lab</h3>
-                <p>An immersive setting equipped with robotic kits, sensors and microcontrollers empowering students to master STEAM &amp; coding.</p>
+                <p>An immersive setting equipped with robotic kits, sensors and microcontrollers empowering learners to master STEAM &amp; coding.</p>
               </div>
             </div>
           </div>
@@ -250,7 +250,7 @@ export default function Infrastructure() {
               <img src="./WEBSITE GALLERY/other images/First-Aid education.jpeg" alt="First Aid & Safety" className="amenity-card-img" />
               <div className="amenity-content">
                 <h3>🏥 Health &amp; Safety First</h3>
-                <p>First-aid education, a specific medical room and active safety protocols for students' well-being.</p>
+                <p>First-aid education, a specific medical room and active safety protocols for children's well-being.</p>
               </div>
             </div>
           </div>
@@ -291,7 +291,7 @@ export default function Infrastructure() {
               <span className="safety-card-icon">
                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
               </span>
-              <h4>Student Safety Protocols</h4>
+              <h4>Learner Safety Protocols</h4>
               <p>Dedicated nannies on duty outside primary class washrooms. Mandatory driver background verification and regular fire drills.</p>
             </div>
           </div>
