@@ -275,9 +275,9 @@ export default function Curriculum() {
           <div className="acad-infographic-card" style={{ marginTop: '48px' }}>
             <div className="infographic-header">
               <span className="infographic-badge">Holistic Learner Progression</span>
-              <h3 className="infographic-title">Child Growth Through SPROUT</h3>
+              <h3 className="infographic-title">Growth Through SPROUT</h3>
               <p style={{ color: 'var(--text-muted)', marginTop: '8px', fontSize: '0.98rem' }}>
-                Demonstrating how our children grow in intellect, creativity, social responsibility and character through our integrated SPROUT curriculum.
+                Demonstrating how our learners grow in intellect, creativity, social responsibility and character through our integrated SPROUT curriculum.
               </p>
             </div>
             <div className="infographic-img-wrap" style={{ background: '#ffffff', padding: '16px', borderRadius: '16px' }}>
