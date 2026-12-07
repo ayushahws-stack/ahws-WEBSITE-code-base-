@@ -7,7 +7,6 @@ export default function BeyondCurriculum() {
   const { ref: pillarsRef, inView: pillarsInView } = useInView({ triggerOnce: true, threshold: 0.01, rootMargin: '100px 0px' })
   const { ref: programsRef, inView: programsInView } = useInView({ triggerOnce: true, threshold: 0.01, rootMargin: '100px 0px' })
   const { ref: sportsRef, inView: sportsInView } = useInView({ triggerOnce: true, threshold: 0.01, rootMargin: '100px 0px' })
-  const { ref: facultyRef, inView: facultyInView } = useInView({ triggerOnce: true, threshold: 0.01, rootMargin: '100px 0px' })
 
   // Enrichment Pillars (From SPROUT PPT Slide 6)
   const enrichmentPillars = [
@@ -17,12 +16,6 @@ export default function BeyondCurriculum() {
     { icon: '🗣️', title: 'Language & Phonics', desc: 'Comprehensive listening, speaking, reading and writing programmes fostering multi-lingual fluency.' },
     { icon: '👨‍👩‍👧', title: 'Parent Partnership', desc: 'Active parent involvement through regular workshops, feedback forums and collaborative events.' },
     { icon: '🏆', title: 'Co-Scholastic & Clubs', desc: 'Diverse student clubs building leadership, public speaking, enterprise and talent discovery.' },
-  ]
-
-  const facultyStats = [
-    { value: '25+', label: 'Qualified Teachers' },
-    { value: '11', label: 'PGT Specialists' },
-    { value: '100%', label: 'Trained in ICT' },
   ]
 
   const sportsPortfolio = [
@@ -215,16 +208,8 @@ export default function BeyondCurriculum() {
         <div className="container">
           <h2 className="section-title acad-faculty-title">Our Distinguished Faculty</h2>
           <div className="divider-line" />
-          <div ref={facultyRef} className={`acad-faculty-stats ${facultyInView ? 'in-view' : ''}`}>
-            {facultyStats.map((stat, i) => (
-              <div key={i} className="acad-stat-item">
-                <span className="acad-stat-value">{stat.value}</span>
-                <span className="acad-stat-label">{stat.label}</span>
-              </div>
-            ))}
-          </div>
           <p className="acad-faculty-desc">
-            Our educators are the backbone of AHWS. Every faculty member holds a postgraduate or doctoral degree in their respective discipline and is trained in modern pedagogical techniques, ICT integration and inclusive education. We have <strong>11 PGT specialists</strong>, <strong>5 TGT teachers</strong> and <strong>9 PRT educators</strong>, each supported by continuous professional development workshops, mindfulness training and AI/tech upskilling sessions. Our in-house Counsellor, <strong>Dr. Rashmi Bajaj Singh</strong>, brings over <strong>28 years of experience</strong> in guidance and holistic student development.
+            At Academic Heights World School, under the visionary leadership of <strong>Mrs. Rachna Anand</strong>, Principal, we are committed to nurturing confident, compassionate and future-ready learners through a balanced approach to academic excellence, values and holistic development. Strengthening this vision, <strong>Ms. Sahibjeet Kaur</strong>, Academic Operation Leader, drives purposeful academic planning, curriculum implementation, innovative teaching-learning practices, competency-based education and continuous teacher development. Our distinguished faculty forms the backbone of AHWS, bringing subject expertise, professional commitment and a learner-centric approach, supported by ICT integration, inclusive education and continuous professional development. Further enriching our commitment to student well-being, <strong>Dr. Rashmi Bajaj Singh</strong>, In-house Counsellor, with over <strong>28 years of experience</strong> in guidance and holistic student development, provides counselling, emotional support and mindfulness initiatives. Together, our leadership, educators and counselling team strive to create an environment where every child feels valued, empowered and inspired to achieve their fullest potential.
           </p>
         </div>
       </section>
