@@ -182,7 +182,7 @@ export default function Infrastructure() {
             <div className="divider-line" />
             <p className="section-subtitle">Fostering physical fitness, stamina, teamwork and sportsmanship.</p>
           </div>
-          <p className="sports-text">Our campus boasts world-class outdoor and indoor sports facilities, including basketball courts, cricket nets, track &amp; field and indoor sports arenas.</p>
+          <p className="sports-text">Our campus has both outdoor &amp; indoor sports facilities including courts, track &amp; field and indoor sports arena.</p>
           <div className="sports-masonry">
             <div className="sports-img-wrap img-1">
               <img 
