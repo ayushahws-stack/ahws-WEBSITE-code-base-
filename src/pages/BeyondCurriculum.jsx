@@ -31,15 +31,15 @@ export default function BeyondCurriculum() {
         </svg>
       ),
       name: 'Pickleball',
-      type: 'Quick Games',
+      type: 'Quick Game',
       categoryClass: 'type-quick'
     },
-    { icon: '🏏', name: 'Cricket', type: 'Stamina-Based', categoryClass: 'type-stamina' },
+    { icon: '🏏', name: 'Cricket', type: 'Tactical Teamwork', categoryClass: 'type-stamina' },
     { icon: '⚽', name: 'Football', type: 'Stamina-Based', categoryClass: 'type-stamina' },
-    { icon: '🏸', name: 'Badminton', type: 'Quick Games', categoryClass: 'type-quick' },
-    { icon: '🎾', name: 'Tennis', type: 'Quick Games', categoryClass: 'type-quick' },
+    { icon: '🏸', name: 'Badminton', type: 'Speed & Reflexes', categoryClass: 'type-quick' },
+    { icon: '🎾', name: 'Tennis', type: 'Power & Precision', categoryClass: 'type-quick' },
     { icon: '🏀', name: 'Basketball', type: 'Dynamism-Based', categoryClass: 'type-dynamism' },
-    { icon: '🏐', name: 'Volleyball', type: 'Dynamism-Based', categoryClass: 'type-dynamism' },
+    { icon: '🏐', name: 'Volleyball', type: 'Court Coordination', categoryClass: 'type-dynamism' },
     { icon: '🥋', name: 'Taekwondo', type: 'Self-Defence', categoryClass: 'type-defence' },
     { icon: '♟️', name: 'Chess', type: 'Strategic Thinking', categoryClass: 'type-strategy' },
   ]
