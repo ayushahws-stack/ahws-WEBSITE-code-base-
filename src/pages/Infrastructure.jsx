@@ -1,10 +1,40 @@
 
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import PageBanner from '../components/PageBanner';
 import './Infrastructure.css';
 
 export default function Infrastructure() {
   const [selectedLabVideo, setSelectedLabVideo] = useState(null);
+  const [selectedImage, setSelectedImage] = useState(null);
+  const [isFullscreen, setIsFullscreen] = useState(false);
+  const modalBoxRef = useRef(null);
+
+  const openImageModal = (e, caption) => {
+    const imgEl = e.currentTarget.querySelector('img');
+    setSelectedImage({
+      src: imgEl?.currentSrc || imgEl?.src,
+      alt: imgEl?.alt || caption,
+      caption
+    });
+    setIsFullscreen(false);
+  };
+
+  const closeImageModal = () => {
+    if (document.fullscreenElement) {
+      document.exitFullscreen().catch(() => {});
+    }
+    setIsFullscreen(false);
+    setSelectedImage(null);
+  };
+
+  const toggleFullscreen = () => {
+    if (!modalBoxRef.current) return;
+    if (!document.fullscreenElement) {
+      modalBoxRef.current.requestFullscreen?.().then(() => setIsFullscreen(true)).catch(() => setIsFullscreen(v => !v));
+    } else {
+      document.exitFullscreen?.().then(() => setIsFullscreen(false)).catch(() => setIsFullscreen(false));
+    }
+  };
   return (
     <main className="infrastructure-page">
       <PageBanner title="Infrastructure & Facilities" image="./WEBSITE GALLERY/other images/LIBRARY 01.png" />
@@ -184,7 +214,7 @@ export default function Infrastructure() {
           </div>
           <p className="sports-text">Our campus has both outdoor &amp; indoor sports facilities including courts, track &amp; field and indoor sports arena.</p>
           <div className="sports-masonry">
-            <div className="sports-img-wrap img-1">
+            <div className="sports-img-wrap img-1" onClick={(e) => openImageModal(e, 'Basketball Court & Training')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Basketball Court & Training')}>
               <img 
                 src="./images/new%20AHWS%20Website%20Photos/Home/Sports/CAM%20%201%201696T01.JPG" 
                 alt="AHWS Basketball Arena" 
@@ -193,7 +223,7 @@ export default function Infrastructure() {
               />
               <span className="sports-caption">Basketball Court &amp; Training</span>
             </div>
-            <div className="sports-img-wrap img-2">
+            <div className="sports-img-wrap img-2" onClick={(e) => openImageModal(e, 'Outdoor Sports Arena')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Outdoor Sports Arena')}>
               <img 
                 src="./images/new%20AHWS%20Website%20Photos/Home/Sports/CAM%20%201%201700T01.JPG" 
                 alt="AHWS Sports Action" 
@@ -202,11 +232,11 @@ export default function Infrastructure() {
               />
               <span className="sports-caption">Outdoor Sports Arena</span>
             </div>
-            <div className="sports-img-wrap img-3">
+            <div className="sports-img-wrap img-3" onClick={(e) => openImageModal(e, 'Track & Field Athletics')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Track & Field Athletics')}>
               <img src="./WEBSITE GALLERY/Sports Day (17-02-2026)/IMG_20260217_114341.jpeg" alt="Track & Field Athletics" className="sports-img" />
               <span className="sports-caption">Track &amp; Field Athletics</span>
             </div>
-            <div className="sports-img-wrap img-4">
+            <div className="sports-img-wrap img-4" onClick={(e) => openImageModal(e, 'Annual Sports Day & Parade')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Annual Sports Day & Parade')}>
               <img src="./WEBSITE GALLERY/Sports Day (17-02-2026)/IMG_20260217_101527.jpeg" alt="Annual Sports Day" className="sports-img" />
               <span className="sports-caption">Annual Sports Day &amp; Parade</span>
             </div>
@@ -332,6 +362,45 @@ export default function Infrastructure() {
                 Your browser does not support HTML5 video.
               </video>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* ── Image Lightbox Modal ── */}
+      {selectedImage && (
+        <div className="infra-img-modal-backdrop" onClick={closeImageModal}>
+          <div
+            ref={modalBoxRef}
+            className={`infra-img-modal-box ${isFullscreen ? 'is-fullscreen' : ''}`}
+            onClick={(e) => e.stopPropagation()}
+            role="dialog"
+            aria-modal="true"
+            aria-label={selectedImage.caption}
+          >
+            <div className="infra-img-modal-actions">
+              <button
+                type="button"
+                className="infra-img-modal-fullscreen"
+                onClick={toggleFullscreen}
+                aria-label={isFullscreen ? 'Exit fullscreen' : 'View fullscreen'}
+                title={isFullscreen ? 'Exit fullscreen' : 'Fullscreen'}
+              >
+                {isFullscreen ? '⤢' : '⛶'}
+              </button>
+              <button
+                type="button"
+                className="infra-img-modal-close"
+                onClick={closeImageModal}
+                aria-label="Close image popup"
+                title="Close"
+              >
+                ✕
+              </button>
+            </div>
+            <img src={selectedImage.src} alt={selectedImage.alt} className="infra-img-modal-img" />
+            {selectedImage.caption && (
+              <div className="infra-img-modal-caption">{selectedImage.caption}</div>
+            )}
           </div>
         </div>
       )}
