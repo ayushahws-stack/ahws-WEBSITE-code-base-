@@ -145,8 +145,8 @@ export default function Infrastructure() {
               </div>
               <div className="lab-card-content">
                 <div className="lab-icon">🔬</div>
-                <h3>Science Lab</h3>
-                <p>A fully equipped, highly safe and well-ventilated laboratory with comprehensive chemical stocks, microscope stations and modern apparatus.</p>
+                <h3>Science Labs</h3>
+                <p>Fully equipped, safe and well-ventilated laboratories with comprehensive chemical stocks, microscope stations and modern apparatus.</p>
               </div>
             </div>
             <div className="lab-card fadeInUp delay-1">
