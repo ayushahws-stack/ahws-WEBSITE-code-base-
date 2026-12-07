@@ -205,12 +205,11 @@ export default function About() {
               </p>
               <ul className="app360-features">
                 <li>✓ <span>Role-Defined Login Portal</span></li>
-                <li>✓ <span>Most User-Friendly Interface</span></li>
-                <li>✓ <span>360+ Outstanding Features</span></li>
-                <li>✓ <span>Enhanced Experience for All Stakeholders</span></li>
+                <li>✓ <span>Learning Management System</span></li>
+                <li>✓ <span>Virtual Online Classroom</span></li>
+                <li>✓ <span>Real-Time Progress &amp; Attendance Reports</span></li>
                 <li>✓ <span>24×7 Data Availability &amp; Security</span></li>
-                <li>✓ <span>Live Classroom Experience</span></li>
-                <li>✓ <span>Accessible Digital Content at your Fingertips</span></li>
+                <li>✓ <span>Accessible Digital Content at Your Fingertips</span></li>
                 <li>✓ <span>Well-Structured Programmes &amp; Events</span></li>
                 <li>✓ <span>Convenient Online Fee Payment</span></li>
               </ul>
