@@ -243,14 +243,14 @@ export default function Infrastructure() {
               />
               <div className="amenity-content">
                 <h3>💡 Smart Classrooms</h3>
-                <p>Every classroom is fully air-conditioned and equipped with AI-enabled interactive smart boards and 3D learning models.</p>
+                <p>Every classroom is fully air-conditioned and equipped with AI-enabled interactive smart boards with 3D learning models.</p>
               </div>
             </div>
             <div className="amenity-card fadeInUp delay-2">
               <img src="./WEBSITE GALLERY/other images/First-Aid education.jpeg" alt="First Aid & Safety" className="amenity-card-img" />
               <div className="amenity-content">
                 <h3>🏥 Health &amp; Safety First</h3>
-                <p>First-aid education, a specific medical room and active safety protocols for student well-being.</p>
+                <p>First-aid education, a specific medical room and active safety protocols for students' well-being.</p>
               </div>
             </div>
           </div>
