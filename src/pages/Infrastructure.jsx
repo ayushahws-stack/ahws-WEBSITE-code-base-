@@ -154,7 +154,7 @@ export default function Infrastructure() {
               <div className="lab-card-content">
                 <div className="lab-icon">💻</div>
                 <h3>Computer Lab</h3>
-                <p>High-speed internet workstations with the latest software for coding, digital literacy and IT education.</p>
+                <p>High-speed internet enabled workstations equipped with the latest software for coding, digital literacy and IT education.</p>
               </div>
             </div>
             <div className="lab-card fadeInUp delay-2">
