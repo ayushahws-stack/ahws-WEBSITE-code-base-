@@ -311,15 +311,54 @@ export default function Admission() {
             </div>
           </div>
 
-            {/* SEO-indexable age criteria summary */}
-            <div className="age-criteria-summary" style={{ maxWidth: '800px', margin: '32px auto 0', padding: '24px 28px', background: 'rgba(0, 33, 71, 0.04)', borderRadius: '12px', borderLeft: '4px solid #002147' }}>
-              <h3 style={{ color: '#002147', fontSize: '1.1rem', marginBottom: '12px' }}>Age Criteria at a Glance (Session 2027–28)</h3>
-              <p style={{ color: '#475569', lineHeight: '1.7', fontSize: '0.95rem', margin: 0 }}>
-                Admission eligibility at Academic Heights World School, Pitampura is determined by the child's age as of 31st March of the academic year.
-                For <strong>Nursery</strong>, the child should be <strong>3+ years</strong>; for <strong>KG (Kindergarten)</strong>, <strong>4+ years</strong>;
-                and for <strong>Class 1</strong>, <strong>6+ years</strong> as per CBSE and Delhi DOE guidelines.
-                Age relaxation, if any, is subject to the school's admission policy. For the complete age-class mapping and Date of Birth cutoff details,
-                please watch the Principal's video above or download the official Age Criteria PDF.
+            {/* SEO-indexable age criteria summary & 2027-28 table */}
+            <div className="age-criteria-summary">
+              <h3>Nomenclature &amp; Age Criteria for Academic Session 2027–28</h3>
+              <p className="age-criteria-circular-note">
+                In accordance with Circular No. <strong>DE.23(749)/Sch.Br./2025/976</strong> dated <strong>24.10.2025</strong> regarding implementation of the Uniform Age of Admission of 6+ years in Class I and restructuring of the Foundational Stage, the nomenclature for the Foundation Classes along with the minimum age criteria for admission from Nursery to Class I shall be implemented in alignment with the restructured foundational stage as envisaged in the National Education Policy (NEP-2020) as under:
+              </p>
+              <div className="age-criteria-table-wrap">
+                <table className="age-criteria-table">
+                  <thead>
+                    <tr>
+                      <th>Class</th>
+                      <th>Minimum &amp; Maximum Age for Admission (As of 31<sup>st</sup> March of the year in which admission is sought)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Nursery</strong> (Balvatika 1 / Pre School 1)</td>
+                      <td>
+                        <strong>3+ years up to 4 years</strong>
+                        <span className="age-criteria-note">(New Admissions only)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Lower KG</strong> (Balvatika 2 / Pre School 2)</td>
+                      <td>
+                        <strong>4+ years up to 5 years</strong>
+                        <span className="age-criteria-note">(For students promoted from Nursery (Balvatika 1 / Pre School 1) 2026 plus New Admissions)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Upper KG</strong> (Balvatika 3 / Pre School 3)</td>
+                      <td>
+                        <strong>5+ years up to 6 years</strong>
+                        <span className="age-criteria-note">(New Admissions only)</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td><strong>Class I</strong></td>
+                      <td>
+                        <strong>5+ years up to 6 years</strong>
+                        <span className="age-criteria-note">(For students promoted from KG 2026–27)</span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="age-criteria-footer-note">
+                Age relaxation, if any, is subject to the school's admission policy. For the complete Date of Birth cutoff details, please watch the Principal's video above or download the official Age Criteria PDF.
               </p>
             </div>
         </div>
