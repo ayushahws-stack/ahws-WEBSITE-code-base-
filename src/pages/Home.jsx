@@ -127,19 +127,19 @@ const dayTimeline = [
   {
     time: "02",
     title: "Blessings & Values",
-    desc: "The day begins spiritually by seeking blessings from Maa Saraswati to instil gratitude.",
+    desc: "The day begins spiritually with seeking blessings from Maa Saraswati to instil gratitude.",
     icon: "🙏"
   },
   {
     time: "03",
     title: "Fruit Break",
-    desc: "Prioritising health and nutrition, children enjoy seasonal fruits to energise themselves.",
+    desc: "Prioritising health and nutrition, children enjoy seasonal fruits.",
     icon: "🍎"
   },
   {
     time: "04",
     title: "Circle Time",
-    desc: "A safe space for sharing thoughts, memories and giggles, helping align their bodies and souls.",
+    desc: "A safe space for sharing thoughts, memories and giggles, helps in aligning their bodies and souls.",
     icon: "💬"
   },
   {
