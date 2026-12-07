@@ -143,21 +143,21 @@ export default function About() {
                 title: 'Seamless Pathway', 
                 desc: 'Playgroup to higher education: a continuous, guided journey under our unified brand umbrella with Rishihood University.',
                 bgGradient: 'linear-gradient(135deg, #880e4f 0%, #ad1457 100%)',
-                points: ['Bachpan Play School foundational entry', 'Smooth stage-wise academic transitions', 'Long-term mentorship through Class XII', 'Direct higher-education connect']
+                points: ['Bachpan Play School foundational entry', 'Smooth stage-wise academic transitions', 'Sustained Mentorship and Guidance from Early Years Through Grade XII', 'Direct higher-education connect']
               },
               { 
                 icon: '🤖', 
                 title: 'Future-Ready Tech', 
-                desc: 'Smart classrooms, Edutainment Wall, Speak-O-Pen, AI labs and robotics integration woven into the daily curriculum for every student.',
+                desc: 'Smart Classrooms, AI & Robotics, Speak-O-Pen and Edutainment Wall integration woven into the daily curriculum for every learner.',
                 bgGradient: 'linear-gradient(135deg, #0d47a1 0%, #1565c0 100%)',
                 points: ['3D immersive visual learning modules', 'Hands-on coding & robotics kits', 'Audio-assisted smart pronunciation', 'Gamified Edutainment Wall activities']
               },
               { 
                 icon: '🎭', 
                 title: 'Visual & Performing Arts', 
-                desc: 'Theatre, dance, music and art programmes with professional teachers, external competitions and stage exposure from an early age.',
+                desc: 'Theatre, Dance, Music and Art programmes with professional Educators, external competitions and stage exposure from an early age.',
                 bgGradient: 'linear-gradient(135deg, #4a148c 0%, #6a1b9a 100%)',
-                points: ['Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Sculpture Studios', 'Annual Day & Inter-School Showcases']
+                points: ['Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Craft Studio', 'Cultural Extravaganzas, Mega School Events']
               },
               { 
                 icon: '🏋️', 
