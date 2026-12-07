@@ -46,6 +46,13 @@ export default function About() {
       image: "./images/Mr Harish Nagpal.png",
       quote: "Dreams are seeds. Education nurtures and actions make them bloom.",
       focus: "Cultivating an environment where values meet excellence and learners act with integrity."
+    },
+    {
+      name: "Sahibjeet Kaur",
+      role: "Academics & Operational Leader",
+      image: null,
+      quote: "To build a school culture where academic excellence is matched by strong values, teachers are respected and empowered, students are encouraged to reach their full potential, and parents are valued partners in education.",
+      focus: "Leading through clarity, collaboration and accountability to foster academic standards, teacher development and holistic student growth."
     }
   ];
 
