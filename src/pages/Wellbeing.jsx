@@ -38,7 +38,7 @@ export default function Wellbeing() {
       badge: "Parental Coach • 28+ Years Exp.",
       image: "./images/Dr_Rashmi_Bajaj_Singh.jpg",
       fallback: "./images/new%20AHWS%20Website%20Photos/About/Ms.%20Rashmi%20ma_am/WhatsApp%20Image%202026-08-31%20at%2011.04.40%20PM.jpeg",
-      desc: "Specialises in adolescent psychology, parental coaching, stress resilience and positive behavioural development for children and families."
+      desc: "Specialises in adolescent psychology, parental coaching, emotional resilience and positive behavioural development for children and families."
     },
     {
       name: "Dr. Rekha Jha",
@@ -103,7 +103,7 @@ export default function Wellbeing() {
     {
       title: "Student Well-being & Counselling",
       icon: "\uD83E\uDDE0",
-      desc: "We provide dedicated on-campus counsellors and safe spaces where students can talk freely about academic stress, peer relationships and emotional struggles without judgement."
+      desc: "We provide dedicated on-campus counsellors and safe spaces where students can talk freely about academic challenges, peer relationships and emotional well-being without judgement."
     },
     {
       title: "Life Skills Education",
@@ -191,7 +191,7 @@ export default function Wellbeing() {
         <div className="container">
           <div className="counsellor-box">
             <h2>Meet Our Wellness & Counselling Team</h2>
-            <p>Our dedicated wellness and counselling team provides expert guidance to support emotional health, stress management and personal development for both students and parents.</p>
+            <p>Our dedicated wellness and counselling team provides expert guidance to support emotional health, mindfulness and personal development for both students and parents.</p>
             
             <div className="counsellor-profiles">
               {counsellors.map((c, idx) => (

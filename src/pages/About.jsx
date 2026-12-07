@@ -171,7 +171,7 @@ export default function About() {
                 title: 'Counselling Support', 
                 desc: 'In-house counsellor Dr. Rashmi Bajaj Singh (28+ yrs exp) provides individual, group and parent enrichment sessions year-round.',
                 bgGradient: 'linear-gradient(135deg, #e65100 0%, #f57c00 100%)',
-                points: ['Behavioural & emotional guidance', 'Stress & exam-anxiety management', 'Confidential one-on-one student care', 'Age-appropriate life-skills & storytelling']
+                points: ['Behavioural & emotional guidance', 'Exam readiness & confidence building', 'Confidential one-on-one student care', 'Age-appropriate life-skills & storytelling']
               },
               { 
                 icon: '🚀', 
@@ -275,7 +275,7 @@ export default function About() {
           <h2 className="section-title">Counselling & Parent Support</h2>
           <div className="divider-line" />
           <p className="counselling-intro">
-            In today's fast-paced world, the need for counselling and emotional support for children is growing significantly. Increased stress, academic pressure, peer influence and digital exposure can affect a child's confidence, emotional health and overall development. At AHWS, we believe a child's life is a triangle, with the child at the centre, the parents on one side, the school on the other and family values as the base.
+            In today's fast-paced world, the need for counselling and emotional support for children is growing significantly. Academic pressure, peer influence and digital exposure can affect a child's confidence, emotional health and overall development. At AHWS, we believe a child's life is a triangle, with the child at the centre, the parents on one side, the school on the other and family values as the base.
           </p>
           <div className="counselling-grid">
             <div className="counselling-profile-card">
@@ -299,7 +299,7 @@ export default function About() {
                 <ul>
                   <li>✓ Understand and positively express their feelings</li>
                   <li>✓ Build empathy and emotional resilience</li>
-                  <li>✓ Manage stress, anger and behaviour challenges</li>
+                  <li>✓ Manage emotions, anger and behaviour challenges</li>
                   <li>✓ Boost confidence and foster healthy relationships</li>
                   <li>✓ Storytelling and life-skill activities</li>
                 </ul>
@@ -312,7 +312,7 @@ export default function About() {
                   <li>✓ Behavioural or emotional difficulties</li>
                   <li>✓ Self-confidence and self-esteem</li>
                   <li>✓ Parent-child communication</li>
-                  <li>✓ Anxiety, stress, or adjustment issues</li>
+                  <li>✓ Confidence and adjustment support</li>
                 </ul>
               </div>
             </div>
