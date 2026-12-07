@@ -162,7 +162,7 @@ const dayTimeline = [
   },
   {
     time: "08",
-    title: "Smiling Farewells",
+    title: "Dispersal",
     desc: "The day concludes safely with transitions to school transport equipped with dedicated nannies.",
     icon: "🚌"
   }
@@ -677,7 +677,7 @@ export default function Home() {
           <div className="section-header">
             <h2 className="section-title">A Day at AHWS</h2>
             <div className="divider-line" />
-            <p className="section-subtitle">Experience the holistic journey of a young learner from morning arrivals to smiling farewells.</p>
+            <p className="section-subtitle">Experience the holistic journey of a young learner from welcoming arrivals to dispersal.</p>
           </div>
           <div className="timeline-wrapper">
             {dayTimeline.map((item, index) => (
