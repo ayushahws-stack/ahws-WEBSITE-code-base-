@@ -106,8 +106,9 @@ export default function SEO() {
     description: 'Academic Heights World School (AHWS) is a top CBSE school in Pitampura, Delhi.'
   };
 
-  const siteUrl = 'https://ahws.edu.in';
-  const canonicalUrl = `${siteUrl}${path === '/' ? '' : path}`;
+  const siteUrl = 'https://ayushahws-stack.github.io/ahws_WEBSITE-';
+  const ogImageUrl = `${siteUrl}/WEBSITE%20GALLERY/other%20images/AHWS%20logo.png`;
+  const canonicalUrl = `${siteUrl}${path === '/' ? '/' : path}`;
 
   useEffect(() => {
     // Legacy support to ensure standard scroll restoration
@@ -139,16 +140,17 @@ export default function SEO() {
       <meta name="description" content={meta.description} />
       <link rel="canonical" href={canonicalUrl} />
       
+      <meta property="og:title" content={meta.title} />
+      <meta property="og:description" content={meta.description} />
+      <meta property="og:image" content={ogImageUrl} />
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content="Academic Heights World School" />
       <meta property="og:locale" content="en_IN" />
-      <meta property="og:title" content={meta.title} />
-      <meta property="og:description" content={meta.description} />
-      <meta property="og:image" content="https://ahws.edu.in/WEBSITE%20GALLERY/other%20images/AHWS%20logo.png" />
       <meta property="og:url" content={canonicalUrl} />
       
       <meta name="twitter:title" content={meta.title} />
       <meta name="twitter:description" content={meta.description} />
+      <meta name="twitter:image" content={ogImageUrl} />
 
       <script type="application/ld+json">
         {JSON.stringify(breadcrumbSchema)}
