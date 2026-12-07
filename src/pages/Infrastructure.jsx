@@ -271,28 +271,28 @@ export default function Infrastructure() {
                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
               </span>
               <h4>24x7 CCTV Surveillance</h4>
-              <p>150 high-definition CCTV cameras actively monitor the entire campus and grounds to ensure continuous vigilance.</p>
+              <p>150+ high-definition CCTV cameras actively monitor the entire campus and ground to ensure continuous vigilance.</p>
             </div>
             <div className="safety-card">
               <span className="safety-card-icon">
                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               </span>
               <h4>Trained Security Personnel</h4>
-              <p>Professional security staff stationed at all entry and exit points with a strict visitor management system.</p>
+              <p>Security staff stationed at all entry and exit points with a strict visitor management system.</p>
             </div>
             <div className="safety-card">
               <span className="safety-card-icon">
                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="6" width="18" height="14" rx="2" ry="2"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M12 9v6M9 12h6"/></svg>
               </span>
               <h4>First-Aid Medical Room</h4>
-              <p>A fully equipped medical room with trained support staff to handle health issues or emergencies immediately.</p>
+              <p>A medical room with trained support staff to handle health issues or emergencies immediately.</p>
             </div>
             <div className="safety-card">
               <span className="safety-card-icon">
                 <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
               </span>
               <h4>Learner Safety Protocols</h4>
-              <p>Dedicated nannies on duty outside primary class washrooms. Mandatory driver background verification and regular fire drills.</p>
+              <p>Dedicated nannies on duty with students at all designated places in the campus. Mandatory background verification checks and regular mock drills.</p>
             </div>
           </div>
         </div>
