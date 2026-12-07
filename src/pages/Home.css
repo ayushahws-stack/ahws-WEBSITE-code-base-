@@ -359,11 +359,11 @@
   font-weight: 800;
   color: #FFC700;
   margin: 0;
-  background: rgba(15, 23, 42, 0.84);
-  backdrop-filter: blur(6px);
+  background: var(--capsule-bg);
+  backdrop-filter: var(--capsule-blur);
   padding: 8px 18px;
   border-radius: 999px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  box-shadow: var(--capsule-shadow);
   pointer-events: auto;
 }
 
@@ -1149,11 +1149,11 @@ select.hf-input {
   color: var(--secondary);
   font-size: 1.05rem;
   font-weight: 800;
-  background: rgba(15, 23, 42, 0.84);
-  backdrop-filter: blur(6px);
+  background: var(--capsule-bg);
+  backdrop-filter: var(--capsule-blur);
   padding: 8px 18px;
   border-radius: 999px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  box-shadow: var(--capsule-shadow);
   transform: translateY(20px);
   transition: transform 0.4s ease;
 }
