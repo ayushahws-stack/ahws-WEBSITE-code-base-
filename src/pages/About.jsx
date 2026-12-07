@@ -225,9 +225,11 @@ export default function About() {
                 </a>
                 <a href="https://apps.apple.com" target="_blank" rel="noopener noreferrer" className="app360-btn ios">
                   <span className="app360-btn-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 814 1000" fill="currentColor" width="22" height="22">
-                      <path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105.5-57.4-155.5-127.4C46.7 790.7 0 663 0 541.8c0-207.5 135.4-317.5 268.5-317.5 99.8 0 162.6 51.4 215.5 51.4 50.9 0 123.6-55.7 236.4-55.7 41.5 0 143.3 4.9 226.1 87.8zm-82.5-209.8c-35 26.3-81.9 52.2-136.4 52.2-50.1 0-130.3-24-183.9-78.4-29.6-29.6-53.3-73.1-53.3-117.9 0-4.5.3-8.9 1-13.4 47.4 1.9 139.9 36.8 190.6 101.7 27.5 35.1 44.5 74.6 44.5 110.6z"/>
-                    </svg>
+                    <img
+                      src="./images/apple-logo-svgrepo-com.svg"
+                      alt="App Store"
+                      style={{ width: '22px', height: '22px', display: 'block', filter: 'brightness(0) invert(1)' }}
+                    />
                   </span>
                   <div><small>Download on the</small><strong>App Store</strong></div>
                 </a>

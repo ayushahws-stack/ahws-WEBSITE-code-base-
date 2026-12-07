@@ -1,29 +1,32 @@
 # CLAUDE.md — AHWS Website Project Guide
 
-This file provides project context, exact Windows PowerShell build/deploy commands, safety rules, and editorial guidelines for **Claude Code** when working on the Academic Heights World School (AHWS) website.
+This file provides project context, verification commands, and editorial guidelines for **Claude Code** when working on the Academic Heights World School (AHWS) website.
 
 ---
 
-## 1. Repositories & Paths
+## 1. Workflow Split (Claude Code vs. Antigravity)
+
+- **Claude Code (this tool):** Edits code/content in `01_WEBSITE_SOURCE`, runs the editorial grep checks, `npm run lint`, and `npm run build`, then **stops and reports**.
+- **Antigravity:** Owns copying `dist\*` to the deploy repo (`AHWS_Website_Click_And_Play v7`), reviewing `git status` / `git diff`, committing, pushing both repositories, and updating `02_HANDOVER_DOCS` (reference/handover docs only; Claude Code does not access or edit `02_HANDOVER_DOCS`).
+- **Rule for Claude Code:** **Do NOT copy to the deploy folder, commit, or push.** Stop after `npm run lint` and `npm run build` pass and report your changes.
+
+---
+
+## 2. Repository & URLs
 
 - **Source Repo (React + Vite):** `D:\ayush bansal\WEBSITE\01_WEBSITE_SOURCE`
   - Remote: `https://github.com/ayushahws-stack/ahws-WEBSITE-code-base-.git` (branch `main`)
-- **Deploy Repo (GitHub Pages):** `"D:\ayush bansal\WEBSITE\AHWS_Website_Click_And_Play v7"`
-  - Remote: `https://github.com/ayushahws-stack/ahws_WEBSITE-.git` (branch `main`)
-  - **Note:** This folder sits outside `01_WEBSITE_SOURCE` and contains spaces — always quote paths in shell commands; the deploy folder is added via `--add-dir` (or `/add-dir` in-session).
 - **Live URL:** `https://ayushahws-stack.github.io/ahws_WEBSITE-/`
 - **360° Virtual Tour URL:** `https://ahwschool.dharamgraphics.in/`
 - **360° App Login URL:** `https://ah5000.skeducations.com/`
-- *(Run `git log -1 --oneline` in either repo to check the latest commit.)*
 
 ---
 
-## 2. Tech Stack, Verification & Deploy Commands (Windows PowerShell)
+## 3. Tech Stack & Pre-Handoff Verification (Windows PowerShell)
 
 - **Framework:** React + Vite (`base: '/ahws_WEBSITE-/'`), vanilla CSS, `react-router-dom`, `react-helmet-async`, `swiper`.
 - *(Use `;` and `$LASTEXITCODE` checks rather than `&&` for Windows PowerShell 5.1 compatibility.)*
 
-### Pre-Deploy Checks (Run in `01_WEBSITE_SOURCE`)
 1. **Editorial grep checks** (must return no unintended matches; treat `360` and `teacher|student` hits as candidates to inspect):
    ```powershell
    # Single-line comma before and/or, X-Wall, and stress
@@ -49,50 +52,6 @@ This file provides project context, exact Windows PowerShell build/deploy comman
    npm run lint; if ($LASTEXITCODE -ne 0) { throw "Lint failed" }
    npm run build; if ($LASTEXITCODE -ne 0) { throw "Build failed" }
    ```
-
-### Deploy to GitHub Pages (PowerShell)
-```powershell
-$ErrorActionPreference = "Stop"
-$sourceDir = "D:\ayush bansal\WEBSITE\01_WEBSITE_SOURCE"
-$deployDir = "D:\ayush bansal\WEBSITE\AHWS_Website_Click_And_Play v7"
-
-if (-not (Test-Path "$sourceDir\dist\index.html") -or -not (Test-Path "$sourceDir\dist\assets")) {
-  throw "Build output missing"
-}
-
-if (Test-Path "$deployDir\assets") {
-  Remove-Item "$deployDir\assets" -Recurse -Force
-}
-Copy-Item "$sourceDir\dist\*" $deployDir -Recurse -Force
-```
-*(Limitation: files deleted from `public/` will remain in the deploy repo unless removed manually.)*
-
-### Commit & Push
-1. **Checkpoint — inspect and summarise changes first (do not stage yet):**
-   ```powershell
-   git -C "D:\ayush bansal\WEBSITE\01_WEBSITE_SOURCE" status -s
-   git -C "D:\ayush bansal\WEBSITE\01_WEBSITE_SOURCE" diff --stat
-   git -C "D:\ayush bansal\WEBSITE\AHWS_Website_Click_And_Play v7" status -s
-   ```
-2. **Stage, commit, and push (only after summarising and confirming push permission):**
-   ```powershell
-   git -C "D:\ayush bansal\WEBSITE\01_WEBSITE_SOURCE" add -A
-   git -C "D:\ayush bansal\WEBSITE\01_WEBSITE_SOURCE" commit -m "<message>"
-   git -C "D:\ayush bansal\WEBSITE\01_WEBSITE_SOURCE" push origin main
-
-   git -C "D:\ayush bansal\WEBSITE\AHWS_Website_Click_And_Play v7" add -A
-   git -C "D:\ayush bansal\WEBSITE\AHWS_Website_Click_And_Play v7" commit -m "Deploy: <message>"
-   git -C "D:\ayush bansal\WEBSITE\AHWS_Website_Click_And_Play v7" push origin main
-   ```
-GitHub Pages typically rebuilds within 1–2 minutes (`Cache-Control: max-age=600`).
-
----
-
-## 3. Safety Rules
-
-- **Never force-push** (`git push --force` / `-f`).
-- **Never commit** `node_modules/`, `.env`, `dist/` (in source repo), or any secrets/credentials.
-- **Ask before pushing** to either `01_WEBSITE_SOURCE` or the live deploy repo (`AHWS_Website_Click_And_Play v7`) unless the user explicitly requested a push/deploy in the current task.
 
 ---
 
