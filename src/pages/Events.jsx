@@ -11,7 +11,7 @@ export default function Events() {
       img: './images/education_4_chronicle_2026.png',
       title: 'Embracing the Future with Education 4.0 – Academic Heights Chronicle',
       date: 'July 31, 2026',
-      desc: 'The Academic Heights Chronicle feature highlighting Education 4.0, STEM & AI robotics labs, early childhood development, pickleball sports and green sustainability at AHWS Pitampura.',
+      desc: 'The Academic Heights Chronicle feature highlighting Education 4.0, STEAM & AI robotics labs, early childhood development, pickleball sports and green sustainability at AHWS Pitampura.',
       objectPosition: 'center 15%',
       images: [
         './images/education_4_chronicle_2026.png'

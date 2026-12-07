@@ -85,7 +85,7 @@ const routeMetadata = {
   },
   '/blog': {
     title: 'School Blog & Educational Insights | Academic Heights World School',
-    description: 'Articles on 21st century schooling, NEP 2020 pedagogical practices, parenting tips, AI & STEM education from Academic Heights World School, Pitampura.'
+    description: 'Articles on 21st century schooling, NEP 2020 pedagogical practices, parenting tips, AI & STEAM education from Academic Heights World School, Pitampura.'
   },
   '/academics': {
     title: 'Academics & SPROUT Curriculum | Academic Heights World School',

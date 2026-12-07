@@ -86,9 +86,9 @@ export default function BeyondCurriculum() {
     },
     {
       icon: '🤖',
-      title: 'Robotics & STEM Innovation',
+      title: 'Robotics & STEAM Innovation',
       tag: 'Tech & Innovation',
-      desc: 'Hands-on learning with robotic kits, microcontrollers and coding activities that empower students to master STEM skills, logical reasoning and digital enterprise.',
+      desc: 'Hands-on learning with robotic kits, microcontrollers and coding activities that empower students to master STEAM skills, logical reasoning and digital enterprise.',
       image: './images/new%20AHWS%20Website%20Photos/Beyond%20Curriculum/Robotics/IMG_8552.jpg',
       fallback: './images/Robotics 2.jpeg'
     },

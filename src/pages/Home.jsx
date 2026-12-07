@@ -293,7 +293,7 @@ export default function Home() {
     {
       icon: '🤖',
       title: 'AI and Robotics Lab',
-      tagline: 'Hands-on STEM learning with real robotic kits and programming.',
+      tagline: 'Hands-on STEAM learning with real robotic kits and programming.',
     },
     {
       icon: './WEBSITE GALLERY/other images/360 app logo .png',

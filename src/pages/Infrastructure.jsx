@@ -167,7 +167,7 @@ export default function Infrastructure() {
               <div className="lab-card-content">
                 <div className="lab-icon">🤖</div>
                 <h3>Robotics &amp; AI Innovation Lab</h3>
-                <p>An immersive setting equipped with robotic kits, sensors and microcontrollers empowering students to master STEM &amp; coding.</p>
+                <p>An immersive setting equipped with robotic kits, sensors and microcontrollers empowering students to master STEAM &amp; coding.</p>
               </div>
             </div>
           </div>
