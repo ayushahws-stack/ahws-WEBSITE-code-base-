@@ -197,7 +197,7 @@ export default function About() {
               <h2 className="section-title" style={{ textAlign: 'left' }}>360° Mobile App</h2>
               <div className="divider-line" style={{ margin: '12px 0 24px' }} />
               <p className="app360-desc">
-                The 360° app was introduced to revolutionise children's education, enabling flexible study, anytime. It empowers parents to monitor their child's progress through educator reports, for a holistic learning experience.
+                The 360° app was introduced to revolutionise children's education, enabling flexible study anytime. It empowers parents to monitor their child's progress through educator reports for a holistic learning experience.
               </p>
               <h4 className="app360-subheading">AN ALL-IN-ONE SYSTEM FOR YOUR SCHOOL</h4>
               <p className="app360-desc">

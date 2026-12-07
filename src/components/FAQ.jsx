@@ -77,7 +77,7 @@ const faqData = [
   },
   {
     question: "How can parents communicate with educators?",
-    answer: "Parents can communicate through the school’s designated communication channels and during scheduled interactions/PTMs, while following the school’s communication guidelines and official WhatsApp groups."
+    answer: "Parents can communicate through the school’s designated communication channels and during scheduled interactions/PTMs while following the school’s communication guidelines and official WhatsApp groups."
   },
   {
     question: "Your fees are higher than another school. Why?",

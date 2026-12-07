@@ -135,7 +135,7 @@ export default function BeyondCurriculum() {
         <div className="container">
           <h2 className="section-title">Co-Scholastic &amp; Special Programmes</h2>
           <div className="divider-line" />
-          <p className="acad-subtitle">Transformative programmes that build confidence, creativity and enterprise, preparing learners not just for exams, but for life.</p>
+          <p className="acad-subtitle">Transformative programmes that build confidence, creativity and enterprise, preparing learners not just for exams but for life.</p>
           <div ref={programsRef} className={`programs-grid-2x2 ${programsInView ? 'in-view' : ''}`}>
             {coScholasticPrograms.map((prog, i) => (
               <div key={i} className="program-card-v2">

@@ -17,7 +17,7 @@ export default function Footer() {
               />
             </Link>
             <p className="footer-desc">
-              AHWS is from the Academic Heights Group of Schools, with the experience of over a decade
+              AHWS is from the Academic Heights Group of Schools with the experience of over a decade
               and 120+ AHWS and 1200+ Bachpan branches. AHWS is all set to provide a nurturing,
               wholesome and stimulating atmosphere where learners are equipped to cultivate the
               intellectual seeds of tomorrow's leaders.

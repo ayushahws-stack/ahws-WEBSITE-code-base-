@@ -47,7 +47,7 @@ export default function NoticeBoard() {
           <div className="calendar-banner">
             <div className="calendar-text">
               <h3>📅 Academic Calendar 2027-28</h3>
-              <p>Download the complete academic schedule, including holidays and exam dates.</p>
+              <p>Download the complete academic schedule including holidays and exam dates.</p>
             </div>
             <a href="./documents website/Academic Planner (2026-27).pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Download PDF</a>
           </div>

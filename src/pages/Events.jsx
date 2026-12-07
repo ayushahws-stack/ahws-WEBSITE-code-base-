@@ -31,7 +31,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/687A3097.jpeg',
       title: 'Jungan Fest 2026',
       date: 'January 17, 2026',
-      desc: 'A spectacular cultural fest celebrating Indian heritage, music and traditions, with participation from learners across all classes.',
+      desc: 'A spectacular cultural fest celebrating Indian heritage, music and traditions with participation from learners across all classes.',
       images: [
         './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/687A3097.jpeg',
         './WEBSITE%20GALLERY/Jungan%20Fest%20(17-01-2026)/3193ff19-f360-452b-a3eb-b062a47d4bfc.jpeg',
@@ -84,7 +84,7 @@ export default function Events() {
       img: './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_083911.jpeg',
       title: 'Gurupurab Celebration',
       date: 'November 4, 2025',
-      desc: 'A devotional assembly honouring the teachings of Guru Nanak Dev Ji, with hymns, speeches and a langar organised by learners.',
+      desc: 'A devotional assembly honouring the teachings of Guru Nanak Dev Ji with hymns, speeches and a langar organised by learners.',
       images: [
         './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_083911.jpeg',
         './WEBSITE%20GALLERY/Gurupurab%20Celebration%20(04-11-2025)/IMG_20251104_084202.jpeg',
@@ -344,7 +344,7 @@ export default function Events() {
           <div className="calendar-banner" style={{ background: 'linear-gradient(135deg, #002147, #004080)' }}>
             <div className="calendar-text">
               <h3>📌 Official School Notice Board &amp; Circulars</h3>
-              <p>Looking for recent notices, the 2027–28 academic planner, upcoming event dates, or school circulars?</p>
+              <p>Looking for recent notices, the 2027–28 academic planner, upcoming event dates or school circulars?</p>
             </div>
             <Link 
               to="/notice-board" 

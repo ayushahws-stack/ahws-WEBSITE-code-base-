@@ -169,7 +169,7 @@ export default function Committees() {
                 <p className="subtitle">We are here to listen and help</p>
               </div>
               <div className="committee-card-body grievance-info">
-                <p>Parents and learners can reach out to the Grievance Redressal Cell for any concerns regarding academics, administration, or safety.</p>
+                <p>Parents and learners can reach out to the Grievance Redressal Cell for any concerns regarding academics, administration or safety.</p>
                 <div className="contact-methods">
                   <div className="contact-method">
                     <strong>Email:</strong> <a href="mailto:info@ahws.edu.in" style={{ color: 'var(--primary)', fontWeight: 600 }}>info@ahws.edu.in</a>
