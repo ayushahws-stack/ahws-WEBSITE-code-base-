@@ -108,7 +108,7 @@ const navItems = [
           { label: 'COMMUNITY', to: '/we-teach-life#community' },
           { label: 'PARENTS', to: '/we-teach-life#parents' },
           { label: 'EDUCATORS', to: '/we-teach-life#educators' },
-          { label: 'HELPERS', to: '/we-teach-life#helpers' },
+          { label: 'SUPPORTING STAFF', to: '/we-teach-life#helpers' },
           { label: 'ENVIRONMENT', to: '/we-teach-life#environment' },
           { label: 'LIFE SKILLS', to: '/we-teach-life#skills' },
           { label: 'EXTRA-CURRICULAR', to: '/we-teach-life#extra-curricular' },

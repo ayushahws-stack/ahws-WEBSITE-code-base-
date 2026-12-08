@@ -63,7 +63,7 @@ We encourage parents, educators and learners to work closely together because ch
   },
   {
     id: 'helpers',
-    label: 'Helpers',
+    label: 'Supporting Staff',
     icon: (
       <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
         <path d="M12 3l2 5h5l-4 3 1.5 5L12 13l-4.5 3L9 11 5 8h5z" stroke="#FFC700" strokeWidth="1.6" fill="#fff5cc"/>
