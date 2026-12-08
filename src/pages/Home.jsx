@@ -283,7 +283,7 @@ export default function Home() {
     {
       icon: '🖊️',
       title: 'Edutainment Wall & Speak-O-Pen',
-      tagline: 'Immersive learning wall + smart pronunciation tools for language mastery.',
+      tagline: 'Immersive learning wall & smart phonics enabled tools for language mastery.',
     },
     {
       icon: '🖥️',
