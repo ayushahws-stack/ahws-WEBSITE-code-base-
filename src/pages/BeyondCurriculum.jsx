@@ -14,8 +14,8 @@ export default function BeyondCurriculum() {
     { icon: '🎨', title: 'Art Integrated Education', desc: 'Music, movement, visual arts and theatrical expression integrated into daily academic concepts.' },
     { icon: '💖', title: 'Value-Based Education', desc: 'Instilling empathy, kindness, gratitude, integrity and social responsibility from early childhood.' },
     { icon: '🗣️', title: 'Language & Phonics', desc: 'Comprehensive listening, speaking, reading and writing programmes fostering multi-lingual fluency.' },
-    { icon: '👨‍👩‍👧', title: 'Parent Partnership', desc: 'Active parent involvement through regular workshops, feedback forums and collaborative events.' },
-    { icon: '🏆', title: 'Co-Scholastic & Clubs', desc: 'Diverse learner clubs building leadership, public speaking, enterprise and talent discovery.' },
+    { icon: '👨‍👩‍👧', title: 'Parent Partnership', desc: 'Active parent involvement through regular workshops, collaborative events and feedback.' },
+    { icon: '🏆', title: 'Clubs', desc: 'Diverse learner clubs building leadership, public speaking, enterprise and talent discovery.' },
   ]
 
   const sportsPortfolio = [
