@@ -267,7 +267,7 @@ export default function Home() {
         'In-House Professional Child Counselling',
         'Individual Academic & Emotional Support',
         'Stream Selection & Career Guidance',
-        'Strong Parent-Educator Partnership Forums'
+        'Strong Parent-Educator Partnership Program'
       ]
     },
   ]
