@@ -35,16 +35,16 @@ export default function Admission() {
     { num: '02', title: 'Campus Visit', desc: 'Experience our campus, facilities and vibrant learning environment firsthand.', link: '/#/gallery', linkText: 'Explore Campus' },
     { 
       num: '03', 
-      title: 'Application', 
-      desc: 'Complete the application with accurate information and required documents.',
+      title: 'Registration', 
+      desc: 'Complete the registration with accurate information and required documents.',
       multiLink: [
         { link: './documents%20website/AHWS_Admission_Application_Form.pdf', text: 'PDF Form', download: true },
         { link: './documents%20website/AHWS_Admission_Application_Form.html', text: 'Online Form', download: false, target: '_blank' }
       ]
     },
-    { num: '04', title: 'Interactive Session', desc: 'Connect with parents in an interactive session to understand your child better.' },
-    { num: '05', title: 'Decision', desc: 'We will promptly communicate our decision via email or phone.' },
-    { num: '06', title: 'Enrolment', desc: 'Confirm acceptance and complete enrolment to secure your child\'s place at AHWS.' },
+    { num: '04', title: 'Interactive Session', desc: 'Connect with Counsellors / Educators to understand the school better.' },
+    { num: '05', title: 'Decision', desc: 'Receive the communication via email or phone promptly.' },
+    { num: '06', title: 'Enrolment', desc: 'Confirm acceptance and complete enrolment process to secure your child\'s place at AHWS.' },
   ]
 
   return (
