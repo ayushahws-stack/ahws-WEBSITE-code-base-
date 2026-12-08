@@ -647,7 +647,7 @@ export default function Home() {
       {/* ── Empowering Section (Why Join AHWS) ── */}
       <section className="empowering-section" id="why-join">
         <div className="container">
-          <h2 className="section-title">Why Join Academic Heights World School?</h2>
+          <h2 className="section-title">Why Choose Academic Heights World School?</h2>
           <div className="divider-line" />
           <div className="features-grid">
             {features.map((f, i) => (
