@@ -201,7 +201,7 @@ export default function Home() {
     {
       icon: '📚',
       title: 'Strong Academic Foundations',
-      description: 'Rigorous CBSE curriculum aligned with NEP-2020 and NCF-2023, ensuring conceptual clarity and academic excellence at every stage.',
+      description: 'CBSE curriculum aligned with NEP-2020 and NCF-2023, ensuring conceptual clarity and academic excellence at every stage.',
       bgGradient: 'linear-gradient(135deg, #0b2545 0%, #134074 100%)',
       points: [
         'In-House SPROUT Curriculum Framework',
@@ -213,7 +213,7 @@ export default function Home() {
     {
       icon: '🌱',
       title: 'Learning Beyond the Textbook',
-      description: 'Experiential, inquiry based learning through hands-on DIY kits, field trips and real-world project discovery.',
+      description: 'Experiential and inquiry-based learning through hands-on DIY kits, field trips and real-world project discovery.',
       bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
       points: [
         'SILK Take-Home Activity Kits',
@@ -237,7 +237,7 @@ export default function Home() {
     {
       icon: '💻',
       title: 'Technology with Purpose',
-      description: 'Smart 3D classrooms, AI & robotics innovation labs and digital tools designed to deepen understanding.',
+      description: 'Smart 3D classrooms, AI & robotics lab and digital tools designed to deepen understanding.',
       bgGradient: 'linear-gradient(135deg, #1A237E 0%, #283593 100%)',
       points: [
         'HD Interactive Panels in Every Classroom',

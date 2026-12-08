@@ -49,7 +49,7 @@ const routeMetadata = {
   },
   '/results': {
     title: 'CBSE Board Results & Toppers | AHWS Pitampura',
-    description: 'Celebrate Class X & XII CBSE Board exam toppers, 100% pass rate records and academic excellence achievements at AHWS.'
+    description: 'Celebrate Class X & XII CBSE Board exam toppers, 100% CBSE result records and academic excellence achievements at AHWS.'
   },
   '/committees': {
     title: 'Safety & School Committees | AHWS Pitampura',
