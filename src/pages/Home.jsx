@@ -638,7 +638,7 @@ export default function Home() {
             <div className="mv-card">
               <div className="mv-icon">💎</div>
               <h3>Our Values</h3>
-              <p>Excellence, integrity, innovation, compassion and collaboration: these core values guide every aspect of our educational approach, shaping learners into well-rounded individuals ready for tomorrow's challenges.</p>
+              <p>Integrity, compassion, collaboration, innovation and excellence: these core values guide every aspect of our educational approach, shaping learners into well-rounded individuals ready for tomorrow's challenges.</p>
             </div>
           </div>
         </div>
