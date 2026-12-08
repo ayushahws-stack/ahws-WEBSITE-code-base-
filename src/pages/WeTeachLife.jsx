@@ -222,16 +222,10 @@ export default function WeTeachLife() {
           <div className="wtl-intro-text">
             <h1 className="wtl-intro-heading">We Teach Life</h1>
             <p>
-              At Academic Heights World School, we believe education should prepare children for more than exams.
-              It should prepare them for <em>life</em>. Our aim is to help every child grow into a kind, confident
-              and capable person who can adapt to a world that is constantly changing. Every lesson, conversation
-              and experience is designed to help them become ready for whatever tomorrow brings.
+              Our aim is to nurture every child into an individual with <em>integrity, compassion, perseverance and strong values</em>, empowered to face the world with confidence and resilience.
             </p>
             <p>
-              Choosing Academic Heights World School means choosing more than strong academics. It means choosing a
-              school that will walk alongside your child as they grow. We care about their minds, their character
-              and their sense of who they are. At Academic Heights World School, we do not simply teach subjects;
-              we help children learn how to live well.
+              Being a part of AHWS means being part of a journey of growth, excellence and lifelong learning.
             </p>
           </div>
         </div>
