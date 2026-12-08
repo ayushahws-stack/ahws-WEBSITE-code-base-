@@ -107,11 +107,11 @@ export default function Curriculum() {
   const curriculumCards = [
     {
       icon: '🌱',
-      title: 'Foundation Stage',
+      title: 'Foundational Stage',
       classes: '5 Years (Age 3-8)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Pre-primary%20students%20(Age%203-8)%20engaging%20in%20play/20260401_120414.jpg',
       fallback: './WEBSITE GALLERY/other images/Kids walking to school .png',
-      desc: 'Play-based & joyful learning. Focuses on holistic child development, building curiosity, motor skills, social habits and foundational language & numeracy.',
+      desc: 'Play-based & joyful learning. Focuses on holistic child development, building curiosity, motor skills, social habits and foundational literature & numeracy.',
     },
     {
       icon: '🔍',
@@ -127,7 +127,7 @@ export default function Curriculum() {
       classes: '3 Years (Age 11-14)',
       image: './images/new%20AHWS%20Website%20Photos/Curriculum/Primary%20students/IMG_8602.jpg',
       fallback: './WEBSITE GALLERY/other images/science lab.jpeg',
-      desc: 'Learning by experience and analysis. Emphasis on conceptual understanding across sciences, mathematics, social studies and languages with project-based learning.',
+      desc: 'Learning by experience and analysis. Emphasis on conceptual understanding across sciences, mathematics, social sciences and languages with project-based learning.',
     },
     {
       icon: '🧠',
@@ -328,7 +328,7 @@ export default function Curriculum() {
         <div className="container">
           <h2 className="section-title">Academic Stages (NEP 5+3+3+4 Structure)</h2>
           <div className="divider-line" />
-          <p className="acad-subtitle">Tailored learning stages designed to nurture age-appropriate developmental milestones grounded in Howard Gardner's Theory of Multiple Intelligences.</p>
+          <p className="acad-subtitle">Tailored learning stages designed to nurture age-appropriate developmental milestones based on Howard Gardner's Theory of Multiple Intelligences.</p>
 
           <div ref={curriculumRef} className={`acad-curriculum-grid ${curriculumInView ? 'in-view' : ''}`}>
             {curriculumCards.map((card, i) => (
