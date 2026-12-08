@@ -306,7 +306,7 @@ export default function Home() {
       icon: '🎭',
       title: 'Visual & Performing Arts',
       tagline: 'Creative & Artistic Excellence',
-      desc: 'Theatre, dance, music and art with professional coaches and stage exposure.',
+      desc: 'Theatre, dance, music and art by professional coaches and stage exposure.',
     },
     {
       icon: '🏅',
