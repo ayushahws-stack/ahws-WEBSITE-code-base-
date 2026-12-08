@@ -350,7 +350,7 @@ export default function Home() {
     { 
       title: 'Sports', 
       icon: '🏅', 
-      desc: 'Pickleball court, outdoor basketball court, outdoor football field and cricket nets.',
+      desc: 'Pickleball court, basketball court, football field and cricket.',
       image: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM  1 1696T01.JPG',
       fallback: './images/Basketball 1.jpeg'
     },
