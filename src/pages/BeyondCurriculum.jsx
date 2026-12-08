@@ -10,7 +10,7 @@ export default function BeyondCurriculum() {
 
   // Enrichment Pillars (From SPROUT PPT Slide 6)
   const enrichmentPillars = [
-    { icon: '🛠️', title: 'Kaushal Vikas & Kaushal Bodh', desc: 'Experiential & competency-based skill development preparing learners with practical real-world abilities.' },
+    { icon: '🛠️', title: 'Kaushal Bodh & Kaushal Vikas', desc: 'Experiential & competency-based skill development preparing learners with practical real-world abilities.' },
     { icon: '🎨', title: 'Art Integrated Education', desc: 'Music, movement, visual arts and theatrical expression integrated into daily academic concepts.' },
     { icon: '💖', title: 'Value-Based Education', desc: 'Instilling empathy, kindness, gratitude, integrity and social responsibility from early childhood.' },
     { icon: '🗣️', title: 'Language & Phonics', desc: 'Comprehensive listening, speaking, reading and writing programmes fostering multi-lingual fluency.' },
