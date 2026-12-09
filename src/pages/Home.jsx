@@ -157,7 +157,7 @@ const dayTimeline = [
   {
     time: "07",
     title: "Learning by Exploring",
-    desc: "Rotational activities like robotics, library, taekwondo, music and yoga for holistic growth.",
+    desc: "Curricular activities such as Robotics, Taekwondo, Theatre, Music, Art and Dance provide students with opportunities to explore their interests, discover their talents and develop essential life skills.",
     icon: "🎨"
   },
   {
