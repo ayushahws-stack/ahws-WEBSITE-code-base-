@@ -299,7 +299,7 @@ export default function Home() {
       icon: './WEBSITE GALLERY/other images/360 app logo .png',
       title: '360° Mobile App',
       tagline: 'Complete Parent & School Automation',
-      desc: 'All-in-one automation solution with role-customised portals, LMS, virtual classrooms, real-time progress and attendance reports, digital content, 24×7 security and online fee payment.',
+      desc: 'All-in-one automation solution with role-customised portals, LMS, virtual classrooms, real-time progress and attendance reports, digital content and online fee payment.',
       hero: true,
     },
     {
