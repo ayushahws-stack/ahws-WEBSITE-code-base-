@@ -163,7 +163,7 @@ const dayTimeline = [
   {
     time: "08",
     title: "Dispersal",
-    desc: "The day concludes safely with transitions to school transport equipped with dedicated nannies.",
+    desc: "The day concludes safely with transitions to school transport supervised by dedicated nannies.",
     icon: "🚌"
   }
 ];
