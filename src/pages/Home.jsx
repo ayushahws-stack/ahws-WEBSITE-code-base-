@@ -151,7 +151,7 @@ const dayTimeline = [
   {
     time: "06",
     title: "Nourish Room",
-    desc: "Nutritious meals served in a community setting to teach healthy eating habits.",
+    desc: "Nutritious meals served in a community setting to teach sharing, caring and equality.",
     icon: "🥗"
   },
   {
