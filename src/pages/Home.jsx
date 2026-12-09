@@ -145,7 +145,7 @@ const dayTimeline = [
   {
     time: "05",
     title: "Concept Introduction",
-    desc: "Academics taught through hands-on MI tools, interactive panels and our Edutainment Wall.",
+    desc: "Concepts taught through hands-on MI mapping tools, interactive panels and our Edutainment Wall.",
     icon: "💡"
   },
   {
