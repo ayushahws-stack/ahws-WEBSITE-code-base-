@@ -139,7 +139,7 @@ const dayTimeline = [
   {
     time: "04",
     title: "Circle Time",
-    desc: "A safe space for sharing thoughts, memories and giggles, helps in aligning their bodies and souls.",
+    desc: "A safe space for sharing thoughts, memories and giggles, helps to align their bodies and souls.",
     icon: "💬"
   },
   {
