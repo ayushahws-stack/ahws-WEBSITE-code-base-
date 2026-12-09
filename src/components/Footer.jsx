@@ -73,7 +73,7 @@ export default function Footer() {
               </li><br />
               <li>
                 <Link to="/careers" className="footer-link">
-                  <span className="link-arrow">›</span> Careers /Jobs
+                  <span className="link-arrow">›</span> Careers / Jobs
                 </Link>
               </li>
             </ul>

@@ -350,7 +350,7 @@ const photos = [
   },
   {
     id: 24,
-    title: 'Swatch Pakwara – Cleanliness Drive',
+    title: 'Swachh Pakhwada – Cleanliness Drive',
     category: 'Community & Outreach',
     date: 'September 17, 2025',
     folder: 'Swatch Pakwara (17-09-2025)',
