@@ -127,7 +127,7 @@ export default function About() {
             <div className="journey-images-wrap">
               <div className="journey-image">
                 <img 
-                  src="./new images/School/Campus/IMG_8514.jpg" 
+                  src="./new images/School/Campus/School.png" 
                   alt="Academic Heights World School Campus Heritage" 
                   loading="lazy" 
                   onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "https://ahws.edu.in/images/about-us-amination.gif"; }}
