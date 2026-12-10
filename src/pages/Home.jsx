@@ -499,12 +499,12 @@ export default function Home() {
   ]
 
   const galleryImages = [
-    { src: './new images/composit lab/fav/Composit Lab 2.JPG', fallback: './new images/composit lab/Science.JPG', alt: 'Science Lab', title: 'Science Laboratory' },
-    { src: './new images/robotics/New folder/IMG_8552.jpg', fallback: './images/Robotics 1.jpeg', alt: 'Robotics Lab', title: 'Robotics & AI Innovation Lab' },
-    { src: './new images/School/Green campus.png', fallback: './images/Green campus.png', alt: 'Green Campus', title: 'Lush Green Campus' },
-    { src: './new images/Library/library 2.jpeg', fallback: './new images/Library/library 1.jpeg', alt: 'Library', title: 'Library & Resource Centre' },
-    { src: './new images/Smart class/Stage3_Middle_Years_24MP.jpg', fallback: './new images/Smart class/Smart_Classroom_3D_Modes_24MP.jpeg', alt: 'Classroom', title: 'Smart Classrooms' },
-    { src: './new images/Sports/other/Outdoor Sports Court.JPG', fallback: './new images/Sports/Basketball/Basketball Court Action.JPG', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },
+    { src: './new images/composit lab/Science.JPG', fallback: './new images/composit lab/Composit Lab 1.JPG', alt: 'Science Lab', title: 'Science Laboratory' },
+    { src: './new images/robotics/Robotics 1.jpeg', fallback: './new images/robotics/Robotics 2.jpeg', alt: 'Robotics Lab', title: 'Robotics & AI Innovation Lab' },
+    { src: './new images/School/Campus/624A2934.jpg', fallback: './new images/School/Green campus.png', alt: 'Green Campus', title: 'Lush Green Campus' },
+    { src: './new images/Library/IMG-20260712-WA0224.jpg', fallback: './new images/Library/library 1.jpeg', alt: 'Library', title: 'Library & Resource Centre' },
+    { src: './new images/Smart class/Interactive Panel.JPG', fallback: './new images/Smart class/Smart_Classroom_3D_Modes_24MP.jpeg', alt: 'Classroom', title: 'Smart Classrooms' },
+    { src: './new images/Sports/Basketball/Basketball Court Action.JPG', fallback: './new images/Sports/other/Outdoor Sports Court.JPG', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },
   ]
 
   return (
