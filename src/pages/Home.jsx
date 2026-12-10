@@ -91,6 +91,43 @@ function FlippableInfraCard({ item }) {
               }
             }}
           />
+          {gallery.length > 1 && (
+            <>
+              <button
+                type="button"
+                className="infra-slide-btn prev"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setImgIdx((prev) => (prev - 1 + gallery.length) % gallery.length);
+                }}
+                aria-label={`Previous ${item.title} photo`}
+              >
+                ‹
+              </button>
+              <button
+                type="button"
+                className="infra-slide-btn next"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setImgIdx((prev) => (prev + 1) % gallery.length);
+                }}
+                aria-label={`Next ${item.title} photo`}
+              >
+                ›
+              </button>
+              <div className="infra-slide-dots" onClick={(e) => e.stopPropagation()}>
+                {gallery.map((_, idx) => (
+                  <button
+                    key={idx}
+                    type="button"
+                    className={`infra-slide-dot ${idx === imgIdx % gallery.length ? 'active' : ''}`}
+                    onClick={() => setImgIdx(idx)}
+                    aria-label={`Show ${item.title} photo ${idx + 1}`}
+                  />
+                ))}
+              </div>
+            </>
+          )}
           <div className="infra-back-overlay">
             <h4>{item.title}</h4>
             <button
