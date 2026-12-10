@@ -1,7 +1,96 @@
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import PageBanner from '../components/PageBanner';
 import './Infrastructure.css';
+
+const OUTDOOR_SPORTS_SLIDES = [
+  { src: './new images/Sports/Badminton/Badminton Serve Ready.JPG', label: 'Badminton' },
+  { src: './new images/Sports/Basketball/Basketball Court Players.JPG', label: 'Basketball' },
+  { src: './new images/Sports/Cricket/WhatsApp Image 2026-08-31 at 12.13.24 PM (1).jpeg', label: 'Cricket' },
+  { src: './new images/Sports/Football/WhatsApp Image 2026-08-31 at 12.13.26 PM (10).jpeg', label: 'Football' },
+  { src: './new images/Sports/Pickleball/Pickleball.jpeg', label: 'Pickleball' },
+  { src: './new images/Sports/Skating/Roller Skating Cones.JPG', label: 'Skating' },
+  { src: './new images/Sports/Taekwondo/Taekwondo Synchronized Punch.JPG', label: 'Taekwondo' },
+  { src: './new images/Sports/Tennis/Tennis Serve Toss.JPG', label: 'Tennis' },
+];
+
+const INDOOR_ACTIVITY_SLIDES = [
+  { src: './new images/Sports/Chess/Chess Match Focus.JPG', label: 'Chess' },
+  { src: './new images/choice area/fav/WhatsApp Image 2026-03-27 at 3.43.52 PM (2).jpeg', label: 'Choice Area' },
+  { src: './new images/edutanment wall/Edutanment wall.jpeg', label: 'Edutainment Wall' },
+];
+
+function SportsSlideshowCard({ className, title, slides, onOpenModal }) {
+  const [idx, setIdx] = useState(0);
+  const [isHovered, setIsHovered] = useState(false);
+
+  useEffect(() => {
+    if (slides.length <= 1 || isHovered) return;
+    const timer = setTimeout(() => {
+      setIdx((prev) => (prev + 1) % slides.length);
+    }, 3200);
+    return () => clearTimeout(timer);
+  }, [slides.length, idx, isHovered]);
+
+  const active = slides[idx % slides.length];
+  const captionText = `${title} • ${active.label}`;
+
+  return (
+    <div
+      className={`sports-img-wrap ${className}`}
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+      onClick={(e) => onOpenModal(e, captionText)}
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => e.key === 'Enter' && onOpenModal(e, captionText)}
+    >
+      <img
+        src={active.src}
+        alt={captionText}
+        className="sports-img"
+      />
+      {slides.length > 1 && (
+        <>
+          <button
+            type="button"
+            className="sports-slide-btn prev"
+            onClick={(e) => {
+              e.stopPropagation();
+              setIdx((prev) => (prev - 1 + slides.length) % slides.length);
+            }}
+            aria-label={`Previous ${title} photo`}
+          >
+            ‹
+          </button>
+          <button
+            type="button"
+            className="sports-slide-btn next"
+            onClick={(e) => {
+              e.stopPropagation();
+              setIdx((prev) => (prev + 1) % slides.length);
+            }}
+            aria-label={`Next ${title} photo`}
+          >
+            ›
+          </button>
+          <div className="sports-slide-dots" onClick={(e) => e.stopPropagation()}>
+            {slides.map((s, sIdx) => (
+              <button
+                key={s.label}
+                type="button"
+                className={`sports-slide-dot ${sIdx === idx % slides.length ? 'active' : ''}`}
+                onClick={() => setIdx(sIdx)}
+                aria-label={`Show ${title}: ${s.label}`}
+              />
+            ))}
+          </div>
+        </>
+      )}
+      <span className="sports-caption">{captionText}</span>
+    </div>
+  );
+}
 
 export default function Infrastructure() {
   const [selectedLabVideo, setSelectedLabVideo] = useState(null);
@@ -214,24 +303,18 @@ export default function Infrastructure() {
           </div>
           <p className="sports-text">Our campus has both outdoor &amp; indoor sports facilities including courts, track &amp; field and indoor sports arena.</p>
           <div className="sports-masonry">
-            <div className="sports-img-wrap img-1" onClick={(e) => openImageModal(e, 'Basketball Court & Training')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Basketball Court & Training')}>
-              <img 
-                src="./new images/Sports/Basketball/Basketball Court Players.JPG" 
-                alt="AHWS Basketball Arena" 
-                className="sports-img" 
-                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Sports/Basketball/Basketball Dribbling Practice.JPG"; }}
-              />
-              <span className="sports-caption">Basketball Court &amp; Training</span>
-            </div>
-            <div className="sports-img-wrap img-2" onClick={(e) => openImageModal(e, 'Outdoor Sports Arena')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Outdoor Sports Arena')}>
-              <img 
-                src="./new images/Sports/other/Outdoor Sports Court.JPG" 
-                alt="AHWS Sports Action" 
-                className="sports-img" 
-                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Sports/Basketball/Basketball Dribbling Drill.JPG"; }}
-              />
-              <span className="sports-caption">Outdoor Sports Arena</span>
-            </div>
+            <SportsSlideshowCard
+              className="img-1"
+              title="Outdoor Sports"
+              slides={OUTDOOR_SPORTS_SLIDES}
+              onOpenModal={openImageModal}
+            />
+            <SportsSlideshowCard
+              className="img-2"
+              title="Indoor Activities"
+              slides={INDOOR_ACTIVITY_SLIDES}
+              onOpenModal={openImageModal}
+            />
             <div className="sports-img-wrap img-3" onClick={(e) => openImageModal(e, 'Track & Field Athletics')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Track & Field Athletics')}>
               <img src="./new images/other activitys/IMG_20260217_114341.jpeg" alt="Track & Field Athletics" className="sports-img" />
               <span className="sports-caption">Track &amp; Field Athletics</span>
