@@ -68,7 +68,7 @@ export default function Results() {
 
   return (
     <main className="results-page">
-      <PageBanner title="Results & Achievements" image="./WEBSITE GALLERY/other images/12 th topper .png" />
+      <PageBanner title="Results & Achievements" image="./new images/logos and icons/achie ers.png" />
 
       {/* Section 1: Board Exam Results Overview */}
       <section className="results-overview">

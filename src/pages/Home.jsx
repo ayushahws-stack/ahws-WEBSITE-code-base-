@@ -274,7 +274,7 @@ export default function Home() {
 
   const uniquenessData = [
     {
-      icon: './WEBSITE GALLERY/other images/Sprout logo.png',
+      icon: './new images/logos and icons/Sprout Content.jpeg',
       title: 'SPROUT Curriculum',
       tagline: 'Our exclusive in-house curriculum aligned with NEP-2020',
       desc: 'Our signature in-house SPROUT curriculum integrates scholastic and co-scholastic pedagogies, life skills, value education, critical thinking and future-ready abilities, aligned with NEP-2020, NCF-2023 and the NIPUN Bharat Mission.',
@@ -296,7 +296,7 @@ export default function Home() {
       tagline: 'Hands-on STEAM learning with real robotic kits and programming.',
     },
     {
-      icon: './WEBSITE GALLERY/other images/360 app logo .png',
+      icon: './new images/logos and icons/Home.jpeg',
       title: '360° Mobile App',
       tagline: 'Complete Parent & School Automation',
       desc: 'All-in-one automation solution with role-customised portals, LMS, virtual classrooms, real-time progress and attendance reports, digital content and online fee payment.',
@@ -323,43 +323,43 @@ export default function Home() {
       title: 'Smart Classrooms', 
       icon: '💻', 
       desc: 'Interactive digital boards, ergonomic seating and 3D digital learning tools.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Students using Smart Classrooms/IMG_8540.jpg',
-      fallback: './WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg'
+      image: './new images/Smart class/Interactive Panel.JPG',
+      fallback: './new images/Smart class/Smart_Classroom_3D_Modes_24MP.jpeg'
     },
     { 
       title: 'Science Laboratories', 
       icon: '🔬', 
       desc: 'Fully equipped physics, chemistry, composite and biology labs with advanced safety features.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Science Experiment/20251030_104810.jpg.jpeg',
-      fallback: './WEBSITE GALLERY/other images/science lab.jpeg'
+      image: './new images/composit lab/20251030_104810.jpg.jpeg',
+      fallback: './new images/composit lab/Science.JPG'
     },
     { 
       title: 'Robotics Lab', 
       icon: '🤖', 
       desc: 'Hands-on robotics kits and coding tools for designing, building and programming practical robots.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Students working in Robotics & AI Lab/AI.jpeg',
-      fallback: './WEBSITE GALLERY/other images/robotics lab.jpeg'
+      image: './new images/robotics/Robotics 1.jpeg',
+      fallback: './new images/robotics/Robotics 2.jpeg'
     },
     { 
       title: 'Library', 
       icon: '📚', 
       desc: 'A vast collection of academic books, journals, fiction and digital resources.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Students reading in the Library/IMG-20260712-WA0217.jpg',
-      fallback: './images/library 1.jpeg'
+      image: './new images/Library/library 1.jpeg',
+      fallback: './new images/Library/library 1.jpeg'
     },
     { 
       title: 'Sports', 
       icon: '🏅', 
       desc: 'Pickleball court, basketball court, football field and cricket.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM  1 1696T01.JPG',
-      fallback: './images/Basketball 1.jpeg'
+      image: './new images/Sports/other/Outdoor Sports Court.JPG',
+      fallback: './new images/Sports/Basketball/Basketball Court Action.JPG'
     },
     { 
       title: 'Art & Music Studios', 
       icon: '🎨', 
       desc: 'Dedicated spaces for painting, sculpture, classical music and dance.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Students in Art & Music Studios/CAM  1 1935T01.JPG',
-      fallback: './WEBSITE GALLERY/other images/kid making art.jpeg'
+      image: './new images/music/CAM  1 1935T01.JPG',
+      fallback: './new images/Art/fav/IMG_8588.jpg'
     },
   ]
 
@@ -437,12 +437,12 @@ export default function Home() {
   ]
 
   const galleryImages = [
-    { src: './images/new%20AHWS%20Website%20Photos/Home/Science Experiment/20251030_105844.jpg.jpeg', fallback: './WEBSITE GALLERY/other images/science lab.jpeg', alt: 'Science Lab', title: 'Science Laboratory' },
-    { src: './images/new%20AHWS%20Website%20Photos/Home/Students working in Robotics & AI Lab/IMG_8552.jpg', fallback: './images/Robotics 1.jpeg', alt: 'Robotics Lab', title: 'Robotics & AI Innovation Lab' },
-    { src: './images/new%20AHWS%20Website%20Photos/We Teach Life/Students planting trees or in the green campus/20250724_085455.jpg', fallback: './images/Green campus.png', alt: 'Green Campus', title: 'Lush Green Campus' },
-    { src: './images/new%20AHWS%20Website%20Photos/Home/Students reading in the Library/IMG-20260712-WA0218.jpg', fallback: './images/library 1.jpeg', alt: 'Library', title: 'Library & Resource Centre' },
-    { src: './images/new%20AHWS%20Website%20Photos/Home/Students using Smart Classrooms/IMG_8541.jpg', fallback: './WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg', alt: 'Classroom', title: 'Smart Classrooms' },
-    { src: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM  1 1700T01.JPG', fallback: './images/Basketball 1.jpeg', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },
+    { src: './new images/composit lab/fav/Composit Lab 2.JPG', fallback: './new images/composit lab/Science.JPG', alt: 'Science Lab', title: 'Science Laboratory' },
+    { src: './new images/robotics/New folder/IMG_8552.jpg', fallback: './images/Robotics 1.jpeg', alt: 'Robotics Lab', title: 'Robotics & AI Innovation Lab' },
+    { src: './new images/School/Green campus.png', fallback: './images/Green campus.png', alt: 'Green Campus', title: 'Lush Green Campus' },
+    { src: './new images/Library/library 2.jpeg', fallback: './new images/Library/library 1.jpeg', alt: 'Library', title: 'Library & Resource Centre' },
+    { src: './new images/Smart class/Stage3_Middle_Years_24MP.jpg', fallback: './new images/Smart class/Smart_Classroom_3D_Modes_24MP.jpeg', alt: 'Classroom', title: 'Smart Classrooms' },
+    { src: './new images/Sports/other/Outdoor Sports Court.JPG', fallback: './new images/Sports/Basketball/Basketball Court Action.JPG', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },
   ]
 
   return (
@@ -463,7 +463,7 @@ export default function Home() {
                 muted={isMuted}
                 loop
                 playsInline
-                poster="./WEBSITE GALLERY/other images/AHWS.png"
+                poster="./new images/School/AHWS.png"
                 onPlay={() => setIsPlaying(true)}
                 onPause={() => setIsPlaying(false)}
               >

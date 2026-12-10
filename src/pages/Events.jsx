@@ -8,23 +8,23 @@ export default function Events() {
 
   const pastEvents = [
     {
-      img: './images/education_4_chronicle_2026.png',
+      img: './new images/news clipping school awords/education_4_chronicle_2026.png',
       title: 'Embracing the Future with Education 4.0 – Academic Heights Chronicle',
       date: 'July 31, 2026',
       desc: 'The Academic Heights Chronicle feature highlighting Education 4.0, STEAM & AI robotics labs, early childhood development, pickleball sports and green sustainability at AHWS Pitampura.',
       objectPosition: 'center 15%',
       images: [
-        './images/education_4_chronicle_2026.png'
+        './new images/news clipping school awords/education_4_chronicle_2026.png'
       ]
     },
     {
-      img: './images/times_of_india_nov_2025.jpeg',
+      img: './new images/news clipping school awords/times_of_india_nov_2025.jpeg',
       title: 'Times of India Feature – Learners Step Into a World of Creativity',
       date: 'November 22, 2025',
       desc: <>Delhi Times featured AHWS Pitampura highlighting our 21<sup>st</sup> century experiential learning, green campus initiatives, STEAM education and leadership of Director Ms. Rosy Ahuja.</>,
       objectPosition: 'center 65%',
       images: [
-        './images/times_of_india_nov_2025.jpeg'
+        './new images/news clipping school awords/times_of_india_nov_2025.jpeg'
       ]
     },
     {
@@ -251,7 +251,7 @@ export default function Events() {
 
   return (
     <main className="events-page">
-      <PageBanner title="News & Events" image="./WEBSITE GALLERY/1st Day of 2026/WhatsApp Image 2026-03-27 at 3.44.01 PM (1).jpeg" />
+      <PageBanner title="News & Events" image="./new images/other activitys/IMG_1097.JPG" />
 
       {/* ───── Awards & Recognition ───── */}
       <section className="events-highlights">

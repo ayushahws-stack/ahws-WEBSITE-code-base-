@@ -145,7 +145,7 @@ const FEE_STRUCTURES = [
 const FeeStructure = () => {
   return (
     <main className="fee-structure-page">
-      <PageBanner title="Fee Structure" image="./WEBSITE GALLERY/other images/Curriculum and Academics.png" />
+      <PageBanner title="Fee Structure" image="./new images/School/AHWS.png" />
 
       <section className="fee-section" id="academic-session">
         <div className="container">

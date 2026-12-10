@@ -15,7 +15,7 @@
   bottom: 0;
   width: 48%;
   background-size: cover;
-  background-position: center;
+  background-position: center 20%;
   z-index: 1;
 }
 

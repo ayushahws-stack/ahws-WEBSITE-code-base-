@@ -496,7 +496,7 @@ export default function Gallery() {
 
   return (
     <main className="gallery-page">
-      <PageBanner title="Gallery" image="./WEBSITE GALLERY/other images/kids Dance .jpg" />
+      <PageBanner title="Gallery" image="./new images/Thater/Festive School Music and Dance Performance.png" />
 
       {/* ── Main Tab Navigation ─────────────────────────────────────────── */}
       <section className="gallery-tabs-section">

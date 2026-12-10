@@ -109,32 +109,32 @@ export default function Curriculum() {
       icon: '🌱',
       title: 'Foundational Stage',
       classes: '5 Years (Age 3-8)',
-      image: './images/new%20AHWS%20Website%20Photos/Curriculum/Pre-primary%20students%20(Age%203-8)%20engaging%20in%20play/20260401_120414.jpg',
-      fallback: './WEBSITE GALLERY/other images/Kids walking to school .png',
+      image: './new images/kids class/20260406_092503.jpg',
+      fallback: './new images/outside Kids Play area/20260703_135811.jpg',
       desc: 'Play-based & joyful learning. Focuses on holistic child development, building curiosity, motor skills, social habits and foundational literature & numeracy.',
     },
     {
       icon: '🔍',
       title: 'Preparatory Stage',
       classes: '3 Years (Age 8-11)',
-      image: './images/new%20AHWS%20Website%20Photos/Curriculum/Primary%20students/IMG_8601.jpg',
-      fallback: './WEBSITE GALLERY/other images/Kids walking to school .png',
+      image: './new images/kids class/20260415_110807 (1).jpg',
+      fallback: './new images/outside Kids Play area/20260703_135811.jpg',
       desc: 'Discovery and Interactive Learning. Building a strong base in foundational literacy, numeracy and cognitive skills through thematic and inquiry based approaches.',
     },
     {
       icon: '🧪',
       title: 'Middle Stage',
       classes: '3 Years (Age 11-14)',
-      image: './images/new%20AHWS%20Website%20Photos/Curriculum/Primary%20students/IMG_8602.jpg',
-      fallback: './WEBSITE GALLERY/other images/science lab.jpeg',
+      image: './new images/composit lab/Composit Lab 1.JPG',
+      fallback: './new images/composit lab/Science.JPG',
       desc: 'Learning by experience and analysis. Emphasis on conceptual understanding across sciences, mathematics, social sciences and languages with project-based learning.',
     },
     {
       icon: '🧠',
       title: 'Secondary Stage',
       classes: '4 Years (Age 14-18)',
-      image: './images/new%20AHWS%20Website%20Photos/Curriculum/Senior%20students%20(Age%2014-18)%20in%20a%20lab%20or%20studying/CAM%20%201%201899T01.JPG',
-      fallback: './WEBSITE GALLERY/other images/science lab.jpeg',
+      image: './new images/composit lab/Stage4_Secondary_Senior_12MP.jpeg',
+      fallback: './new images/composit lab/Science.JPG',
       desc: 'Multidisciplinary learning & critical thinking. Rigorous preparation complemented by career counselling, competitive exam guidance and specialised stream options.',
     },
   ]
@@ -165,7 +165,7 @@ export default function Curriculum() {
 
   return (
     <main className="curriculum-page">
-      <PageBanner title="Curriculum" image="./WEBSITE GALLERY/other images/Curriculum and Academics.png" />
+      <PageBanner title="Curriculum" image="./new images/Smart class/Stage3_Middle_Years_24MP.jpg" />
 
       {/* ── Section 1: SPROUT Curriculum Overview & Hallmark Banners ── */}
       <section className="acad-curriculum" id="sprout-curriculum">
@@ -217,7 +217,7 @@ export default function Curriculum() {
               <h3 className="infographic-title">What SPROUT Stands For</h3>
             </div>
             <div className="infographic-img-wrap">
-              <img src="./WEBSITE GALLERY/other images/Sprout infographic.png" alt="What SPROUT Stands For Infographic" />
+              <img src="./new images/logos and icons/Sprout Content.jpeg" alt="What SPROUT Stands For Infographic" />
             </div>
           </div>
 
@@ -281,7 +281,7 @@ export default function Curriculum() {
             </div>
             <div className="infographic-img-wrap" style={{ background: '#ffffff', padding: '16px', borderRadius: '16px' }}>
               <img 
-                src="./WEBSITE GALLERY/other images/Child growth through Sprout.svg" 
+                src="./new images/logos and icons/Sprout Content.jpeg" 
                 alt="Child Growth Through SPROUT Curriculum" 
                 style={{ width: '100%', height: 'auto', display: 'block' }}
               />

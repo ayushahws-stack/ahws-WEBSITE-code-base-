@@ -15,7 +15,7 @@ export default function Careers() {
 
   return (
     <main className="careers-page">
-      <PageBanner title="Careers" image="./WEBSITE GALLERY/other images/AHWS.png" />
+      <PageBanner title="Careers" image="./new images/School/AHWS.png" />
 
       <section className="careers-intro">
         <div className="container">

@@ -7,7 +7,7 @@ export default function FAQPage() {
     <main className="faq-page">
       <PageBanner 
         title="Frequently Asked Questions" 
-        image="./WEBSITE GALLERY/other images/AHWS.png"
+        image="./new images/School/AHWS.png"
       />
 
       <section className="faq-page-section">

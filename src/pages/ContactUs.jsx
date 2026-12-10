@@ -24,8 +24,8 @@ export default function ContactUs() {
     <main className="contact-page">
       <PageBanner 
         title="Contact Us" 
-        image="./images/new%20AHWS%20Website%20Photos/Contact%20us/Reception.JPG" 
-        fallback="./WEBSITE GALLERY/other images/AHWS.png" 
+        image="./new images/School/Reception.JPG" 
+        fallback="./new images/School/AHWS.png" 
       />
 
       {/* Contact Info + Form */}

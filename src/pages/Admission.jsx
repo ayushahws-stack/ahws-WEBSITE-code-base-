@@ -49,7 +49,7 @@ export default function Admission() {
 
   return (
     <main className="admission-page">
-      <PageBanner title="Admission Process" image="./WEBSITE GALLERY/other images/Kids walking to school .png" />
+      <PageBanner title="Admission Process" image="./new images/School/Campus/624A2934.jpg" />
 
       {/* Enquiry + Video */}
       <section className="admission-main" id="admission-journey">

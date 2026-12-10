@@ -15,49 +15,49 @@ export default function Blog() {
       title: 'The Importance of Holistic Education in the 21st Century', 
       category: 'Academics & Pedagogy',
       excerpt: 'Discover how holistic education prepares learners for future challenges beyond academic success, focusing on emotional intelligence and critical thinking.', 
-      img: './images/new%20AHWS%20Website%20Photos/Home/Students%20reading%20in%20the%20Library/IMG-20260712-WA0218.jpg' 
+      img: './new images/Library/library 1.jpeg' 
     },
     { 
       id: 2,
       title: 'Integrating Technology & AI in Modern Classrooms', 
       category: 'Technology & AI',
       excerpt: 'A look into how smart classrooms, interactive 3D panels and robotics labs enhance learning retention and engagement among young minds.', 
-      img: './images/new%20AHWS%20Website%20Photos/Home/Students%20working%20in%20Robotics%20&%20AI%20Lab/AI.jpeg' 
+      img: './new images/robotics/Robotics 1.jpeg' 
     },
     { 
       id: 3,
       title: 'Extracurricular Activities: Shaping Well-Rounded Personalities', 
       category: 'Learner Life',
       excerpt: 'Why sports, visual & performing arts and music are just as crucial as mathematics and science in early child development.', 
-      img: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/CAM%20%201%201935T01.JPG' 
+      img: './new images/music/CAM  1 1935T01.JPG' 
     },
     { 
       id: 4,
       title: 'Fostering Entrepreneurial Leadership with Decode Startup', 
       category: 'Academics & Pedagogy',
       excerpt: 'How our signature Decode Startup programme teaches young learners business modelling, pitch presentations and innovative problem solving.', 
-      img: './WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg' 
+      img: './new images/Smart class/Smart_Classroom_3D_Modes_24MP.jpeg' 
     },
     { 
       id: 5,
       title: 'Nurturing Physical Fitness & Team Spirit Through Sports', 
       category: 'Sports & Fitness',
       excerpt: 'From basketball arenas to taekwondo and cricket, explore how sports build resilience, stamina and lifelong sportsmanship.', 
-      img: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM%20%201%201696T01.JPG' 
+      img: './new images/Sports/other/Outdoor Sports Court.JPG' 
     },
     { 
       id: 6,
       title: 'Language Mastery & Confidence in Wordsworth Language Lab', 
       category: 'Technology & AI',
       excerpt: 'Eliminating mother tongue interference and developing fluent public speaking skills using interactive digital audio tools.', 
-      img: './WEBSITE GALLERY/other images/Computer lab.jpg' 
+      img: './new images/computer/fav/CAM  1 1900T01 (3).JPG' 
     },
     { 
       id: 7,
       title: 'Overcoming Stage Fear Through Theatre & Expression', 
       category: 'Learner Life',
       excerpt: 'How stage exposure and character portrayal help children build empathy, expressiveness and unshakeable self-confidence.', 
-      img: './WEBSITE GALLERY/other images/kids Dance .jpg' 
+      img: './new images/Thater/Festive School Music and Dance Performance.png' 
     }
   ]
 
@@ -84,7 +84,7 @@ export default function Blog() {
 
   return (
     <main className="blog-page">
-      <PageBanner title="School Blogs" image="./WEBSITE GALLERY/other images/Kids walking to school .png" />
+      <PageBanner title="School Blogs" image="./new images/School/Campus/624A2934.jpg" />
 
       <section className="blog-section" id="articles">
         <div className="container">

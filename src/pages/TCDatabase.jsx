@@ -21,7 +21,7 @@ export default function TCDatabase() {
 
   return (
     <main className="tc-database-page">
-      <PageBanner title="Transfer Certificate (TC) Database" image="./WEBSITE GALLERY/other images/AHWS.png" />
+      <PageBanner title="Transfer Certificate (TC) Database" image="./new images/School/AHWS.png" />
       
       <section className="tc-section">
         <div className="container">

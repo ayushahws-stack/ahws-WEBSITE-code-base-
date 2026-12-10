@@ -29,28 +29,28 @@ export default function About() {
     {
       name: "Rosy Ahuja",
       role: "Director",
-      image: "./images/Ms Rosy Ahuja.png",
+      image: "./new images/leaders/Director/DSC_0088.jpg",
       quote: "Forever learning, forever achieving. The leitmotif of education is to sensitise learners to the intricacies of life, giving wings to their dreams.",
       focus: "Moving from knowledge to skills and wisdom, from competition to cooperation."
     },
     {
       name: "Rachna Anand",
       role: "Principal",
-      image: "./images/Ms Rachna Anand.png",
+      image: "./new images/leaders/principal/DSC_0005.JPG",
       quote: "At AHWS, our purpose is to nurture learners who are academically grounded, curious and confident in an ever-changing world.",
       focus: "Nurturing values of integrity, curiosity and empathy to foster holistic growth."
     },
     {
       name: "Harish Nagpal",
       role: "Associate Director",
-      image: "./images/Mr Harish Nagpal.png",
+      image: "./new images/leaders/Associate Director/624A3104.jpg",
       quote: "Dreams are seeds. Education nurtures and actions make them bloom.",
       focus: "Cultivating an environment where values meet excellence and learners act with integrity."
     },
     {
       name: "Sahibjeet Kaur",
       role: "Academics & Operational Leader",
-      image: null,
+      image: "./new images/leaders/Academics & Operational Leader/DSC_0010.JPG",
       quote: "To build a school culture where academic excellence is matched by strong values, teachers are respected and empowered, students are encouraged to reach their full potential, and parents are valued partners in education.",
       focus: "Leading through clarity, collaboration and accountability to foster academic standards, teacher development and holistic student growth."
     }
@@ -58,7 +58,7 @@ export default function About() {
 
   return (
     <main className="about-page">
-      <PageBanner title="About AHWS" image="./WEBSITE GALLERY/other images/AHWS.png" />
+      <PageBanner title="About AHWS" image="./new images/School/AHWS.png" />
 
       {/* Leadership Messages */}
       <section className="leadership-section" id="leadership">
@@ -127,7 +127,7 @@ export default function About() {
             <div className="journey-images-wrap">
               <div className="journey-image">
                 <img 
-                  src="./images/new%20AHWS%20Website%20Photos/About/Historical%20shots%20of%20school%20building/IMG_8514.jpg" 
+                  src="./new images/School/Campus/IMG_8514.jpg" 
                   alt="Academic Heights World School Campus Heritage" 
                   loading="lazy" 
                   onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "https://ahws.edu.in/images/about-us-amination.gif"; }}
@@ -233,7 +233,7 @@ export default function About() {
                 <a href="https://apps.apple.com" target="_blank" rel="noopener noreferrer" className="app360-btn ios">
                   <span className="app360-btn-icon">
                     <img
-                      src="./images/apple-logo-svgrepo-com.svg"
+                      src="./new images/logos and icons/apple-logo-svgrepo-com.svg"
                       alt="App Store"
                       style={{ width: '22px', height: '22px', display: 'block', filter: 'brightness(0) invert(1)' }}
                     />
@@ -243,22 +243,22 @@ export default function About() {
               </div>
               <div className="app360-mockups" style={{ display: 'flex', gap: '15px', marginTop: '30px' }}>
                 <img 
-                  src="./images/new%20AHWS%20Website%20Photos/About/360%20Degree/Home.jpeg" 
+                  src="./new images/logos and icons/Home.jpeg" 
                   alt="360 App Home Dashboard" 
                   style={{ width: '45%', borderRadius: 'var(--radius)', boxShadow: 'var(--shadow)' }} 
-                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./WEBSITE GALLERY/other images/360 app ui mockup 1.jpg"; }}
+                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/logos and icons/Side bar.jpg"; }}
                 />
                 <img 
-                  src="./images/new%20AHWS%20Website%20Photos/About/360%20Degree/Attendence.jpg" 
+                  src="./new images/logos and icons/Attendence.jpg" 
                   alt="360 App Attendance Portal" 
                   style={{ width: '45%', borderRadius: 'var(--radius)', boxShadow: 'var(--shadow)' }} 
-                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./WEBSITE GALLERY/other images/360 app ui mockup 2.png"; }}
+                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/logos and icons/Homwork.jpg"; }}
                 />
               </div>
             </div>
             <div className="app360-image">
               <div style={{ marginBottom: '20px', textAlign: 'center' }}>
-                <img src="./WEBSITE GALLERY/other images/360 app infographicd.png" alt="360 App Infographic" style={{ maxWidth: '100%', borderRadius: 'var(--radius)' }} />
+                <img src="./new images/logos and icons/We Talk.jpeg" alt="360 App Infographic" style={{ maxWidth: '100%', borderRadius: 'var(--radius)' }} />
               </div>
               <div className="app360-video-wrap">
                 <video
@@ -287,15 +287,6 @@ export default function About() {
           </p>
           <div className="counselling-grid">
             <div className="counselling-profile-card">
-              <div className="counsellor-avatar-img">
-                <img 
-                  src="./images/new%20AHWS%20Website%20Photos/About/Ms.%20Rashmi%20ma_am/WhatsApp%20Image%202026-08-31%20at%2011.04.40%20PM.jpeg" 
-                  alt="Dr. Rashmi Bajaj Singh - School Counsellor & Parental Coach" 
-                  className="counsellor-avatar"
-                  style={{ objectFit: 'cover' }}
-                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./WEBSITE GALLERY/other images/AHWS.png"; }}
-                />
-              </div>
               <h3>Dr. Rashmi Bajaj Singh</h3>
               <p className="counsellor-title">School Counsellor & Parental Coach</p>
               <p className="counsellor-exp">📅 28+ Years of Experience in Education & Guidance</p>

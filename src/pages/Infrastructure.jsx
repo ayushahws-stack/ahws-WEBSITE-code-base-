@@ -37,7 +37,7 @@ export default function Infrastructure() {
   };
   return (
     <main className="infrastructure-page">
-      <PageBanner title="Infrastructure & Facilities" image="./WEBSITE GALLERY/other images/LIBRARY 01.png" />
+      <PageBanner title="Infrastructure & Facilities" image="./new images/Library/library 1.jpeg" />
       
       {/* 360° Virtual Tour Showcase */}
       <section className="virtual-tour-section" id="virtual-tour">
@@ -121,19 +121,19 @@ export default function Infrastructure() {
             <div className="library-gallery">
               <div className="library-img-wrap">
                 <img 
-                  src="./images/new%20AHWS%20Website%20Photos/Home/Students%20reading%20in%20the%20Library/IMG-20260712-WA0217.jpg" 
+                  src="./new images/Library/library 1.jpeg" 
                   alt="AHWS Library Reading Hall" 
                   className="library-img" 
-                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./images/library 1.jpeg"; }}
+                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Library/library 1.jpeg"; }}
                 />
                 <span className="library-tag">Main Reading Hall</span>
               </div>
               <div className="library-img-wrap">
                 <img 
-                  src="./images/new%20AHWS%20Website%20Photos/Home/Students%20reading%20in%20the%20Library/IMG-20260712-WA0218.jpg" 
+                  src="./new images/Library/library 2.jpeg" 
                   alt="AHWS Quiet Study Nook" 
                   className="library-img" 
-                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./images/library 3.jpeg"; }}
+                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Library/library 3.jpeg"; }}
                 />
                 <span className="library-tag">Quiet Study Zone</span>
               </div>
@@ -154,10 +154,10 @@ export default function Infrastructure() {
             <div className="lab-card fadeInUp">
               <div className="lab-card-media-wrap">
                 <img 
-                  src="./images/new%20AHWS%20Website%20Photos/Home/Science%20Experiment/20251030_104810.jpg.jpeg" 
+                  src="./new images/composit lab/20251030_104810.jpg.jpeg" 
                   alt="Science Lab" 
                   className="lab-card-img" 
-                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./WEBSITE GALLERY/other images/science lab.jpeg"; }}
+                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/composit lab/Science.JPG"; }}
                 />
                 <button 
                   type="button" 
@@ -180,7 +180,7 @@ export default function Infrastructure() {
               </div>
             </div>
             <div className="lab-card fadeInUp delay-1">
-              <img src="./WEBSITE GALLERY/other images/Computer lab.jpg" alt="Computer Lab" className="lab-card-img" />
+              <img src="./new images/computer/fav/CAM  1 1900T01 (3).JPG" alt="Computer Lab" className="lab-card-img" />
               <div className="lab-card-content">
                 <div className="lab-icon">💻</div>
                 <h3>Computer Lab</h3>
@@ -189,10 +189,10 @@ export default function Infrastructure() {
             </div>
             <div className="lab-card fadeInUp delay-2">
               <img 
-                src="./images/new%20AHWS%20Website%20Photos/Home/Students%20working%20in%20Robotics%20&%20AI%20Lab/AI.jpeg" 
+                src="./new images/robotics/Robotics 1.jpeg" 
                 alt="Robotics Lab" 
                 className="lab-card-img" 
-                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./images/Robotics 1.jpeg"; }}
+                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/robotics/Robotics 1.jpeg"; }}
               />
               <div className="lab-card-content">
                 <div className="lab-icon">🤖</div>
@@ -216,28 +216,28 @@ export default function Infrastructure() {
           <div className="sports-masonry">
             <div className="sports-img-wrap img-1" onClick={(e) => openImageModal(e, 'Basketball Court & Training')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Basketball Court & Training')}>
               <img 
-                src="./images/new%20AHWS%20Website%20Photos/Home/Sports/CAM%20%201%201696T01.JPG" 
+                src="./new images/Sports/other/Outdoor Sports Court.JPG" 
                 alt="AHWS Basketball Arena" 
                 className="sports-img" 
-                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./images/Basketball 1.jpeg"; }}
+                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Sports/Basketball/Basketball Court Action.JPG"; }}
               />
               <span className="sports-caption">Basketball Court &amp; Training</span>
             </div>
             <div className="sports-img-wrap img-2" onClick={(e) => openImageModal(e, 'Outdoor Sports Arena')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Outdoor Sports Arena')}>
               <img 
-                src="./images/new%20AHWS%20Website%20Photos/Home/Sports/CAM%20%201%201700T01.JPG" 
+                src="./new images/Sports/other/Outdoor Sports Court.JPG" 
                 alt="AHWS Sports Action" 
                 className="sports-img" 
-                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./images/Basketball 2.jpeg"; }}
+                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Sports/Basketball/Basketball Dribbling Drill.JPG"; }}
               />
               <span className="sports-caption">Outdoor Sports Arena</span>
             </div>
             <div className="sports-img-wrap img-3" onClick={(e) => openImageModal(e, 'Track & Field Athletics')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Track & Field Athletics')}>
-              <img src="./WEBSITE GALLERY/Sports Day (17-02-2026)/IMG_20260217_114341.jpeg" alt="Track & Field Athletics" className="sports-img" />
+              <img src="./new images/other activitys/IMG_20260217_114341.jpeg" alt="Track & Field Athletics" className="sports-img" />
               <span className="sports-caption">Track &amp; Field Athletics</span>
             </div>
             <div className="sports-img-wrap img-4" onClick={(e) => openImageModal(e, 'Annual Sports Day & Parade')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Annual Sports Day & Parade')}>
-              <img src="./WEBSITE GALLERY/Sports Day (17-02-2026)/IMG_20260217_101527.jpeg" alt="Annual Sports Day" className="sports-img" />
+              <img src="./new images/other activitys/IMG_20260217_101527.jpeg" alt="Annual Sports Day" className="sports-img" />
               <span className="sports-caption">Annual Sports Day &amp; Parade</span>
             </div>
           </div>
@@ -254,10 +254,10 @@ export default function Infrastructure() {
           <div className="amenities-grid">
             <div className="amenity-card fadeInUp">
               <img 
-                src="./images/new%20AHWS%20Website%20Photos/We%20Teach%20Life/Students%20planting%20trees%20or%20in%20the%20green%20campus/20250724_085455.jpg" 
+                src="./new images/School/Green campus.png" 
                 alt="Lush Green Campus" 
                 className="amenity-card-img" 
-                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./images/Green campus.png"; }}
+                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/School/Green campus.png"; }}
               />
               <div className="amenity-content">
                 <h3>🌳 Lush Green Campus</h3>
@@ -266,10 +266,10 @@ export default function Infrastructure() {
             </div>
             <div className="amenity-card fadeInUp delay-1">
               <img 
-                src="./images/new%20AHWS%20Website%20Photos/Home/Students%20using%20Smart%20Classrooms/IMG_8540.jpg" 
+                src="./new images/Smart class/Interactive Panel.JPG" 
                 alt="Smart Classrooms" 
                 className="amenity-card-img" 
-                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg"; }}
+                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Smart class/Smart_Classroom_3D_Modes_24MP.jpeg"; }}
               />
               <div className="amenity-content">
                 <h3>💡 Smart Classrooms</h3>
@@ -277,7 +277,7 @@ export default function Infrastructure() {
               </div>
             </div>
             <div className="amenity-card fadeInUp delay-2">
-              <img src="./WEBSITE GALLERY/other images/First-Aid education.jpeg" alt="First Aid & Safety" className="amenity-card-img" />
+              <img src="./new images/other activitys/First-Aid education.jpeg" alt="First Aid & Safety" className="amenity-card-img" />
               <div className="amenity-content">
                 <h3>🏥 Health &amp; Safety First</h3>
                 <p>First-aid education, a specific medical room and active safety protocols for children's well-being.</p>

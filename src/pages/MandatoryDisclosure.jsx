@@ -4,7 +4,7 @@ import PageBanner from '../components/PageBanner'
 export default function MandatoryDisclosure() {
   return (
     <main className="disclosure-page">
-      <PageBanner title="Mandatory Disclosure" image="./WEBSITE GALLERY/other images/AHWS.png" />
+      <PageBanner title="Mandatory Disclosure" image="./new images/School/AHWS.png" />
 
       <section className="disclosure-section" id="disclosure">
         <div className="container">

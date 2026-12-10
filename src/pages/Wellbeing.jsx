@@ -36,31 +36,31 @@ export default function Wellbeing() {
       name: "Dr. Rashmi Bajaj Singh",
       role: "Senior Counsellor",
       badge: "Parental Coach • 28+ Years Exp.",
-      image: "./images/Dr_Rashmi_Bajaj_Singh.jpg",
-      fallback: "./images/new%20AHWS%20Website%20Photos/About/Ms.%20Rashmi%20ma_am/WhatsApp%20Image%202026-08-31%20at%2011.04.40%20PM.jpeg",
+      image: null,
+      fallback: null,
       desc: "Specialises in adolescent psychology, parental coaching, emotional resilience and positive behavioural development for children and families."
     },
     {
       name: "Dr. Rekha Jha",
       role: "Counsellor",
       badge: "Learner Psychological Support",
-      image: "./images/Dr_Rekha_Jha.jpg",
-      fallback: "./WEBSITE GALLERY/other images/AHWS.png",
+      image: null,
+      fallback: null,
       desc: "Empowering learners through active listening, mindfulness, self-regulation and holistic emotional wellbeing support."
     },
     {
       name: "Ms. Urvashi",
       role: "Counsellor",
       badge: "Learner Wellbeing Specialist",
-      image: "./images/new%20AHWS%20Website%20Photos/Counselling/Urvashi.jpeg",
-      fallback: "./images/Ms_Urvashi.jpg",
+      image: null,
+      fallback: null,
       desc: "Dedicated to learner emotional development, early pastoral care and positive behavioural coaching in a compassionate environment."
     }
   ]
 
   /* ── Session Gallery Data ── */
   const drRashmiStudentImages = [
-    "./images/counseling_support_students.jpg",
+    "./new images/parent teacher interaction/counseling_support_students.jpg",
     "./images/new%20AHWS%20Website%20Photos/Counselling/Dr_Rashmi_Images/Counsellor_Dr_Rashmi_Bajaj_Singh%20with%20kids/IMG_20260724_142231.jpg.jpeg",
     "./images/new%20AHWS%20Website%20Photos/Counselling/Dr_Rashmi_Images/Counsellor_Dr_Rashmi_Bajaj_Singh%20with%20kids/IMG_20260724_142216.jpg.jpeg",
     "./images/new%20AHWS%20Website%20Photos/Counselling/Dr_Rashmi_Images/Counsellor_Dr_Rashmi_Bajaj_Singh%20with%20kids/IMG_20260724_142341.jpg.jpeg",
@@ -72,15 +72,15 @@ export default function Wellbeing() {
     {
       title: "Counsellor with Parent",
       tag: "Parent Counselling Session",
-      image: "./images/counseling_support_parents.jpg",
-      fallback: "./WEBSITE GALLERY/other images/AHWS.png",
+      image: "./new images/parent teacher interaction/counseling_support_parents.jpg",
+      fallback: "./new images/School/AHWS.png",
       desc: "Dedicated counselling and parental coaching sessions to support child development, address concerns and build nurturing home environments."
     },
     {
       title: "Counsellor with Learner",
       tag: "Learner Counselling Session",
       images: drRashmiStudentImages,
-      fallback: "./WEBSITE GALLERY/other images/AHWS.png",
+      fallback: "./new images/School/AHWS.png",
       desc: "Compassionate, confidential learner guidance and emotional well-being sessions to foster self-confidence and personal resilience."
     }
   ]
@@ -155,7 +155,7 @@ export default function Wellbeing() {
     <main className="wellbeing-page">
       <PageBanner 
         title="Well-being & Mentoring" 
-        image="./WEBSITE GALLERY/other images/First-Aid education.jpeg"
+        image="./new images/other activitys/First-Aid education.jpeg"
       />
 
       <section className="wellbeing-intro-section" id="overview">

@@ -50,23 +50,23 @@ export default function BeyondCurriculum() {
       title: 'Decode Startup: Entrepreneurial Leadership',
       tag: 'Enterprise & Leadership',
       desc: 'Our signature Decode Startup programme helps learners grow into future leaders by enabling them to design, implement and present business ideas to actual investors. Upon approval, concepts receive initial seed funding to turn ideas into feasible startup ventures.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Students%20using%20Smart%20Classrooms/IMG_8540.jpg',
-      fallback: './WEBSITE GALLERY/other images/smart class room with 3D modes in the smart screen .jpeg'
+      image: './new images/Smart class/Interactive Panel.JPG',
+      fallback: './new images/Smart class/Smart_Classroom_3D_Modes_24MP.jpeg'
     },
     {
       icon: '🎙️',
       title: 'Wordsworth: Digital Language Lab',
       tag: 'Linguistic Excellence',
       desc: 'Equipped with Wordsworth, the most innovative language learning software, offering grade-specific content for extensive practice in vocabulary, pronunciation, spelling correction and elimination of mother tongue interference (MTI).',
-      image: './WEBSITE GALLERY/other images/Computer lab.jpg'
+      image: './new images/computer/fav/CAM  1 1900T01 (3).JPG'
     },
     {
       icon: '🎭',
       title: 'Theatre & Performing Arts',
       tag: 'Stage Exposure & Empathy',
       desc: 'Uniquely formulated to empower learners to overcome stage fear, instil unshakeable self-confidence and master emotional expressiveness. Young performers tackle social issues on stage to build deep human empathy and community awareness.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/CAM%20%201%201935T01.JPG',
-      fallback: './WEBSITE GALLERY/other images/kids Dance .jpg',
+      image: './new images/music/CAM  1 1935T01.JPG',
+      fallback: './new images/Thater/Festive School Music and Dance Performance.png',
       imagePosition: 'center 20%'
     },
     {
@@ -74,30 +74,30 @@ export default function BeyondCurriculum() {
       title: 'Creativity & Expression through Art',
       tag: 'Visual Arts',
       desc: 'Our Arts programme empowers learners to express themselves freely, build confidence and develop their unique creativity. Young artists explore various mediums, bringing imagination to life.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Students%20in%20Art%20&%20Music%20Studios/IMG_8588.jpg',
-      fallback: './WEBSITE GALLERY/other images/kid making art.jpeg'
+      image: './new images/Art/fav/IMG_8588.jpg',
+      fallback: './new images/Art/fav/IMG_8590.jpg'
     },
     {
       icon: '🤖',
       title: 'Robotics & STEAM Innovation',
       tag: 'Tech & Innovation',
       desc: 'Hands-on learning with robotic kits, microcontrollers and coding activities that empower learners to master STEAM skills, logical reasoning and digital enterprise.',
-      image: './images/new%20AHWS%20Website%20Photos/Beyond%20Curriculum/Robotics/IMG_8552.jpg',
-      fallback: './images/Robotics 2.jpeg'
+      image: './new images/robotics/New folder/IMG_8552.jpg',
+      fallback: './new images/robotics/Robotics 2.jpeg'
     },
     {
       icon: '🏆',
       title: 'Sports & Athletics Excellence',
       tag: 'Fitness & Sportsmanship',
       desc: 'Comprehensive sports training under certified coaches. From track and field to tactical team sports, learners build endurance, leadership and sportsmanship.',
-      image: './images/new%20AHWS%20Website%20Photos/Home/Sports/CAM%20%201%201696T01.JPG',
-      fallback: './WEBSITE GALLERY/Sports Day (17-02-2026)/IMG_20260217_114341.jpeg'
+      image: './new images/Sports/Basketball/Basketball Court Action.JPG',
+      fallback: './new images/other activitys/IMG_20260217_114341.jpeg'
     }
   ]
 
   return (
     <main className="beyond-curriculum-page">
-      <PageBanner title="Beyond Curriculum" image="./WEBSITE GALLERY/other images/Kids walking to school .png" />
+      <PageBanner title="Beyond Curriculum" image="./new images/School/Campus/624A2934.jpg" />
 
       {/* ── Section 1: SPROUT Enrichment Pillars ── */}
       <section className="enrichment-pillars-section" id="sprout-pillars">
