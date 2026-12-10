@@ -3,6 +3,15 @@ import { Link } from 'react-router-dom'
 import './Wellbeing.css'
 import PageBanner from '../components/PageBanner'
 
+const getInitials = (name) => {
+  const cleaned = name.replace(/^(Dr|Mr|Mrs|Ms|Prof)\.?\s+/i, '').trim()
+  return cleaned
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((part) => part[0].toUpperCase())
+    .join('')
+}
+
 export default function Wellbeing() {
   const [selectedLightbox, setSelectedLightbox] = useState(null)
   const [rotatingIdx, setRotatingIdx] = useState(0)
@@ -208,7 +217,7 @@ export default function Wellbeing() {
                   })}
                   role="button"
                   tabIndex={0}
-                  aria-label={`View photo and profile of ${c.name}`}
+                  aria-label={c.image ? `View photo and profile of ${c.name}` : `View profile of ${c.name}`}
                   onKeyDown={(e) => {
                     if (e.key === 'Enter' || e.key === ' ') {
                       setSelectedLightbox({
@@ -223,24 +232,34 @@ export default function Wellbeing() {
                   }}
                 >
                   <div className="counsellor-img-wrap">
-                    <img 
-                      src={c.image} 
-                      alt={c.name} 
-                      className="counsellor-img"
-                      style={{ objectFit: 'cover' }}
-                      onError={(e) => {
-                        if (c.fallback && e.currentTarget.src !== c.fallback) {
-                          e.currentTarget.onerror = null;
-                          e.currentTarget.src = c.fallback;
-                        }
-                      }}
-                    />
-                    <div className="counsellor-img-overlay">
-                      <span className="counsellor-zoom-icon">🔍</span>
-                    </div>
+                    {c.image ? (
+                      <>
+                        <img 
+                          src={c.image} 
+                          alt={c.name} 
+                          className="counsellor-img"
+                          style={{ objectFit: 'cover' }}
+                          onError={(e) => {
+                            if (c.fallback && e.currentTarget.src !== c.fallback) {
+                              e.currentTarget.onerror = null;
+                              e.currentTarget.src = c.fallback;
+                            }
+                          }}
+                        />
+                        <div className="counsellor-img-overlay">
+                          <span className="counsellor-zoom-icon">🔍</span>
+                        </div>
+                      </>
+                    ) : (
+                      <span className="counsellor-initials" aria-hidden="true">
+                        {getInitials(c.name)}
+                      </span>
+                    )}
                   </div>
                   <h4>{c.name}</h4>
-                  <span className="counsellor-click-hint">Click to Enlarge Photo</span>
+                  <span className="counsellor-click-hint">
+                    {c.image ? 'Click to Enlarge Photo' : 'View Profile'}
+                  </span>
                 </div>
               ))}
             </div>
@@ -370,7 +389,7 @@ export default function Wellbeing() {
                     {lightboxImgIdx + 1} / {selectedLightbox.images.length}
                   </div>
                 </>
-              ) : (
+              ) : selectedLightbox.image ? (
                 /* ── Single image lightbox ── */
                 <img 
                   src={selectedLightbox.image} 
@@ -383,6 +402,12 @@ export default function Wellbeing() {
                     }
                   }}
                 />
+              ) : (
+                <div className="wb-lightbox-initials-wrap">
+                  <div className="wb-lightbox-initials" aria-hidden="true">
+                    {getInitials(selectedLightbox.title)}
+                  </div>
+                </div>
               )}
             </div>
             <div className="wb-lightbox-details">
