@@ -37,7 +37,7 @@ export default function Infrastructure() {
   };
   return (
     <main className="infrastructure-page">
-      <PageBanner title="Infrastructure & Facilities" image="./new images/School/Campus/CAM  1 1615T01.JPG" />
+      <PageBanner title="Infrastructure & Facilities" image="./new images/School/AHWS.png" />
       
       {/* 360° Virtual Tour Showcase */}
       <section className="virtual-tour-section" id="virtual-tour">
