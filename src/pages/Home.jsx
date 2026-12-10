@@ -52,11 +52,11 @@ function FlippableInfraCard({ item }) {
 
   useEffect(() => {
     if (!isFlipped || gallery.length <= 1) return
-    const timer = setInterval(() => {
+    const timer = setTimeout(() => {
       setImgIdx((prev) => (prev + 1) % gallery.length)
-    }, 2800)
-    return () => clearInterval(timer)
-  }, [isFlipped, gallery.length])
+    }, 3200)
+    return () => clearTimeout(timer)
+  }, [isFlipped, gallery.length, imgIdx])
 
   const activeSrc = gallery[imgIdx % gallery.length]
 
@@ -330,9 +330,14 @@ export default function Home() {
       hero: true,
     },
     {
-      icon: '🖊️',
-      title: 'Edutainment Wall & Speak-O-Pen',
-      tagline: 'Immersive learning wall & smart phonics enabled tools for language mastery.',
+      icon: '🧱',
+      title: 'Edutainment Wall',
+      tagline: 'Immersive learning wall transforming corridors into engaging spaces.',
+    },
+    {
+      icon: './new images/edutanment wall/Speak-O-Pen.png',
+      title: 'Speak-O-Pen',
+      tagline: 'Smart phonics-enabled audio tools for pronunciation and language mastery.',
     },
     {
       icon: '🖥️',
@@ -349,7 +354,6 @@ export default function Home() {
       title: '360° Mobile App',
       tagline: 'Complete Parent & School Automation',
       desc: 'All-in-one automation solution with role-customised portals, LMS, virtual classrooms, real-time progress and attendance reports, digital content and online fee payment.',
-      hero: true,
     },
     {
       icon: '🎭',

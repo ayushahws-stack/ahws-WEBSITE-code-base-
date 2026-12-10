@@ -253,6 +253,14 @@
   transform: rotateY(180deg);
 }
 
+.infra-flip-card.is-flipped .infra-flip-front {
+  pointer-events: none;
+}
+
+.infra-flip-card:not(.is-flipped) .infra-flip-back {
+  pointer-events: none;
+}
+
 .infra-flip-front,
 .infra-flip-back {
   position: absolute;
@@ -329,7 +337,7 @@
 
 /* Back Face */
 .infra-flip-back {
-  transform: rotateY(180deg);
+  transform: rotateY(180deg) translateZ(1px);
   background: #003366;
   border: 2px solid var(--secondary);
 }
@@ -1882,7 +1890,8 @@ select.hf-input {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  z-index: 3;
+  z-index: 10;
+  pointer-events: auto;
   transition: transform 0.15s ease, background 0.15s ease;
 }
 
@@ -1910,7 +1919,8 @@ select.hf-input {
   border-radius: 999px;
   background: var(--capsule-bg);
   backdrop-filter: var(--capsule-blur);
-  z-index: 3;
+  z-index: 10;
+  pointer-events: auto;
 }
 
 .infra-slide-dot {
