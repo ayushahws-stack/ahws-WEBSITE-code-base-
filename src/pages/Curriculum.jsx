@@ -217,7 +217,7 @@ export default function Curriculum() {
               <h3 className="infographic-title">What SPROUT Stands For</h3>
             </div>
             <div className="infographic-img-wrap">
-              <img src="./new images/logos and icons/Sprout Content.jpeg" alt="What SPROUT Stands For Infographic" />
+              <img src="./WEBSITE GALLERY/other images/Sprout infographic.png" alt="What SPROUT Stands For Infographic" />
             </div>
           </div>
 
@@ -281,7 +281,7 @@ export default function Curriculum() {
             </div>
             <div className="infographic-img-wrap" style={{ background: '#ffffff', padding: '16px', borderRadius: '16px' }}>
               <img 
-                src="./new images/logos and icons/Sprout Content.jpeg" 
+                src="./WEBSITE GALLERY/other images/Child growth through Sprout.svg" 
                 alt="Child Growth Through SPROUT Curriculum" 
                 style={{ width: '100%', height: 'auto', display: 'block' }}
               />

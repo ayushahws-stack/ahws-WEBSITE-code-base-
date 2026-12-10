@@ -274,7 +274,7 @@ export default function Home() {
 
   const uniquenessData = [
     {
-      icon: './new images/logos and icons/Sprout Content.jpeg',
+      icon: './new images/logos and icons/Sprout logo.png',
       title: 'SPROUT Curriculum',
       tagline: 'Our exclusive in-house curriculum aligned with NEP-2020',
       desc: 'Our signature in-house SPROUT curriculum integrates scholastic and co-scholastic pedagogies, life skills, value education, critical thinking and future-ready abilities, aligned with NEP-2020, NCF-2023 and the NIPUN Bharat Mission.',
