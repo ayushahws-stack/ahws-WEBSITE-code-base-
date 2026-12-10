@@ -164,7 +164,7 @@ export default function Wellbeing() {
     <main className="wellbeing-page">
       <PageBanner 
         title="Well-being & Mentoring" 
-        image="./new images/other activitys/First-Aid education.jpeg"
+        image="./new images/other activitys/IMG_1107.JPG"
       />
 
       <section className="wellbeing-intro-section" id="overview">
