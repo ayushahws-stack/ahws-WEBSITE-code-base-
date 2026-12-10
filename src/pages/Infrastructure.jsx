@@ -154,7 +154,7 @@ export default function Infrastructure() {
             <div className="lab-card fadeInUp">
               <div className="lab-card-media-wrap">
                 <img 
-                  src="./new images/composit lab/20251030_104810.jpg.jpeg" 
+                  src="./new images/composit lab/Science.JPG" 
                   alt="Science Lab" 
                   className="lab-card-img" 
                   onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/composit lab/Science.JPG"; }}

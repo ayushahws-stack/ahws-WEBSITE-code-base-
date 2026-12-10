@@ -330,7 +330,7 @@ export default function Home() {
       title: 'Science Laboratories', 
       icon: '🔬', 
       desc: 'Fully equipped physics, chemistry, composite and biology labs with advanced safety features.',
-      image: './new images/composit lab/20251030_104810.jpg.jpeg',
+      image: './new images/composit lab/Science.JPG',
       fallback: './new images/composit lab/Science.JPG'
     },
     { 
