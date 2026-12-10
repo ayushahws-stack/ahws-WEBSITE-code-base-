@@ -4,7 +4,11 @@ import PageBanner from '../components/PageBanner';
 export default function Committees() {
   return (
     <main className="committees-page">
-      <PageBanner title="Safety & Committees" image="./new images/other activitys/First-Aid education.jpeg" />
+      <PageBanner
+        title="Safety & Committees"
+        image="./new images/other activitys/First-Aid education.jpeg"
+        imageFit="contain"
+      />
       
       <section className="committees-intro" id="overview">
         <div className="container">
