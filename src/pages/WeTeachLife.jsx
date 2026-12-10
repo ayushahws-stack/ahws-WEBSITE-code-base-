@@ -134,7 +134,7 @@ We encourage parents, educators and learners to work closely together because ch
     quote: 'Nothing will work unless you do.',
     quoteBy: 'Maya Angelou',
     accent: '#FFC700',
-    image: './new images/other activitys/First-Aid education.jpeg',
+    image: null,
     body: `A child's mindset can make a meaningful difference to how they approach learning and challenges. At Academic Heights World School, we want learners to believe in their ability to grow, to keep going when things are difficult and to have the courage to try again. We celebrate effort and resilience, not just outcomes.\n\nThrough assemblies, stories, encouragement and personal mentoring, we help learners develop the confidence to face challenges and pursue their goals. We teach them that setbacks are part of learning and that mistakes can become opportunities to improve. We want every child to leave Academic Heights World School with knowledge but also with a strong belief in their own ability to learn and grow.`,
   },
   {
@@ -148,7 +148,7 @@ We encourage parents, educators and learners to work closely together because ch
     quote: 'In ordinary life, we hardly realise that we receive a great deal more than we give and that it is only with gratitude that life becomes rich.',
     quoteBy: 'Dietrich Bonhoeffer',
     accent: '#002147',
-    image: './new images/other activitys/IMG_20260217_101527.jpeg',
+    image: null,
     body: `We believe gratitude can shape the way children see themselves, other people and the world around them. At Academic Heights World School, we encourage children to notice and appreciate the people, opportunities and experiences that enrich their lives. In doing so, we nurture kindness, empathy and a generous spirit.\n\nAs children learn to be grateful, they can become more aware of the people who support them and more thoughtful in the way they treat others. Gratitude can encourage empathy, resilience and a positive outlook through both good days and difficult ones. At Academic Heights World School, we want academic growth to go hand in hand with becoming a thoughtful, caring human being who can make a positive difference in the world.`,
   },
 ]
@@ -162,7 +162,7 @@ function LifeSection({ section, index }) {
     <section
       id={section.id}
       ref={ref}
-      className={`wtl-section ${isEven ? 'wtl-section--normal' : 'wtl-section--reverse'} ${inView ? 'wtl-visible' : ''}`}
+      className={`wtl-section ${isEven ? 'wtl-section--normal' : 'wtl-section--reverse'} ${!section.image ? 'wtl-section--full' : ''} ${inView ? 'wtl-visible' : ''}`}
     >
       <div className="container wtl-section-inner">
         {/* Text side */}

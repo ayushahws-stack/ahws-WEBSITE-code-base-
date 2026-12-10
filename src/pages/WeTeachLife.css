@@ -108,6 +108,10 @@
 .wtl-section--reverse .wtl-section-inner {
   direction: rtl;
 }
+.wtl-section--full .wtl-section-inner {
+  grid-template-columns: 1fr;
+  direction: ltr;
+}
 .wtl-section--reverse .wtl-text-side,
 .wtl-section--reverse .wtl-image-side {
   direction: ltr;
