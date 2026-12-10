@@ -216,10 +216,10 @@ export default function Infrastructure() {
           <div className="sports-masonry">
             <div className="sports-img-wrap img-1" onClick={(e) => openImageModal(e, 'Basketball Court & Training')} role="button" tabIndex={0} onKeyDown={(e) => e.key === 'Enter' && openImageModal(e, 'Basketball Court & Training')}>
               <img 
-                src="./new images/Sports/other/Outdoor Sports Court.JPG" 
+                src="./new images/Sports/Basketball/Basketball Court Players.JPG" 
                 alt="AHWS Basketball Arena" 
                 className="sports-img" 
-                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Sports/Basketball/Basketball Court Action.JPG"; }}
+                onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/Sports/Basketball/Basketball Dribbling Practice.JPG"; }}
               />
               <span className="sports-caption">Basketball Court &amp; Training</span>
             </div>
