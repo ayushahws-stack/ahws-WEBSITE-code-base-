@@ -6,8 +6,7 @@ export default function Committees() {
     <main className="committees-page">
       <PageBanner
         title="Safety & Committees"
-        image="./new images/other activitys/First-Aid education.jpeg"
-        imageFit="contain"
+        image="./new images/School/Campus/CAM  1 1902T01.JPG"
       />
       
       <section className="committees-intro" id="overview">
