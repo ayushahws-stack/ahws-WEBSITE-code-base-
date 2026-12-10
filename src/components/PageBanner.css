@@ -19,6 +19,30 @@
   z-index: 1;
 }
 
+.pbs-bg-image.pbs-bg-contain {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.pbs-bg-blur {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center center;
+  filter: blur(18px) brightness(0.65);
+  z-index: 0;
+}
+
+.pbs-bg-sharp {
+  position: absolute;
+  inset: 0;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center center;
+  z-index: 1;
+}
+
 /* The Yellow Slash / */
 .pbs-bg-image::before {
   content: '';

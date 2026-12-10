@@ -217,7 +217,7 @@ export default function WeTeachLife() {
       <PageBanner
         title="We Teach Life"
         image="./new images/other activitys/First-Aid education.jpeg"
-        imagePosition="center 60%"
+        imageFit="contain"
       />
 
       {/* Intro hero strip */}
