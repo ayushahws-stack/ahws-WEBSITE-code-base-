@@ -9,7 +9,7 @@ const OUTDOOR_SPORTS_SLIDES = [
   { src: './new images/Sports/Cricket/WhatsApp Image 2026-08-31 at 12.13.24 PM (1).jpeg', label: 'Cricket' },
   { src: './new images/Sports/Football/WhatsApp Image 2026-08-31 at 12.13.26 PM (10).jpeg', label: 'Football' },
   { src: './new images/Sports/Pickleball/Pickleball.jpeg', label: 'Pickleball' },
-  { src: './new images/Sports/Skating/Roller Skating Cones.JPG', label: 'Skating' },
+  { src: './new images/Sports/Skating/Roller Skating Pose.JPG', label: 'Skating' },
   { src: './new images/Sports/Taekwondo/Taekwondo Synchronized Punch.JPG', label: 'Taekwondo' },
   { src: './new images/Sports/Tennis/Tennis Serve Toss.JPG', label: 'Tennis' },
 ];
