@@ -1,4 +1,4 @@
-import { useState, useRef } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { CampusVisitModal } from '../components/CampusVisitCTA'
 import '../components/CampusVisitCTA.css'
@@ -47,6 +47,18 @@ function FeatureCard({ icon, title, description, points = [], delay }) {
 /* ── Flippable Infrastructure Card ── */
 function FlippableInfraCard({ item }) {
   const [isFlipped, setIsFlipped] = useState(false)
+  const [imgIdx, setImgIdx] = useState(0)
+  const gallery = item.images && item.images.length > 0 ? item.images : [item.image]
+
+  useEffect(() => {
+    if (!isFlipped || gallery.length <= 1) return
+    const timer = setInterval(() => {
+      setImgIdx((prev) => (prev + 1) % gallery.length)
+    }, 2800)
+    return () => clearInterval(timer)
+  }, [isFlipped, gallery.length])
+
+  const activeSrc = gallery[imgIdx % gallery.length]
 
   return (
     <div className={`infra-flip-card ${isFlipped ? 'is-flipped' : ''}`}>
@@ -68,7 +80,7 @@ function FlippableInfraCard({ item }) {
         {/* Back: Photo */}
         <div className="infra-flip-back">
           <img 
-            src={item.image} 
+            src={activeSrc} 
             alt={item.title} 
             className="infra-back-img" 
             loading="lazy" 
@@ -344,21 +356,34 @@ export default function Home() {
       title: 'Library', 
       icon: '📚', 
       desc: 'A vast collection of academic books, journals, fiction and digital resources.',
-      image: './new images/Library/library 1.jpeg',
+      image: './new images/Library/IMG-20260712-WA0224.jpg',
       fallback: './new images/Library/library 1.jpeg'
     },
     { 
       title: 'Sports', 
       icon: '🏅', 
       desc: 'Pickleball court, basketball court, football field and cricket.',
-      image: './new images/Sports/other/Outdoor Sports Court.JPG',
+      image: './new images/Sports/Chess/Chess Match Focus.JPG',
+      images: [
+        './new images/Sports/Chess/Chess Match Focus.JPG',
+        './new images/Sports/Cricket/Cricket Batting Stance.JPG',
+        './new images/Sports/other/relay race.jpeg',
+        './new images/Sports/Pickleball/Pickleball.jpeg',
+        './new images/Sports/Taekwondo/Taekwondo Side Stance.JPG',
+        './new images/Sports/Badminton/Badminton Serve Ready.JPG'
+      ],
       fallback: './new images/Sports/Basketball/Basketball Court Action.JPG'
     },
     { 
       title: 'Art & Music Studios', 
       icon: '🎨', 
       desc: 'Dedicated spaces for painting, sculpture, classical music and dance.',
-      image: './new images/music/CAM  1 1935T01.JPG',
+      image: './new images/music/music choir.jpeg',
+      images: [
+        './new images/music/music choir.jpeg',
+        './new images/Art/fav/Kid making art.jpeg',
+        './new images/Thater/DSC_0254.JPG'
+      ],
       fallback: './new images/Art/fav/IMG_8588.jpg'
     },
   ]
