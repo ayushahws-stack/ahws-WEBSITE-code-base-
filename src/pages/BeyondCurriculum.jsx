@@ -97,7 +97,7 @@ export default function BeyondCurriculum() {
 
   return (
     <main className="beyond-curriculum-page">
-      <PageBanner title="Beyond Curriculum" image="./new images/School/Campus/624A2934.jpg" />
+      <PageBanner title="Beyond Curriculum" image="./new images/choice area/fav/DSC_0044.jpg" />
 
       {/* ── Section 1: SPROUT Enrichment Pillars ── */}
       <section className="enrichment-pillars-section" id="sprout-pillars">
