@@ -335,7 +335,7 @@ export default function Home() {
       tagline: 'Immersive learning wall transforming corridors into engaging spaces.',
     },
     {
-      icon: './new images/other activitys/Speak-O-Pen.png',
+      icon: './new images/logos and icons/Speak-O-Pen.png',
       title: 'Speak-O-Pen',
       tagline: 'Smart phonics-enabled audio tools for pronunciation and language mastery.',
     },
