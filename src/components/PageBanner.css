@@ -20,9 +20,10 @@
 }
 
 .pbs-bg-image.pbs-bg-contain {
+  width: 35%;
   background-size: contain;
   background-repeat: no-repeat;
-  background-position: center center;
+  background-position: right center;
 }
 
 .pbs-bg-blur {
@@ -39,7 +40,7 @@
   inset: 0;
   background-size: contain;
   background-repeat: no-repeat;
-  background-position: center center;
+  background-position: right center;
   z-index: 1;
 }
 
@@ -125,8 +126,12 @@
   .page-banner-slash {
     height: 250px;
   }
-  .pbs-bg-image {
+  .pbs-bg-image,
+  .pbs-bg-image.pbs-bg-contain {
     width: 100%;
+  }
+  .pbs-bg-sharp {
+    background-position: center center;
   }
   .pbs-bg-image::before,
   .pbs-bg-image::after {
