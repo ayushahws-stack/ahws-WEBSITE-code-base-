@@ -130,3 +130,14 @@
   font-weight: 600;
   text-align: center;
 }
+
+/* ── Global Clickable Image Cursor ── */
+main img {
+  cursor: pointer;
+}
+header img,
+nav img,
+a img,
+button img {
+  cursor: inherit;
+}

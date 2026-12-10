@@ -30,6 +30,7 @@ import AnnouncementTicker from './components/AnnouncementTicker'
 import FloatingEnquiry from './components/FloatingEnquiry'
 import WhatsAppWidget from './components/WhatsAppWidget'
 import BackToTop from './components/BackToTop'
+import GlobalImageLightbox from './components/GlobalImageLightbox'
 import SEO from './components/SEO'
 import './App.css'
 
@@ -94,6 +95,7 @@ function App() {
       <FloatingEnquiry />
       <WhatsAppWidget />
       <BackToTop />
+      <GlobalImageLightbox />
     </BrowserRouter>
     </HelmetProvider>
   )
