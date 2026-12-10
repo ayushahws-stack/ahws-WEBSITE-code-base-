@@ -727,7 +727,7 @@ export default function Home() {
       <section className="uniqueness-section" id="uniqueness">
         <div className="container">
           <h2 className="section-title">UNIQUENESS DEFINED</h2>
-          <p className="uniqueness-subtitle">What sets Academic Heights World School apart: 7 pillars of educational excellence.</p>
+          <p className="uniqueness-subtitle">What sets Academic Heights World School apart: 8 pillars of educational excellence.</p>
           <div className="divider-line" />
           <div className="bento-grid">
             {uniquenessData.map((item, i) => (
