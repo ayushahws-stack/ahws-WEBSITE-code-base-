@@ -413,7 +413,7 @@ export default function Home() {
         './new images/Sports/Taekwondo/Taekwondo Side Stance.JPG',
         './new images/Sports/Badminton/Badminton Serve Ready.JPG'
       ],
-      fallback: './new images/Sports/Basketball/Basketball Court Action.JPG'
+      fallback: './new images/Sports/Basketball/Basketball Court Players.JPG'
     },
     { 
       title: 'Art & Music Studios', 
@@ -508,7 +508,7 @@ export default function Home() {
     { src: './new images/School/Campus/624A2934.jpg', fallback: './new images/School/Green campus.png', alt: 'Green Campus', title: 'Lush Green Campus' },
     { src: './new images/Library/IMG-20260712-WA0224.jpg', fallback: './new images/Library/library 1.jpeg', alt: 'Library', title: 'Library & Resource Centre' },
     { src: './new images/Smart class/Interactive Panel.JPG', fallback: './new images/Smart class/Smart_Classroom_3D_Modes_24MP.jpeg', alt: 'Classroom', title: 'Smart Classrooms' },
-    { src: './new images/Sports/Basketball/Basketball Court Action.JPG', fallback: './new images/Sports/other/Outdoor Sports Court.JPG', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },
+    { src: './new images/Sports/Basketball/Basketball Court Players.JPG', fallback: './new images/Sports/other/Outdoor Sports Court.JPG', alt: 'Sports Ground', title: 'Sports & Athletics Facilities' },
   ]
 
   return (

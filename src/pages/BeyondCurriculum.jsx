@@ -90,7 +90,7 @@ export default function BeyondCurriculum() {
       title: 'Sports & Athletics Excellence',
       tag: 'Fitness & Sportsmanship',
       desc: 'Comprehensive sports training under certified coaches. From track and field to tactical team sports, learners build endurance, leadership and sportsmanship.',
-      image: './new images/Sports/Basketball/Basketball Court Action.JPG',
+      image: './new images/Sports/Basketball/Basketball Court Players.JPG',
       fallback: './new images/other activitys/IMG_20260217_114341.jpeg'
     }
   ]
