@@ -231,7 +231,7 @@ export default function Wellbeing() {
                     }
                   }}
                 >
-                  <div className="counsellor-img-wrap">
+                  <div className={`counsellor-img-wrap ${!c.image ? 'counsellor-img-wrap--initials' : ''}`}>
                     {c.image ? (
                       <>
                         <img 
