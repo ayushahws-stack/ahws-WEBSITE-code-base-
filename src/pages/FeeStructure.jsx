@@ -8,7 +8,7 @@ const FEE_STRUCTURES = [
     id: 'play-class',
     tabLabel: 'Play Class',
     classLabel: 'Class : Play Class',
-    grandTotal: '1,71,800',
+    grandTotal: '1,25,725',
     groups: [
       {
         durationTotal: '₹ 725 / One time',
@@ -104,7 +104,7 @@ const FEE_STRUCTURES = [
     id: 'xi-xii',
     tabLabel: 'Class XI - XII',
     classLabel: 'Class : XI - XII',
-    grandTotal: '1,74,300',
+    grandTotal: '1,66,050',
     groups: [
       {
         durationTotal: '₹ 725 / One time',
@@ -115,7 +115,7 @@ const FEE_STRUCTURES = [
         ],
       },
       {
-        durationTotal: '₹ 60,475 / Annual',
+        durationTotal: '₹ 52,225 / Annual',
         rows: [
           { particulars: 'Development Fee', amount: '₹ 10,725', periodicity: 'Annual', totalHead: '₹ 10,725' },
           { particulars: 'Annual Fee', amount: '₹ 39,000', periodicity: 'Annual', totalHead: '₹ 39,000' },
