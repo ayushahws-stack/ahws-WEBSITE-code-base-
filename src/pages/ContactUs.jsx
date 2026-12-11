@@ -57,7 +57,7 @@ export default function ContactUs() {
                   </div>
                 </div>
                 <div className="info-card">
-                  <div className="info-icon">✉</div>
+                  <div className="info-icon">📧</div>
                   <div>
                     <h4>Email</h4>
                     <a href="mailto:info@ahws.edu.in">info@ahws.edu.in</a>
@@ -80,7 +80,7 @@ export default function ContactUs() {
             {/* Contact Form */}
             <div className="contact-form-wrap">
               <div className="form-card">
-                <h3>Questions? <br /><em>Feel free to contact us.</em></h3>
+                <h3>For Queries <br /><em>Feel free to contact us.</em></h3>
                 {status === 'sending' && (
                   <div className="form-success-msg" style={{ background: 'rgba(255,199,0,0.1)', color: '#b38b00', borderColor: 'var(--secondary)' }}>⏳ Sending your message...</div>
                 )}
