@@ -163,6 +163,7 @@ const navItems = [
         ]
       },
       { label: 'AGE CRITERIA', to: '/admission#age-criteria' },
+      { label: 'REGISTRATION FORM', to: 'https://ahws.edu.in/ahwsedu-registation.php', external: true },
       { label: 'BOOK VENDORS LIST', to: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf', external: true },
     ]
   },

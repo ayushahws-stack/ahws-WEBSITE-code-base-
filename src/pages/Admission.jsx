@@ -37,6 +37,8 @@ export default function Admission() {
       num: '03', 
       title: 'Registration', 
       desc: 'Complete the registration with accurate information and required documents.',
+      link: 'https://ahws.edu.in/ahwsedu-registation.php',
+      linkText: 'AHWS - Registration Form',
     },
     { num: '04', title: 'Interactive Session', desc: 'Connect with Counsellors / Educators to understand the school better.' },
     { num: '05', title: 'Decision', desc: 'Receive the communication via email or phone promptly.' },
@@ -370,6 +372,8 @@ export default function Admission() {
                   <a 
                     href={step.link} 
                     className="step-link" 
+                    target={step.link.startsWith('http') ? '_blank' : undefined}
+                    rel={step.link.startsWith('http') ? 'noopener noreferrer' : undefined}
                     style={{ marginTop: '16px', display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.9rem', color: '#1B2A4A', fontWeight: '700', textDecoration: 'none' }}
                     onClick={(e) => {
                       if (step.link.startsWith('#')) {
@@ -451,6 +455,7 @@ export default function Admission() {
           <div className="docs-grid">
             {[
               { label: 'Official Offline Enquiry Form (PDF)', href: './documents%20website/Enquiry%20form%20-AHWS%20FINAL.pdf' },
+              { label: 'AHWS - Registration Form', href: 'https://ahws.edu.in/ahwsedu-registation.php' },
               { label: 'A-9 Vendors List', href: 'https://ahws.edu.in/images/A-9-vendors-list.pdf' },
               { label: 'List of Book Vendors 2026', href: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf' },
             ].map((doc, i) => (
