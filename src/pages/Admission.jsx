@@ -31,8 +31,8 @@ export default function Admission() {
   }
 
     const steps = [
-    { num: '01', title: 'Online Enquiry', desc: 'Fill in the online enquiry form on our website to begin the admission journey at AHWS.', link: '#enquiry-form', linkText: 'Fill Enquiry Form' },
-    { num: '02', title: 'Campus Visit', desc: 'Experience our campus, facilities and vibrant learning environment firsthand.', link: '/#/gallery', linkText: 'Explore Campus' },
+    { num: '01', title: 'Online Enquiry', desc: 'Fill in the online enquiry form on our website to begin the admission journey at AHWS.' },
+    { num: '02', title: 'Campus Visit', desc: 'Experience our campus, facilities and vibrant learning environment firsthand.' },
     { 
       num: '03', 
       title: 'Registration', 
@@ -278,18 +278,6 @@ export default function Admission() {
               Watch <strong>Ms. Rachna Anand</strong> (Principal, AHWS) explain the age criteria, class eligibility guidelines and admission rules for the academic session.
             </p>
 
-            <div style={{ textAlign: 'center', marginBottom: '36px' }}>
-              <a 
-                href="https://ahws.edu.in/age-criteria-2027-28.pdf" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="btn-primary-ahws"
-                style={{ background: '#FFC700', color: '#002147', fontWeight: 800, padding: '12px 24px', borderRadius: '50px', textDecoration: 'none', display: 'inline-block' }}
-              >
-                📄 Download Age Criteria PDF ↗
-              </a>
-            </div>
-
             <div className="admission-video-wrap">
             <div className="video-responsive-embed">
               <iframe
@@ -354,7 +342,7 @@ export default function Admission() {
                 </table>
               </div>
               <p className="age-criteria-footer-note">
-                Age relaxation, if any, is subject to the school's admission policy. For the complete Date of Birth cutoff details, please watch the Principal's video above or download the official Age Criteria PDF.
+                Age relaxation, if any, is subject to the school's admission policy. For the complete Date of Birth cutoff details, please watch the Principal's video above.
               </p>
             </div>
         </div>
@@ -463,7 +451,6 @@ export default function Admission() {
           <div className="docs-grid">
             {[
               { label: 'Official Offline Enquiry Form (PDF)', href: './documents%20website/Enquiry%20form%20-AHWS%20FINAL.pdf' },
-              { label: 'Age Criteria 2027-28', href: 'https://ahws.edu.in/age-criteria-2027-28.pdf' },
               { label: 'A-9 Vendors List', href: 'https://ahws.edu.in/images/A-9-vendors-list.pdf' },
               { label: 'List of Book Vendors 2026', href: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf' },
             ].map((doc, i) => (
