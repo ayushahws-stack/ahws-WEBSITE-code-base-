@@ -13,8 +13,6 @@ import ContactUs from './pages/ContactUs'
 import Alumni from './pages/Alumni'
 import MandatoryDisclosure from './pages/MandatoryDisclosure'
 import Blog from './pages/Blog'
-import Events from './pages/Events'
-import NoticeBoard from './pages/NoticeBoard'
 import Gallery from './pages/Gallery'
 import Results from './pages/Results'
 import FeeStructure from './pages/FeeStructure'
@@ -71,8 +69,8 @@ function App() {
         <Route path="/alumni" element={<Alumni />} />
         <Route path="/mandatory-disclosure" element={<MandatoryDisclosure />} />
         <Route path="/blog" element={<Blog />} />
-        <Route path="/events" element={<Events />} />
-        <Route path="/notice-board" element={<NoticeBoard />} />
+        <Route path="/events" element={<Navigate to="/" replace />} />
+        <Route path="/notice-board" element={<Navigate to="/" replace />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/academics" element={<Curriculum />} />
         <Route path="/curriculum" element={<Curriculum />} />

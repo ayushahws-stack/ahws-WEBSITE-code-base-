@@ -463,9 +463,7 @@ export default function Admission() {
           <div className="docs-grid">
             {[
               { label: 'Official Offline Enquiry Form (PDF)', href: './documents%20website/Enquiry%20form%20-AHWS%20FINAL.pdf' },
-              { label: 'Admission Draw List 2027-28', href: 'https://ahws.edu.in/ADMISSION-DRAW-LIST-17.01.25.pdf' },
               { label: 'Age Criteria 2027-28', href: 'https://ahws.edu.in/age-criteria-2027-28.pdf' },
-              { label: 'List of Registered Applicants 2027-28', href: 'https://ahws.edu.in/list-of-registered-applicants-2027-28.pdf' },
               { label: 'A-9 Vendors List', href: 'https://ahws.edu.in/images/A-9-vendors-list.pdf' },
               { label: 'List of Book Vendors 2026', href: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf' },
             ].map((doc, i) => (

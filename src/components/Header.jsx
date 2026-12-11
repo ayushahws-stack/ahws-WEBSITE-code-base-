@@ -58,23 +58,6 @@ const navItems = [
           { label: 'ARTICLES', to: '/blog#articles' }
         ]
       },
-      { 
-        label: 'NEWS & EVENTS', 
-        to: '/events',
-        children: [
-          { label: 'AWARDS & ACCOLADES', to: '/events#awards' },
-          { label: 'RECENT NEWS', to: '/events#recent-news' },
-        ]
-      },
-      { 
-        label: 'NOTICE BOARD', 
-        to: '/notice-board',
-        children: [
-          { label: 'NOTICES', to: '/notice-board#notices' },
-          { label: 'UPCOMING EVENTS', to: '/notice-board#upcoming-events' },
-          { label: 'CIRCULARS', to: '/notice-board#circulars' },
-        ]
-      },
     ]
   },
   { 
@@ -179,9 +162,7 @@ const navItems = [
           { label: 'ACADEMIC SESSION', to: '/fee-structure#academic-session' }
         ]
       },
-      { label: 'DRAW LIST (2027-28)', to: 'https://ahws.edu.in/ADMISSION-DRAW-LIST-17.01.25.pdf', external: true },
       { label: 'AGE CRITERIA', to: '/admission#age-criteria' },
-      { label: 'REGISTERED APPLICANTS', to: 'https://ahws.edu.in/list-of-registered-applicants-2027-28.pdf', external: true },
       { label: 'BOOK VENDORS LIST', to: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf', external: true },
     ]
   },

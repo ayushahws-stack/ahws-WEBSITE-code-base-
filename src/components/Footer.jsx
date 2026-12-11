@@ -46,7 +46,6 @@ export default function Footer() {
                 { label: 'Admission', to: '/admission' },
                 { label: 'Fee Structure', to: '/fee-structure' },
                 { label: 'Gallery', to: '/gallery' },
-                { label: 'Events', to: '/events' },
                 { label: 'Results', to: '/results' },
                 { label: 'Alumni', to: '/alumni' },
                 { label: 'Mandatory Disclosure', to: '/mandatory-disclosure' },
