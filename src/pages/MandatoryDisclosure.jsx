@@ -108,7 +108,7 @@ export default function MandatoryDisclosure() {
                   <tr><td>4</td><td>TOTAL NO. OF TEACHERS</td><td>25 (PGT - 11, TGT - 5, PRT - 9)</td></tr>
                   <tr><td>5</td><td>TEACHERS SECTION RATIO</td><td>1.5 Teacher per section</td></tr>
                   <tr><td>6</td><td>DETAILS OF SPECIAL EDUCATOR</td><td>MR. PUNEET</td></tr>
-                  <tr><td>7</td><td>DETAILS OF COUNSELLOR &amp; WELLNESS TEACHER</td><td>DR. RASHMI SINGH BAJAJ</td></tr>
+                  <tr><td>7</td><td>DETAILS OF COUNSELLOR &amp; WELLNESS TEACHER</td><td>DR. RASHMI BAJAJ SINGH</td></tr>
                 </tbody>
               </table>
             </div>
