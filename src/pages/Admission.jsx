@@ -37,10 +37,6 @@ export default function Admission() {
       num: '03', 
       title: 'Registration', 
       desc: 'Complete the registration with accurate information and required documents.',
-      multiLink: [
-        { link: './documents%20website/AHWS_Admission_Application_Form.pdf', text: 'PDF Form', download: true },
-        { link: './documents%20website/AHWS_Admission_Application_Form.html', text: 'Online Form', download: false, target: '_blank' }
-      ]
     },
     { num: '04', title: 'Interactive Session', desc: 'Connect with Counsellors / Educators to understand the school better.' },
     { num: '05', title: 'Decision', desc: 'Receive the communication via email or phone promptly.' },
