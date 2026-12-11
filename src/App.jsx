@@ -6,6 +6,7 @@ import Header from './components/Header'
 import Footer from './components/Footer'
 import Home from './pages/Home'
 import NotFound from './pages/NotFound'
+import PageUnavailable from './pages/PageUnavailable'
 import TCDatabase from './pages/TCDatabase'
 import About from './pages/About'
 import Admission from './pages/Admission'
@@ -67,8 +68,8 @@ function App() {
         <Route path="/alumni" element={<Alumni />} />
         <Route path="/mandatory-disclosure" element={<MandatoryDisclosure />} />
         <Route path="/blog" element={<Blog />} />
-        <Route path="/events" element={<Navigate to="/" replace />} />
-        <Route path="/notice-board" element={<Navigate to="/" replace />} />
+        <Route path="/events" element={<PageUnavailable title="News & Events" />} />
+        <Route path="/notice-board" element={<PageUnavailable title="Notice Board" />} />
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/academics" element={<Curriculum />} />
         <Route path="/curriculum" element={<Curriculum />} />
