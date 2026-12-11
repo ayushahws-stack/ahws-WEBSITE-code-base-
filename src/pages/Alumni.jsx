@@ -3,17 +3,7 @@ import './Alumni.css'
 import PageBanner from '../components/PageBanner'
 import Popup from '../components/Popup'
 
-const alumniData = [
-  { name: 'Rahul Sharma', batch: '2020', achievement: 'Currently pursuing B.Tech at IIT Delhi. Secured AIR 245 in JEE Advanced.', emoji: '🎓' },
-  { name: 'Priya Gupta', batch: '2021', achievement: 'NEET 2022 topper from AHWS. Now studying MBBS at AIIMS Delhi.', emoji: '⚕️' },
-  { name: 'Arjun Verma', batch: '2019', achievement: 'National-level chess champion and currently pursuing Computer Science.', emoji: '♟️' },
-  { name: 'Sneha Kapoor', batch: '2022', achievement: 'Selected for National Science Olympiad and secured merit scholarship.', emoji: '🔬' },
-  { name: 'Vikram Singh', batch: '2018', achievement: 'Represented India in International Robotics Competition 2023.', emoji: '🤖' },
-  { name: 'Anjali Mehta', batch: '2020', achievement: 'State-level athlete and currently pursuing BBA at Shri Ram College.', emoji: '🏃‍♀️' },
-]
-
 export default function Alumni() {
-  const [showForm, setShowForm] = useState(false)
   const [form, setForm] = useState({
     fullName: '',
     contactNumber: '',
@@ -33,20 +23,28 @@ export default function Alumni() {
   const handleSubmit = (e) => {
     e.preventDefault()
     setStatus('Submitting...')
-    setTimeout(() => {
-      setStatus('')
-      setShowSuccessPopup(true)
-      setForm({
-        fullName: '',
-        contactNumber: '',
-        email: '',
-        passingYear: '',
-        schoolName: '',
-        occupation: '',
-        currentAddress: '',
-      })
-      setShowForm(false)
-    }, 1200)
+    const msg =
+      `Hello AHWS Team,\n\n*Alumni Network Registration*\n` +
+      `• *Full Name:* ${form.fullName}\n` +
+      `• *Contact Number:* ${form.contactNumber}\n` +
+      `• *Email Address:* ${form.email}\n` +
+      `• *Passing Year:* ${form.passingYear}\n` +
+      `• *School Name:* ${form.schoolName}\n` +
+      `• *Occupation:* ${form.occupation}\n` +
+      `• *Current Address:* ${form.currentAddress}`
+    const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
+    setStatus('')
+    setShowSuccessPopup(true)
+    setForm({
+      fullName: '',
+      contactNumber: '',
+      email: '',
+      passingYear: '',
+      schoolName: '',
+      occupation: '',
+      currentAddress: '',
+    })
   }
 
   const years = Array.from({ length: 2026 - 2005 + 1 }, (_, i) => 2026 - i)
@@ -62,8 +60,7 @@ export default function Alumni() {
           <div className="divider-line" />
           <p className="alumni-intro">
             Our alumni are our greatest pride. They carry the AHWS spirit of excellence wherever they go,
-            making us proud with their achievements in academics, sports, arts and beyond. Here are some of
-            our distinguished alumni who continue to inspire current learners.
+            making us proud with their achievements in academics, sports, arts and beyond.
           </p>
         </div>
       </section>
@@ -75,24 +72,9 @@ export default function Alumni() {
             <div className="alumni-cta-icon">🎓</div>
             <h2>Are You an AHWS Alumnus?</h2>
             <p>Connect with us and share your story. Join our alumni network and help inspire the next generation of AHWS learners.</p>
-            <button 
-              className="btn-secondary-ahws"
-              onClick={() => {
-                const nextState = !showForm
-                setShowForm(nextState)
-                if (nextState) {
-                  setTimeout(() => {
-                    document.getElementById('alumni-reg-form')?.scrollIntoView({ behavior: 'smooth' })
-                  }, 100)
-                }
-              }}
-            >
-              {showForm ? 'Close Form ✕' : 'Join The Network'}
-            </button>
 
-            {/* Expandable Form */}
-            {showForm && (
-              <div id="alumni-reg-form" className="alumni-network-form-wrapper fade-in-up">
+            {/* Always-Visible Alumni Registration Form */}
+            <div id="alumni-reg-form" className="alumni-network-form-wrapper fade-in-up">
                 <h3 className="alumni-form-title">Join the Alumni Network</h3>
                 {status && <div className="form-status">{status}</div>}
 
@@ -213,28 +195,11 @@ export default function Alumni() {
 
                   <div className="alumni-submit-wrapper">
                     <button type="submit" className="alumni-submit-btn" disabled={status === 'Submitting...'}>
-                      {status === 'Submitting...' ? '⏳ Submitting...' : 'Submit Registration'}
+                      {status === 'Submitting...' ? '⏳ Submitting...' : 'Submit via WhatsApp'}
                     </button>
                   </div>
                 </form>
               </div>
-            )}
-          </div>
-        </div>
-      </section>
-
-      {/* Alumni Grid */}
-      <section className="alumni-grid-section">
-        <div className="container">
-          <div className="alumni-grid">
-            {alumniData.map((alum, i) => (
-              <div key={i} className="alumni-card">
-                <div className="alumni-avatar">{alum.emoji}</div>
-                <h3 className="alumni-name">{alum.name}</h3>
-                <p className="alumni-batch">Batch of {alum.batch}</p>
-                <p className="alumni-achievement">{alum.achievement}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
