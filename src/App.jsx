@@ -24,7 +24,6 @@ import BeyondCurriculum from './pages/BeyondCurriculum'
 import WeTeachLife from './pages/WeTeachLife'
 import Wellbeing from './pages/Wellbeing'
 import FAQPage from './pages/FAQPage'
-import AnnouncementTicker from './components/AnnouncementTicker'
 import FloatingEnquiry from './components/FloatingEnquiry'
 import WhatsAppWidget from './components/WhatsAppWidget'
 import BackToTop from './components/BackToTop'
@@ -58,7 +57,6 @@ function App() {
     <BrowserRouter basename="/ahws_WEBSITE-/">
       <ScrollToTop />
       <SEO />
-      <AnnouncementTicker />
       <Header />
         
       <Routes>
