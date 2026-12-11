@@ -208,7 +208,7 @@ export default function About() {
               </p>
               <h4 className="app360-subheading">AN ALL-IN-ONE SYSTEM FOR YOUR SCHOOL</h4>
               <p className="app360-desc">
-                The Bachpan AHWS 360 Support App is a fully encompassing automation solution designed to meet the specific needs of our learners, parents, educators and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
+                The Bachpan-AHPS 360 Pro App is a fully encompassing automation solution designed to meet the specific needs of our learners, parents, educators and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
               </p>
               <ul className="app360-features">
                 <li>✓ <span>Role-Defined Login Portal</span></li>
@@ -226,11 +226,11 @@ export default function About() {
                   <span className="app360-btn-icon">🌐</span>
                   <div><small>Access Online</small><strong>360° Portal Login</strong></div>
                 </a>
-                <a href="https://play.google.com/store" target="_blank" rel="noopener noreferrer" className="app360-btn android">
+                <a href="https://play.google.com/store/apps/details?id=com.udayateschool.mtlbahps" target="_blank" rel="noopener noreferrer" className="app360-btn android">
                   <span className="app360-btn-icon">▶</span>
                   <div><small>Get it on</small><strong>Google Play</strong></div>
                 </a>
-                <a href="https://apps.apple.com" target="_blank" rel="noopener noreferrer" className="app360-btn ios">
+                <a href="https://apps.apple.com/in/app/ahps-bachpan-360-pro/id1598705853" target="_blank" rel="noopener noreferrer" className="app360-btn ios">
                   <span className="app360-btn-icon">
                     <img
                       src="./new images/logos and icons/apple-logo-svgrepo-com.svg"
