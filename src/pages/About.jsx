@@ -256,10 +256,7 @@ export default function About() {
               </div>
             </div>
             <div className="app360-image">
-              <div style={{ marginBottom: '20px', textAlign: 'center' }}>
-                <img src="./new images/logos and icons/We Talk.jpeg" alt="360 App Infographic" style={{ maxWidth: '100%', borderRadius: 'var(--radius)' }} />
-              </div>
-              <div className="app360-video-wrap">
+              <div className="app360-video-wrap" style={{ marginBottom: '20px' }}>
                 <video
                   src="https://ahws.edu.in/images/360-App-Video-Final-1-1.mp4"
                   title="AHWS 360 Parent Communication App Demonstration"
@@ -270,6 +267,9 @@ export default function About() {
                   playsInline
                   className="app360-video"
                 />
+              </div>
+              <div style={{ textAlign: 'center' }}>
+                <img src="./new images/logos and icons/We Talk.jpeg" alt="360 App Infographic" style={{ maxWidth: '100%', borderRadius: 'var(--radius)' }} />
               </div>
             </div>
           </div>
