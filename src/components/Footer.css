@@ -126,7 +126,12 @@
 .reach-icon {
   font-size: 1.1rem;
   flex-shrink: 0;
-  margin-top: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.4rem;
+  line-height: 1;
+  margin-top: 0;
 }
 
 .reach-text {

@@ -131,10 +131,6 @@ export default function Infrastructure() {
       <section className="virtual-tour-section" id="virtual-tour">
         <div className="container">
           <div className="virtual-tour-card">
-            <div className="virtual-tour-badge">
-              <span className="pulse-dot" />
-              <span>360° Virtual Reality Tour</span>
-            </div>
             <h2 className="virtual-tour-title">360° Virtual Campus Tour</h2>
             <p className="virtual-tour-desc">
               Explore Academic Heights World School through our immersive, ultra-high-definition 360° virtual campus tour.

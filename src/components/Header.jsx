@@ -58,6 +58,7 @@ const navItems = [
           { label: 'ARTICLES', to: '/blog#articles' }
         ]
       },
+      { label: 'VIRTUAL TOUR', to: '/infrastructure#virtual-tour' },
     ]
   },
   { 

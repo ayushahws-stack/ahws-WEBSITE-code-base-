@@ -51,7 +51,7 @@ export default function Alumni() {
 
   return (
     <main className="alumni-page">
-      <PageBanner title="Alumni" image="./new images/other activitys/IMG-20250705-WA0021.jpg" />
+      <PageBanner title="Alumni" image="./WEBSITE GALLERY/Alumni Meet 2024/WhatsApp Image 2024-11-11 at 2.55.28 PM.jpeg" />
 
       {/* Intro Section */}
       <section className="alumni-intro-section" id="alumni">
