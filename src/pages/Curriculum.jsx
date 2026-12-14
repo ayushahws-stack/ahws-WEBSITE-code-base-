@@ -421,7 +421,7 @@ export default function Curriculum() {
           <h2 className="section-title">List of Textbooks</h2>
           <div className="divider-line" />
           <p className="acad-textbooks-intro">
-            Below is the list of prescribed textbooks for each grade group. You may download the complete syllabus from the link below.
+            Below is the list of prescribed NCERT and CBSE textbooks for each grade group.
           </p>
           <div className="acad-accordion">
             {textbookSections.map((section, i) => (
@@ -441,11 +441,6 @@ export default function Curriculum() {
                       <li key={j}>📖 {book}</li>
                     ))}
                   </ul>
-                  <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', marginTop: '16px' }}>
-                    <a href="./documents website/HVM Syllabus Class 1-12- 2026-27.pdf" target="_blank" rel="noopener noreferrer" className="acad-download-btn">
-                      ⬇️ Download Complete Syllabus (Class 1-12)
-                    </a>
-                  </div>
                 </div>
               </div>
             ))}

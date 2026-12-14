@@ -1,5 +1,4 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
-import { Link } from 'react-router-dom'
 import './Wellbeing.css'
 import PageBanner from '../components/PageBanner'
 
@@ -330,8 +329,6 @@ export default function Wellbeing() {
                 </div>
               ))}
             </div>
-
-            <Link to="/contact" className="btn-primary-ahws" style={{ marginTop: '30px' }}>Reach Out for Support</Link>
           </div>
         </div>
       </section>

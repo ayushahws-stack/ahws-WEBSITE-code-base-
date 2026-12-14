@@ -419,18 +419,124 @@ const videos = [
 // ─── ACHIEVER DATA ───────────────────────────────────────────────────────────
 const achieverCategories = ['All', 'Academic', 'Sports', 'Co-Curricular']
 
-const achievers = [
-  { id: 1, name: 'Arjun Sharma', initials: 'AS', achievement: 'State Topper – CBSE Board Exams', category: 'Academic', class: 'Class XII – 2025', color: '#002147' },
-  { id: 2, name: 'Priya Patel', initials: 'PP', achievement: 'Gold Medal – Inter-School Athletics', category: 'Sports', class: 'Class X – 2025', color: '#1a5276' },
-  { id: 3, name: 'Rohan Mehta', initials: 'RM', achievement: '1st Place – National Science Olympiad', category: 'Academic', class: 'Class IX – 2024', color: '#0e6655' },
-  { id: 4, name: 'Ananya Gupta', initials: 'AG', achievement: 'Best Speaker – MUN Conference', category: 'Co-Curricular', class: 'Class XI – 2025', color: '#6c3483' },
-  { id: 5, name: 'Vikram Singh', initials: 'VS', achievement: 'District Champion – Cricket Tournament', category: 'Sports', class: 'Class XII – 2024', color: '#b9770e' },
-  { id: 6, name: 'Sneha Reddy', initials: 'SR', achievement: '100% Score – Mathematics Board Exam', category: 'Academic', class: 'Class X – 2025', color: '#1f618d' },
-  { id: 7, name: 'Kabir Das', initials: 'KD', achievement: 'Winner – State Robotics Challenge', category: 'Co-Curricular', class: 'Class VIII – 2025', color: '#117864' },
-  { id: 8, name: 'Meera Joshi', initials: 'MJ', achievement: 'Silver Medal – National Swimming Championship', category: 'Sports', class: 'Class IX – 2025', color: '#a04000' },
-  { id: 9, name: 'Aditya Kumar', initials: 'AK', achievement: 'Gold Medal – International Maths Olympiad', category: 'Academic', class: 'Class XI – 2024', color: '#2e4053' },
-  { id: 10, name: 'Ishita Verma', initials: 'IV', achievement: '1st Prize – All India Art Competition', category: 'Co-Curricular', class: 'Class VII – 2025', color: '#7d3c98' },
+const achieverColors = ['#002147', '#1a5276', '#0e6655', '#6c3483', '#b9770e', '#1f618d', '#117864', '#a04000', '#2e4053', '#7d3c98']
+
+const makeInitials = (name) => {
+  const parts = name.trim().split(/\s+/)
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase()
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase()
+}
+
+const rawAchievers = [
+  // CBSE Result — Class XII (Session 2025-26)
+  { name: 'Utsav Jain', achievement: '96% Economics & 93% Accountancy – CBSE Class XII Board Exam', category: 'Academic', class: 'Class XII – 2025-26' },
+  { name: 'Darsh Sanoria', achievement: '95% Business Studies, 92% Accountancy & 92% Physical Education – CBSE Class XII', category: 'Academic', class: 'Class XII – 2025-26' },
+  { name: 'Harshad Mahor', achievement: '92% Business Studies & 91% Physical Education – CBSE Class XII Board Exam', category: 'Academic', class: 'Class XII – 2025-26' },
+
+  // Inter-School & Zonal Achievements (2026-27)
+  { name: 'Ravya Bansal', achievement: '3rd Position – Nishabd Sandesh Inter-School (JKPS Shalimar Bagh)', category: 'Co-Curricular', class: 'Class V – 2026-27' },
+  { name: 'Ishant Tomar', achievement: '3rd Position – 200m Under-19 Zonal (Chhatrasal Stadium)', category: 'Sports', class: 'Class XI – 2026-27' },
+  { name: 'Chahat Sharma', achievement: 'Gold Medal (1st Position) – Zonal Judo Competition (Under-17)', category: 'Sports', class: 'Class XI A – 2026-27' },
+  { name: 'Garv Khowal', achievement: 'Bronze Medal (3rd Position) – Zonal Taekwondo Competition', category: 'Sports', class: 'Class X – 2026-27' },
+  { name: 'Advik Chauhan', achievement: '3rd Position – Zonal Chess Competition', category: 'Sports', class: 'Class VI – 2026-27' },
+  { name: 'Hanvika Dewan', achievement: '1st Position – Zonal Chess Competition', category: 'Sports', class: 'Class VII – 2026-27' },
+  { name: 'Noman Mazhar', achievement: '3rd Position – Zonal Taekwondo Competition', category: 'Sports', class: 'Class X – 2026-27' },
+  { name: 'Saksham Sharma', achievement: '1st Position – Zonal Taekwondo Competition', category: 'Sports', class: 'Class XI – 2026-27' },
+  { name: 'Kartik Sanwerriya', achievement: '2nd Position – Zonal Taekwondo Competition', category: 'Sports', class: 'Class IX – 2026-27' },
+  { name: 'Mannat', achievement: '2nd Position – Zonal Taekwondo Competition', category: 'Sports', class: 'Class VII – 2026-27' },
+  { name: 'Kashish', achievement: '3rd Position – Zonal Taekwondo Competition', category: 'Sports', class: 'Class VII – 2026-27' },
+
+  // AHPS Olympiad 2025
+  { name: 'Harshad Mahor', achievement: '1st Rank – Maths Olympiad (AHPS Olympiad 2025)', category: 'Academic', class: 'Class XII-A – 2025' },
+  { name: 'Zannat', achievement: '2nd Rank – English Olympiad (AHPS Olympiad 2025)', category: 'Academic', class: 'Class XI-A – 2025' },
+  { name: 'Bhumika Sanoria', achievement: '2nd Rank – Science Olympiad (AHPS Olympiad 2025)', category: 'Academic', class: 'Class IX-A – 2025' },
+  { name: 'Divy Darsh', achievement: '2nd Rank – Science Olympiad (AHPS Olympiad 2025)', category: 'Academic', class: 'Class V-A – 2025' },
+  { name: 'Raghav Rohilla', achievement: '2nd Rank Science Olympiad & 3rd Rank Maths Olympiad (2025)', category: 'Academic', class: 'Class VIII-A – 2025' },
+  { name: 'Kiaan Yadav', achievement: '3rd Rank – English Olympiad (AHPS Olympiad 2025)', category: 'Academic', class: 'Class I-A – 2025' },
+
+  // AHPS Born to Win 2026 & Creative Lens
+  { name: 'Hanvika Dewan', achievement: '1st Rank – AHPS Born to Win Winner (Chess & Dance)', category: 'Co-Curricular', class: 'Class VII – 2026' },
+  { name: 'Abhimanyu, Okastein, Vivaan, Saksham & Sushant', achievement: '2nd Rank – Creative Lens (Movie: Ashore Sapne)', category: 'Co-Curricular', class: 'Class XI D – 2026' },
+
+  // AHPS Mega Competition 2026 (Gold, Silver & Bronze)
+  { name: 'Kinjal Sharma', achievement: 'Gold Medal – Hindi Extempore (Middle), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class VI – 2026' },
+  { name: 'Hanvika Dewan', achievement: 'Gold Medal – Chess (Under-14 Girls), AHPS Mega Competition', category: 'Sports', class: 'Class VII – 2026' },
+  { name: 'Aditya Singh', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class IX – 2026' },
+  { name: 'Bhavya Kumar', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class IX – 2026' },
+  { name: 'Kartik Sanweriya', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class IX – 2026' },
+  { name: 'Raghav Rohilla', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class IX – 2026' },
+  { name: 'Sufiyan Alam Khan', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class IX – 2026' },
+  { name: 'Tanmay', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class IX – 2026' },
+  { name: 'Shanaya', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class IX – 2026' },
+  { name: 'Ishant Tomar', achievement: 'Gold Medal – Athletics 200m Race (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XI A – 2026' },
+  { name: 'Shreeyansh', achievement: 'Gold Medal – Chess (Under-19 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XI A – 2026' },
+  { name: 'Saksham', achievement: 'Gold Medal – Taekwondo (Under-17 Junior Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XI A – 2026' },
+  { name: 'Dhruv', achievement: 'Gold Medal – Athletics 200m Sprint (Under-19 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XI B – 2026' },
+  { name: 'Nidhi', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class XII – 2026' },
+  { name: 'Swati Kumari', achievement: 'Gold Medal – Athletics Shot Put (Under-19 Girls), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2026' },
+  { name: 'Yashika', achievement: 'Gold Medal – Rangmanch (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class XII – 2026' },
+  { name: 'Zeenat', achievement: 'Gold Medal – Yoga (Under-19 Girls), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2026' },
+  { name: 'Manan', achievement: 'Silver Medal – Badminton Doubles (Under-12 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class V – 2026' },
+  { name: 'Kartik', achievement: 'Silver Medal – Badminton Doubles (Under-12 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class V – 2026' },
+  { name: 'Gagan', achievement: 'Silver Medal – Badminton Doubles (Under-14 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class V – 2026' },
+  { name: 'Anu Kashyap', achievement: 'Silver Medal – Hindi Couplet Recitation, AHPS Mega Competition', category: 'Co-Curricular', class: 'Class VI – 2026' },
+  { name: 'Dhruv Sharma', achievement: 'Silver Medal – Yoga (Under-12), AHPS Mega Competition', category: 'Sports', class: 'Class VI – 2026' },
+  { name: 'Aaryaj', achievement: 'Silver Medal – Taekwondo (Under-14 Cadet Boys), AHPS Mega Competition', category: 'Sports', class: 'Class VII – 2026' },
+  { name: 'Daksh', achievement: 'Silver Medal – Hindi Essay Writing (Middle), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class VII – 2026' },
+  { name: 'Pratham', achievement: 'Silver Medal – Badminton Doubles (Under-14 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class VIII – 2026' },
+  { name: 'Mohd Sami', achievement: 'Silver Medal – Volleyball (Under-19 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class IX – 2026' },
+  { name: 'Pankaj Kumar', achievement: 'Silver Medal – Volleyball (Under-19 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class IX – 2026' },
+  { name: 'Suraj Kumar', achievement: 'Silver Medal – Volleyball (Under-19 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class IX – 2026' },
+  { name: 'Ansh', achievement: 'Silver Medal – Yoga (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class IX – 2026' },
+  { name: 'Garv Khowal', achievement: 'Silver Medal – Taekwondo (Under-17 Junior Boys), AHPS Mega Competition', category: 'Sports', class: 'Class X – 2026' },
+  { name: 'Mayank', achievement: 'Silver Medal – Volleyball (Under-19 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class X – 2026' },
+  { name: 'Yash Raj', achievement: 'Silver Medal – Athletics Shot Put (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XI A – 2026' },
+  { name: 'Palak', achievement: 'Silver Medal – Lawn Tennis (Under-17 Girls), AHPS Mega Competition', category: 'Sports', class: 'Class XI B – 2026' },
+  { name: 'Vanshish Chauhan', achievement: 'Silver Medal – Athletics 800m Run (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XI C – 2026' },
+  { name: 'Suraj', achievement: 'Silver Medal – Lawn Tennis (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XI C – 2026' },
+  { name: 'Anshika Ray', achievement: 'Silver Medal – Yoga (Under-17 Girls), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2026' },
+  { name: 'Devanshi Nagar', achievement: 'Silver Medal – Badminton (Under-19 Girls), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2026' },
+  { name: 'Dhiren Suri', achievement: 'Silver Medal – Volleyball (Under-19 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2026' },
+  { name: 'Dipesh', achievement: 'Silver Medal – Volleyball (Under-19 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2026' },
+  { name: 'Prachi Kundra', achievement: 'Silver Medal – Athletics Long Jump (Under-19 Girls), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2026' },
+  { name: 'Manash Ahmed', achievement: 'Bronze Medal – Hindi Recitation (With Action), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class IV – 2026' },
+  { name: 'Shaurya Ranjan', achievement: 'Bronze Medal – Instrumental Solo (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class XI A – 2026' },
+  { name: 'Neer Jindal', achievement: 'Bronze Medal – Table Tennis (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XI D – 2026' },
+  { name: 'Himanshi Singla', achievement: 'Bronze Medal – Solo Song (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class XII – 2026' },
+
+  // AHPS Mega Competition 2025
+  { name: 'Aditya Singh', achievement: 'Gold Medal – Hindi Extempore (Middle), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class VIII – 2025' },
+  { name: 'Yashi Mittal', achievement: 'Gold Medal – Hindi Essay Writing (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class X – 2025' },
+  { name: 'Bhavya Kumar', achievement: 'Gold Medal – Instrumental Solo (Middle), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class VIII – 2025' },
+  { name: 'Dhruv Sharma', achievement: 'Gold Medal – Instrumental Solo (Primary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class V – 2025' },
+  { name: 'Kartik Mehroliya', achievement: 'Gold Medal – Instrumental Solo (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class XII – 2025' },
+  { name: 'Vishu Gupta', achievement: 'Gold Medal – Athletics Long Jump (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2025' },
+  { name: 'Trishaan', achievement: 'Gold Medal – Science Quiz (Primary), AHPS Mega Competition', category: 'Academic', class: 'Class V – 2025' },
+  { name: 'Divy Darsh', achievement: 'Gold Medal – Science Quiz (Primary), AHPS Mega Competition', category: 'Academic', class: 'Class V – 2025' },
+  { name: 'Noman Mazhar', achievement: 'Gold Medal – Taekwondo (Under-17 Junior Boys), AHPS Mega Competition', category: 'Sports', class: 'Class IX – 2025' },
+  { name: 'Hardik Jain', achievement: 'Gold Medal – Chess (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2025' },
+  { name: 'Navika Jain', achievement: 'Gold Medal – Badminton (Under-17 Girls), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2025' },
+  { name: 'Darsh Gupta', achievement: 'Silver Medal – Badminton (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class X – 2025' },
+  { name: 'Shitij Kumar', achievement: 'Silver Medal – Rope Skipping (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2025' },
+  { name: 'Shanaya', achievement: 'Silver Medal – Solo Dance (Middle), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class VIII – 2025' },
+  { name: 'Himashi Singla', achievement: 'Silver Medal – Solo Dance (Secondary), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class XI – 2025' },
+  { name: 'Mannat', achievement: 'Silver Medal – Hindi Speech (With Action & Expression), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class VI – 2025' },
+  { name: 'Raghav Rohilla', achievement: 'Silver Medal – Hindi Couplet Recitation, AHPS Mega Competition', category: 'Co-Curricular', class: 'Class VIII – 2025' },
+  { name: 'Raj Jha', achievement: 'Silver Medal – Yoga (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class XII – 2025' },
+  { name: 'Aaryaj', achievement: 'Silver Medal – Taekwondo (Under-12 Sub-Junior Boys), AHPS Mega Competition', category: 'Sports', class: 'Class VI – 2025' },
+  { name: 'Garv Khowal', achievement: 'Silver Medal – Taekwondo (Under-17 Junior Boys), AHPS Mega Competition', category: 'Sports', class: 'Class IX – 2025' },
+  { name: 'Shivam Sharma', achievement: 'Silver Medal – Taekwondo (Under-17 Junior Boys), AHPS Mega Competition', category: 'Sports', class: 'Class IX – 2025' },
+  { name: 'Khushi Yadav', achievement: 'Silver Medal – Taekwondo (Under-17 Junior Girls), AHPS Mega Competition', category: 'Sports', class: 'Class VIII – 2025' },
+  { name: 'Anu Kashyap', achievement: 'Silver Medal – Hindi Recitation (With Action), AHPS Mega Competition', category: 'Co-Curricular', class: 'Class V – 2025' },
+  { name: 'Ansh', achievement: 'Bronze Medal – Rope Skipping (Under-17 Boys), AHPS Mega Competition', category: 'Sports', class: 'Class VIII – 2025' },
 ]
+
+const achievers = rawAchievers.map((item, idx) => ({
+  id: idx + 1,
+  ...item,
+  initials: makeInitials(item.name),
+  color: achieverColors[idx % achieverColors.length],
+}))
 
 const mainTabs = [
   { key: 'photos', label: '📸 Photo Gallery' },

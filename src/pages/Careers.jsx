@@ -4,12 +4,46 @@ import './Careers.css';
 
 export default function Careers() {
   const [submitted, setSubmitted] = useState(false);
+  const [form, setForm] = useState({
+    fullName: '',
+    email: '',
+    phone: '',
+    position: '',
+    coverLetter: '',
+    resumeName: '',
+  });
 
+  const handleChange = (e) => {
+    setForm({ ...form, [e.target.name]: e.target.value });
+  };
+
+  const handleFileChange = (e) => {
+    const file = e.target.files?.[0];
+    setForm({ ...form, resumeName: file ? file.name : '' });
+  };
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    const msg =
+      `Hello AHWS Team,\n\n*Career Application*\n` +
+      `• *Full Name:* ${form.fullName}\n` +
+      `• *Email Address:* ${form.email}\n` +
+      `• *Phone Number:* ${form.phone}\n` +
+      `• *Position Applied For:* ${form.position}\n` +
+      (form.coverLetter ? `• *Brief Cover Letter:* ${form.coverLetter}\n` : '') +
+      (form.resumeName ? `• *Resume File:* ${form.resumeName} (please find attached)` : '');
+    const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`;
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     setSubmitted(true);
     setTimeout(() => setSubmitted(false), 5000);
+    setForm({
+      fullName: '',
+      email: '',
+      phone: '',
+      position: '',
+      coverLetter: '',
+      resumeName: '',
+    });
     e.target.reset();
   };
 
@@ -54,29 +88,6 @@ export default function Careers() {
         </div>
       </section>
 
-      <section className="openings-section">
-        <div className="container">
-          <h3 className="section-subtitle">Current Openings</h3>
-          <div className="jobs-grid">
-            <div className="job-card">
-              <span className="job-badge">Teaching</span>
-              <h4>PGT / TGT Mathematics</h4>
-              <p>Post Graduate with B.Ed. Minimum 3 years of teaching experience in a CBSE school.</p>
-            </div>
-            <div className="job-card">
-              <span className="job-badge">Teaching</span>
-              <h4>Primary & Pre-Primary Educators</h4>
-              <p>Graduate with NTT / B.Ed. Excellent communication skills and passion for early childhood education.</p>
-            </div>
-            <div className="job-card">
-              <span className="job-badge">Administration</span>
-              <h4>Front Desk Executive</h4>
-              <p>Graduate with 2+ years of experience in school administration and front office management.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="application-section">
         <div className="container">
           <div className="application-box">
@@ -94,28 +105,28 @@ export default function Careers() {
               )}
               
               <div className="form-group">
-                <input type="text" placeholder="Full Name *" required />
+                <input type="text" name="fullName" value={form.fullName} onChange={handleChange} placeholder="Full Name *" required />
               </div>
               <div className="form-group">
-                <input type="email" placeholder="Email Address *" required />
+                <input type="email" name="email" value={form.email} onChange={handleChange} placeholder="Email Address *" required />
               </div>
               <div className="form-group">
-                <input type="tel" placeholder="Phone Number *" pattern="[0-9]{10}" maxLength={10} required />
+                <input type="tel" name="phone" value={form.phone} onChange={handleChange} placeholder="Phone Number *" pattern="[0-9]{10}" maxLength={10} required />
               </div>
               <div className="form-group">
-                <select required>
+                <select name="position" value={form.position} onChange={handleChange} required>
                   <option value="">Position Applied For *</option>
-                  <option value="teaching">Teaching Staff</option>
-                  <option value="admin">Administration</option>
-                  <option value="other">Other</option>
+                  <option value="Teaching Staff">Teaching Staff</option>
+                  <option value="Administration">Administration</option>
+                  <option value="Other">Other</option>
                 </select>
               </div>
               <div className="form-group">
-                <textarea placeholder="Brief Cover Letter" rows="4"></textarea>
+                <textarea name="coverLetter" value={form.coverLetter} onChange={handleChange} placeholder="Brief Cover Letter" rows="4"></textarea>
               </div>
               <div className="form-group file-upload">
                 <label>Upload Resume (PDF/DOCX) <span style={{ color: '#e74c3c' }}>*</span></label>
-                <input type="file" accept=".pdf,.doc,.docx" required />
+                <input type="file" accept=".pdf,.doc,.docx" onChange={handleFileChange} required />
               </div>
               <button type="submit" className="btn-primary-ahws submit-btn">Submit Application</button>
             </form>
