@@ -149,7 +149,7 @@ export default function About() {
                 title: 'Seamless Pathway', 
                 desc: 'Playgroup to higher education: a continuous, guided journey under our unified brand umbrella with Rishihood University.',
                 bgGradient: 'linear-gradient(135deg, #880e4f 0%, #ad1457 100%)',
-                points: ['Bachpan Play School foundational entry', 'Smooth stage-wise academic transitions', 'Sustained Mentorship and Guidance from Early Years Through Grade XII', 'Direct higher-education connect']
+                points: ['Bachpan Play School foundational entry', 'Smooth stage-wise academic transitions', 'Sustained mentorship and guidance from early years through Grade XII', 'Direct higher-education connect']
               },
               { 
                 icon: '🤖', 
@@ -161,16 +161,16 @@ export default function About() {
               { 
                 icon: '🎭', 
                 title: 'Visual & Performing Arts', 
-                desc: 'Theatre, Dance, Music and Art programmes with professional Educators, external competitions and stage exposure from an early age.',
+                desc: 'Theatre, dance, music and art programmes with professional educators, external competitions and stage exposure from an early age.',
                 bgGradient: 'linear-gradient(135deg, #4a148c 0%, #6a1b9a 100%)',
-                points: ['Classical & Modern Dance', 'Vocal & Instrumental Music', 'Art & Craft Studio', 'Cultural Extravaganzas, Mega School Events']
+                points: ['Classical & modern dance', 'Vocal & instrumental music', 'Art & craft studio', 'Cultural extravaganzas, mega school events']
               },
               { 
                 icon: '🏋️', 
                 title: '9-Sport Portfolio', 
                 desc: 'Pickleball, Cricket, Football, Badminton, Tennis, Basketball, Volleyball, Taekwondo and Chess for all-round athletic excellence.',
                 bgGradient: 'linear-gradient(135deg, #004d40 0%, #00695c 100%)',
-                points: ['Dedicated certified sports coaches', 'Zonal & National level participation', 'Annual Tejas Sports Meet', 'Purpose-built outdoor courts & indoor arenas']
+                points: ['Dedicated certified sports coaches', 'Zonal & national level participation', 'Annual Tejas Sports Meet', 'Purpose-built outdoor courts & indoor arenas']
               },
               { 
                 icon: '🧠', 
