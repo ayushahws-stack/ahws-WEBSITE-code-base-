@@ -205,9 +205,9 @@ export default function About() {
               <p className="app360-desc">
                 The 360° app was introduced to revolutionise children's education, enabling flexible study anytime. It empowers parents to monitor their child's progress through educator reports for a holistic learning experience.
               </p>
-              <h4 className="app360-subheading">AN ALL-IN-ONE SYSTEM FOR YOUR SCHOOL</h4>
+              <h4 className="app360-subheading">AN ALL-IN-ONE Mobile App</h4>
               <p className="app360-desc">
-                The Bachpan-AHPS 360 Pro App is a fully encompassing automation solution designed to meet the specific needs of our learners, parents, educators and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
+                The 360°Pro App is a fully encompassing automation solution designed to meet the specific needs of our learners, parents, educators and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
               </p>
               <ul className="app360-features">
                 <li>✓ <span>Role-Defined Login Portal</span></li>
