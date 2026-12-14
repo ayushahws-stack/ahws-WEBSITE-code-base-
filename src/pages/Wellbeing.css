@@ -627,5 +627,162 @@
   }
 }
 
+/* ── Counselling & Parent Support ── */
+.counselling-section {
+  padding: 80px 0;
+  background: var(--white);
+}
+
+.counselling-intro {
+  max-width: 860px;
+  margin: 0 auto 48px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.counselling-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.counselling-profile-card {
+  background: linear-gradient(135deg, var(--primary) 0%, #003a7a 100%);
+  border-radius: var(--radius-lg);
+  padding: 36px 24px;
+  text-align: center;
+  color: var(--white);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.counselling-profile-card h3 {
+  color: var(--secondary);
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.counsellor-title {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.counsellor-exp {
+  background: rgba(255,199,0,0.15);
+  border: 1px solid rgba(255,199,0,0.3);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  color: var(--secondary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.counsellor-bio {
+  color: rgba(255,255,255,0.8);
+  font-size: 0.87rem;
+  line-height: 1.7;
+}
+
+.counselling-services {
+  background: var(--light-bg);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.counselling-services-col h4 {
+  color: var(--primary);
+  font-size: 1rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.counselling-services-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.counselling-services-col ul li {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  padding-left: 4px;
+}
+
+.counselling-appointment {
+  background: linear-gradient(135deg, var(--primary) 0%, #003a7a 100%);
+  border-radius: var(--radius-lg);
+  padding: 36px 24px;
+  color: var(--white);
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.appointment-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.counselling-appointment h4 {
+  color: var(--secondary);
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.counselling-appointment p {
+  color: rgba(255,255,255,0.85);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.counselling-tagline {
+  color: var(--secondary) !important;
+  font-style: italic;
+  font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+  .counselling-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .counselling-appointment {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .counselling-grid {
+    grid-template-columns: 1fr;
+  }
+  .counselling-services {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
 
 

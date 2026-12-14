@@ -24,7 +24,7 @@ const navItems = [
       { label: 'OUR JOURNEY', to: '/about#journey' },
       { label: 'WHY CHOOSE AHWS', to: '/about#why-ahws' },
       { label: '360° APP', to: '/about#app' },
-      { label: 'COUNSELLING', to: '/about#counselling' },
+      { label: 'COUNSELLING', to: '/well-being#counselling' },
     ]
   },
   { 
