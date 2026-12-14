@@ -210,14 +210,16 @@ export default function About() {
                 The 360°Pro App is a fully encompassing automation solution designed to meet the specific needs of our learners, parents, educators and school staff. This application offers a login portal that is customised to individual roles, ensuring ease of use and tailored access.
               </p>
               <ul className="app360-features">
-                <li>✓ <span>Role-Defined Login Portal</span></li>
-                <li>✓ <span>Learning Management System</span></li>
-                <li>✓ <span>Virtual Online Classroom</span></li>
-                <li>✓ <span>Real-Time Progress &amp; Attendance Reports</span></li>
-                <li>✓ <span>24×7 Data Availability &amp; Security</span></li>
-                <li>✓ <span>Accessible Digital Content at Your Fingertips</span></li>
-                <li>✓ <span>Well-Structured Programmes &amp; Events</span></li>
+                <li>✓ <span>Teacher’s E-Connect</span></li>
+                <li>✓ <span>Learning Management System (LMS)</span></li>
                 <li>✓ <span>Convenient Online Fee Payment</span></li>
+                <li>✓ <span>Virtual Online Classroom</span></li>
+                <li>✓ <span>Integrated E-Books</span></li>
+                <li>✓ <span>Homework Submission</span></li>
+                <li>✓ <span>Real-Time Progress &amp; Attendance Reports</span></li>
+                <li>✓ <span>School Calendar &amp; Updates</span></li>
+                <li>✓ <span>We Talk</span></li>
+                <li>✓ <span>Accessible Digital Content at Your Fingertips</span></li>
               </ul>
               <p className="app360-cta-text">EXPERIENCE THE COMPLETE 360° IMMERSION NOW!</p>
               <div className="app360-btns">
