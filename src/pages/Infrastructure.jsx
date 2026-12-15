@@ -137,28 +137,6 @@ export default function Infrastructure() {
               Take a self-guided walkthrough through our smart classrooms, science and AI innovation laboratories,
               library, basketball arena and green eco-campus from the comfort of your home on any mobile, desktop or VR headset.
             </p>
-            <div className="virtual-tour-highlights">
-              <div className="vt-highlight-item">
-                <span className="vt-icon">🔬</span>
-                <span>Robotics &amp; AI Lab</span>
-              </div>
-              <div className="vt-highlight-item">
-                <span className="vt-icon">📚</span>
-                <span>Resource Library</span>
-              </div>
-              <div className="vt-highlight-item">
-                <span className="vt-icon">🏀</span>
-                <span>Sports &amp; Athletics Arena</span>
-              </div>
-              <div className="vt-highlight-item">
-                <span className="vt-icon">💡</span>
-                <span>Interactive Smart Classes</span>
-              </div>
-              <div className="vt-highlight-item">
-                <span className="vt-icon">🌳</span>
-                <span>Lush Green Campus</span>
-              </div>
-            </div>
             <div className="vt-preview-wrap">
               <iframe
                 src="https://ahwschool.dharamgraphics.in/"
