@@ -78,7 +78,7 @@ export default function Results() {
           <p className="results-subtitle">Consistent track record of academic excellence</p>
           <div style={{ textAlign: 'center', marginBottom: '32px' }}>
             <a 
-              href="./documents%20website/AHWS%20Mandatory%20disclosures/last%20three%20years%20cbse%20result.pdf" 
+              href="./documents%20website/AHWS%20Mandatory%20disclosures/Last_Three_Years_CBSE_Result.pdf" 
               target="_blank" 
               rel="noopener noreferrer"
               className="md-link"
