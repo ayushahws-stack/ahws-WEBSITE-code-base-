@@ -2,6 +2,17 @@ import { useState } from 'react';
 import PageBanner from '../components/PageBanner';
 import './Careers.css';
 
+// Paste your Google Form formResponse URL & entry.<id> mappings below
+const GOOGLE_FORM_ACTION = '';
+const GOOGLE_FORM_ENTRIES = {
+  fullName: '',
+  email: '',
+  phone: '',
+  position: '',
+  coverLetter: '',
+  resumeLink: '',
+};
+
 export default function Careers() {
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({
@@ -10,30 +21,41 @@ export default function Careers() {
     phone: '',
     position: '',
     coverLetter: '',
-    resumeName: '',
+    resumeLink: '',
   });
 
   const handleChange = (e) => {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
-  const handleFileChange = (e) => {
-    const file = e.target.files?.[0];
-    setForm({ ...form, resumeName: file ? file.name : '' });
-  };
-
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    const msg =
-      `Hello AHWS Team,\n\n*Career Application*\n` +
-      `• *Full Name:* ${form.fullName}\n` +
-      `• *Email Address:* ${form.email}\n` +
-      `• *Phone Number:* ${form.phone}\n` +
-      `• *Position Applied For:* ${form.position}\n` +
-      (form.coverLetter ? `• *Brief Cover Letter:* ${form.coverLetter}\n` : '') +
-      (form.resumeName ? `• *Resume File:* ${form.resumeName} (please find attached)` : '');
-    const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`;
-    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    if (GOOGLE_FORM_ACTION) {
+      const fd = new FormData();
+      Object.entries(GOOGLE_FORM_ENTRIES).forEach(([key, entryId]) => {
+        if (entryId && form[key]) fd.append(entryId, form[key]);
+      });
+      try {
+        await fetch(GOOGLE_FORM_ACTION, {
+          method: 'POST',
+          mode: 'no-cors',
+          body: fd,
+        });
+      } catch {
+        // Ignore opaque no-cors network errors
+      }
+    } else {
+      const msg =
+        `Hello AHWS Team,\n\n*Career Application*\n` +
+        `• *Full Name:* ${form.fullName}\n` +
+        `• *Email Address:* ${form.email}\n` +
+        `• *Phone Number:* ${form.phone}\n` +
+        `• *Position Applied For:* ${form.position}\n` +
+        (form.coverLetter ? `• *Brief Cover Letter:* ${form.coverLetter}\n` : '') +
+        (form.resumeLink ? `• *Resume Link:* ${form.resumeLink}` : '');
+      const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`;
+      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+    }
     setSubmitted(true);
     setTimeout(() => setSubmitted(false), 5000);
     setForm({
@@ -42,7 +64,7 @@ export default function Careers() {
       phone: '',
       position: '',
       coverLetter: '',
-      resumeName: '',
+      resumeLink: '',
     });
     e.target.reset();
   };
@@ -124,9 +146,17 @@ export default function Careers() {
               <div className="form-group">
                 <textarea name="coverLetter" value={form.coverLetter} onChange={handleChange} placeholder="Brief Cover Letter" rows="4"></textarea>
               </div>
-              <div className="form-group file-upload">
-                <label>Upload Resume (PDF/DOCX) <span style={{ color: '#e74c3c' }}>*</span></label>
-                <input type="file" accept=".pdf,.doc,.docx" onChange={handleFileChange} required />
+              <div className="form-group">
+                <input
+                  type="url"
+                  name="resumeLink"
+                  value={form.resumeLink}
+                  onChange={handleChange}
+                  placeholder="Resume Link (Google Drive / LinkedIn URL)"
+                />
+                <small style={{ display: 'block', marginTop: '6px', color: '#64748b', fontSize: '0.8rem' }}>
+                  Optional: paste a shareable Google Drive or LinkedIn link to your CV.
+                </small>
               </div>
               <button type="submit" className="btn-primary-ahws submit-btn">Submit Application</button>
             </form>
