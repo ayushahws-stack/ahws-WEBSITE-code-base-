@@ -32,15 +32,6 @@ const navItems = [
     to: '/gallery',
     children: [
       { 
-        label: 'GALLERY', 
-        to: '/gallery',
-        children: [
-          { label: 'PHOTO GALLERY', to: '/gallery#photos' },
-          { label: 'VIDEO GALLERY', to: '/gallery#videos' },
-          { label: 'OUR ACHIEVERS', to: '/gallery#achievers' },
-        ]
-      },
-      { 
         label: 'INFRASTRUCTURE', 
         to: '/infrastructure',
         children: [
@@ -49,6 +40,15 @@ const navItems = [
           { label: 'SPORTS', to: '/infrastructure#sports' },
           { label: 'AMENITIES', to: '/infrastructure#amenities' },
           { label: 'SAFETY', to: '/infrastructure#safety' },
+        ]
+      },
+      { 
+        label: 'GALLERY', 
+        to: '/gallery',
+        children: [
+          { label: 'PHOTO GALLERY', to: '/gallery#photos' },
+          { label: 'VIDEO GALLERY', to: '/gallery#videos' },
+          { label: 'OUR ACHIEVERS', to: '/gallery#achievers' },
         ]
       },
       { 
