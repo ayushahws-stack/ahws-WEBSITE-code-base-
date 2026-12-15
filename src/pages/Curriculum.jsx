@@ -203,16 +203,7 @@ export default function Curriculum() {
       title: 'Classes 6–8 (Middle)',
       icon: '📘',
       books: [
-        'Sparkles (English)',
-        'Petals (English Grammar)',
-        'Maths Maxima (Maths)',
-        'Nimbus (Science)',
-        'Sapphire (Social Sciences)',
-        'Virtual Era (Computer)',
-        'GenKnow (G.K.)',
-        'Safety Troop (Life Skills)',
-        'My Map Book',
-        'Graph Book',
+        'Updated book list for Classes 6–8 will be published shortly.',
       ],
     },
     {
