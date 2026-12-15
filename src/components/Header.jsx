@@ -29,7 +29,7 @@ const navItems = [
   },
   { 
     label: 'OUR CAMPUS', 
-    to: '/gallery',
+    to: '/infrastructure',
     children: [
       { 
         label: 'INFRASTRUCTURE', 
