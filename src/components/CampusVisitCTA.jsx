@@ -20,7 +20,7 @@ export function CampusVisitModal({ isOpen, onClose }) {
     const msg = `Hello Academic Heights World School, I would like to book a campus visit.\n\n*Booking Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nChild's Grade: ${childGrade}\nPreferred Date: ${visitDate}`;
     
     const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`;
-    window.open(whatsappUrl, '_blank');
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
 
     onClose();
     setIsSubmitting(false);
