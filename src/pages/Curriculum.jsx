@@ -203,7 +203,8 @@ export default function Curriculum() {
       title: 'Classes 6–8 (Middle)',
       icon: '📘',
       books: [
-        'Updated book list for Classes 6–8 will be published shortly.',
+        'Sanskrit: Anandam (संस्कृत – आनन्दम्)',
+        'Remaining subjects for Classes 6–8 will be updated shortly.',
       ],
     },
     {
