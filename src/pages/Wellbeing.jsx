@@ -422,7 +422,7 @@ export default function Wellbeing() {
                   <button
                     type="button"
                     className="wb-lightbox-nav wb-lightbox-prev"
-                    onClick={() => setLightboxImgIdx(prev => (prev - 1 + selectedLightbox.images.length) % selectedLightbox.images.length)}
+                    onClick={(e) => { e.stopPropagation(); setLightboxImgIdx(prev => (prev - 1 + selectedLightbox.images.length) % selectedLightbox.images.length); }}
                     aria-label="Previous photo"
                   >
                     ‹
@@ -430,7 +430,7 @@ export default function Wellbeing() {
                   <button
                     type="button"
                     className="wb-lightbox-nav wb-lightbox-next"
-                    onClick={() => setLightboxImgIdx(prev => (prev + 1) % selectedLightbox.images.length)}
+                    onClick={(e) => { e.stopPropagation(); setLightboxImgIdx(prev => (prev + 1) % selectedLightbox.images.length); }}
                     aria-label="Next photo"
                   >
                     ›

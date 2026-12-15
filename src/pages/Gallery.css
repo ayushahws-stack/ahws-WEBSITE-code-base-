@@ -552,8 +552,17 @@
   gap: 1rem;
 }
 
+.lightbox-img-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
 .lightbox-img {
-  max-height: 78vh;
+  max-height: 75vh;
   max-width: 100%;
   border-radius: var(--radius);
   object-fit: contain;
@@ -565,7 +574,7 @@
   position: absolute;
   top: -3rem;
   right: 0;
-  background: rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.16);
   border: none;
   color: #fff;
   font-size: 1.5rem;
@@ -577,7 +586,7 @@
   align-items: center;
   justify-content: center;
   transition: background 0.2s ease;
-  z-index: 10;
+  z-index: 20;
 }
 
 .lightbox-close:hover {
@@ -588,32 +597,34 @@
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(255, 255, 255, 0.12);
-  border: none;
+  background: rgba(0, 33, 71, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   color: #fff;
-  font-size: 2.5rem;
-  width: 52px;
-  height: 52px;
+  font-size: 2.2rem;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.2s ease;
+  transition: background 0.2s ease, transform 0.15s ease;
   line-height: 1;
-  z-index: 10;
+  z-index: 20;
+  user-select: none;
 }
 
 .lightbox-prev {
-  left: -4rem;
+  left: 1rem;
 }
 
 .lightbox-next {
-  right: -4rem;
+  right: 1rem;
 }
 
 .lightbox-nav:hover {
-  background: rgba(255, 199, 0, 0.25);
+  background: rgba(255, 199, 0, 0.9);
+  color: #002147;
 }
 
 .lightbox-counter {

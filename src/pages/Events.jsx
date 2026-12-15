@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import './Events.css'
 import PageBanner from '../components/PageBanner'
@@ -233,21 +233,42 @@ export default function Events() {
     })
   }
 
-  const prevImage = () => {
-    if (!lightbox) return
-    setLightbox(prev => ({
-      ...prev,
-      idx: (prev.idx - 1 + prev.images.length) % prev.images.length
-    }))
+  const prevImage = (e) => {
+    if (e) e.stopPropagation()
+    setLightbox(prev => {
+      if (!prev || prev.images.length <= 1) return prev
+      return {
+        ...prev,
+        idx: (prev.idx - 1 + prev.images.length) % prev.images.length
+      }
+    })
   }
 
-  const nextImage = () => {
-    if (!lightbox) return
-    setLightbox(prev => ({
-      ...prev,
-      idx: (prev.idx + 1) % prev.images.length
-    }))
+  const nextImage = (e) => {
+    if (e) e.stopPropagation()
+    setLightbox(prev => {
+      if (!prev || prev.images.length <= 1) return prev
+      return {
+        ...prev,
+        idx: (prev.idx + 1) % prev.images.length
+      }
+    })
   }
+
+  useEffect(() => {
+    if (!lightbox) return undefined
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') setLightbox(null)
+      if (e.key === 'ArrowLeft') prevImage()
+      if (e.key === 'ArrowRight') nextImage()
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    document.body.style.overflow = 'hidden'
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown)
+      document.body.style.overflow = ''
+    }
+  }, [lightbox])
 
   return (
     <main className="events-page">
@@ -361,15 +382,15 @@ export default function Events() {
       {lightbox && (
         <div className="events-lightbox-backdrop" onClick={() => setLightbox(null)}>
           <div className="events-lightbox-modal" onClick={e => e.stopPropagation()}>
-            <button className="events-lightbox-close" onClick={() => setLightbox(null)}>✕</button>
+            <button type="button" className="events-lightbox-close" onClick={(e) => { e.stopPropagation(); setLightbox(null) }} aria-label="Close">✕</button>
             
             <div className="events-lightbox-img-wrap">
               <img src={lightbox.images[lightbox.idx]} alt={lightbox.title} />
 
               {lightbox.images.length > 1 && (
                 <>
-                  <button className="events-lightbox-arrow prev" onClick={prevImage}>‹</button>
-                  <button className="events-lightbox-arrow next" onClick={nextImage}>›</button>
+                  <button type="button" className="events-lightbox-arrow prev" onClick={prevImage} aria-label="Previous">‹</button>
+                  <button type="button" className="events-lightbox-arrow next" onClick={nextImage} aria-label="Next">›</button>
                   <span className="events-lightbox-counter">
                     {lightbox.idx + 1} / {lightbox.images.length}
                   </span>

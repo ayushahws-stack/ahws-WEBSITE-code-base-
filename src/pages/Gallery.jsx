@@ -588,17 +588,38 @@ export default function Gallery() {
 
   const closeLightbox = () => setLightbox(null)
 
-  const lightboxPrev = () => {
-    if (!lightbox) return
-    const newIdx = (lightbox.idx - 1 + lightbox.images.length) % lightbox.images.length
-    setLightbox(prev => ({ ...prev, idx: newIdx, src: prev.images[newIdx] }))
+  const lightboxPrev = (e) => {
+    if (e) e.stopPropagation()
+    setLightbox(prev => {
+      if (!prev || prev.images.length <= 1) return prev
+      const newIdx = (prev.idx - 1 + prev.images.length) % prev.images.length
+      return { ...prev, idx: newIdx, src: prev.images[newIdx] }
+    })
   }
 
-  const lightboxNext = () => {
-    if (!lightbox) return
-    const newIdx = (lightbox.idx + 1) % lightbox.images.length
-    setLightbox(prev => ({ ...prev, idx: newIdx, src: prev.images[newIdx] }))
+  const lightboxNext = (e) => {
+    if (e) e.stopPropagation()
+    setLightbox(prev => {
+      if (!prev || prev.images.length <= 1) return prev
+      const newIdx = (prev.idx + 1) % prev.images.length
+      return { ...prev, idx: newIdx, src: prev.images[newIdx] }
+    })
   }
+
+  useEffect(() => {
+    if (!lightbox) return undefined
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') closeLightbox()
+      if (e.key === 'ArrowLeft') lightboxPrev()
+      if (e.key === 'ArrowRight') lightboxNext()
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    document.body.style.overflow = 'hidden'
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown)
+      document.body.style.overflow = ''
+    }
+  }, [lightbox])
 
   return (
     <main className="gallery-page">
@@ -765,19 +786,21 @@ export default function Gallery() {
       {lightbox && (
         <div className="lightbox-overlay" onClick={closeLightbox} role="dialog" aria-modal="true" aria-label="Image Lightbox">
           <div className="lightbox-box" onClick={e => e.stopPropagation()}>
-            <button className="lightbox-close" onClick={closeLightbox} aria-label="Close">✕</button>
-            <img
-              src={lightbox.src}
-              alt={lightbox.title}
-              className="lightbox-img"
-            />
-            {lightbox.images.length > 1 && (
-              <>
-                <button className="lightbox-nav lightbox-prev" onClick={lightboxPrev} aria-label="Previous">‹</button>
-                <button className="lightbox-nav lightbox-next" onClick={lightboxNext} aria-label="Next">›</button>
-                <div className="lightbox-counter">{lightbox.idx + 1} / {lightbox.images.length}</div>
-              </>
-            )}
+            <button type="button" className="lightbox-close" onClick={(e) => { e.stopPropagation(); closeLightbox() }} aria-label="Close">✕</button>
+            <div className="lightbox-img-wrap">
+              <img
+                src={lightbox.src}
+                alt={lightbox.title}
+                className="lightbox-img"
+              />
+              {lightbox.images.length > 1 && (
+                <>
+                  <button type="button" className="lightbox-nav lightbox-prev" onClick={lightboxPrev} aria-label="Previous">‹</button>
+                  <button type="button" className="lightbox-nav lightbox-next" onClick={lightboxNext} aria-label="Next">›</button>
+                  <div className="lightbox-counter">{lightbox.idx + 1} / {lightbox.images.length}</div>
+                </>
+              )}
+            </div>
             <div className="lightbox-caption">
               <strong>{lightbox.title}</strong>
               <span>📅 {lightbox.date}</span>
