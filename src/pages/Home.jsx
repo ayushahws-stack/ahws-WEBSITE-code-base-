@@ -437,7 +437,6 @@ export default function Home() {
       duration: '0:29',
       speaker: 'AHWS Parent Community',
       youtubeId: 'l4U246_1EXg',
-      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_095112 (1).mp4',
       highlight: 'Warm atmosphere, personalised care and foundational excellence.'
     },
     {
@@ -447,7 +446,6 @@ export default function Home() {
       duration: '0:18',
       speaker: 'Primary Wing Parent',
       youtubeId: 'bE4JHoZbJl0',
-      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_095326.mp4',
       highlight: 'Rapid improvement in spoken expression and social confidence.'
     },
     {
@@ -457,7 +455,6 @@ export default function Home() {
       duration: '0:22',
       speaker: 'AHWS Parent Feedback',
       youtubeId: 'Cl6OWcZ0phc',
-      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_095911.mp4',
       highlight: 'Equal focus on academic rigour, sports and arts development.'
     },
     {
@@ -467,7 +464,6 @@ export default function Home() {
       duration: '0:23',
       speaker: 'Early Childhood Parent',
       youtubeId: 'vCmW2C53S8s',
-      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_111900.mp4',
       highlight: 'Safe campus environment, attentive educators and caring mentorship.'
     },
     {
@@ -477,7 +473,6 @@ export default function Home() {
       duration: '0:30',
       speaker: 'Middle Wing Parent',
       youtubeId: 'mqET9cpzXFo',
-      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_112138.mp4',
       highlight: 'Hands-on practical projects that make children truly love school.'
     },
     {
@@ -487,7 +482,6 @@ export default function Home() {
       duration: '0:44',
       speaker: 'AHWS Parent Community',
       youtubeId: 'RZt2xw9BJW0',
-      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_112451.mp4',
       highlight: 'Inculcating core moral values, discipline and compassionate outlook.'
     },
     {
@@ -497,7 +491,6 @@ export default function Home() {
       duration: '0:51',
       speaker: 'Senior Wing Parent',
       youtubeId: '38Sh-4oAPl8',
-      src: './images/new%20AHWS%20Website%20Photos/Home/Testimonials/20260324_113037.mp4',
       highlight: '360° holistic growth shaping children into well-rounded leaders.'
     }
   ]
