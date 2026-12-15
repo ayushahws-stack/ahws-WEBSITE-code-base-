@@ -147,6 +147,17 @@ export default function Curriculum() {
     { icon: '💻', title: 'Education 4.0 & Smart Tech', desc: <>Rethinking education for the 21<sup>st</sup> century with technology, digital interactive tools &amp; experiential learning.</> },
   ]
 
+  const balvatikaThemes = [
+    { num: 'Theme 1', title: 'This is Me' },
+    { num: 'Theme 2', title: 'Summer Sunshine' },
+    { num: 'Theme 3', title: 'Wonder Wheels' },
+    { num: 'Theme 4', title: 'Downpour with Rain' },
+    { num: 'Theme 5', title: 'Healthy Eating Habits' },
+    { num: 'Theme 6', title: 'Delhi (Balvatika 1) & Our Country (Balvatika 2)' },
+    { num: 'Theme 7', title: 'Winter Season' },
+    { num: 'Theme 8', title: 'Animals and their Habitats (Balvatika 1) & Animals and Plants (Balvatika 2)' },
+  ]
+
   const examSchedule = [
     { term: 'Term I', type: 'Periodic Assessment I', dates: 'July 2027' },
     { term: 'Term I', type: 'Mid-Term Examination', dates: 'September 2027' },
@@ -168,6 +179,14 @@ export default function Curriculum() {
         'Foundational Art Skill Book',
         'Foundational Phonics Skill Book',
         'Foundational Pattern Skill Book',
+        'Theme Book 1: This is Me',
+        'Theme Book 2: Summer Sunshine',
+        'Theme Book 3: Wonder Wheels',
+        'Theme Book 4: Downpour with Rain',
+        'Theme Book 5: Healthy Eating Habits',
+        'Theme Book 6: Delhi',
+        'Theme Book 7: Winter Season',
+        'Theme Book 8: Animals and their Habitats',
       ],
     },
     {
@@ -183,6 +202,14 @@ export default function Curriculum() {
         'Foundational Numeracy Skill Book',
         'Foundational Art Skill Book',
         'Foundational Phonics Skill Book',
+        'Theme Book 1: This is Me',
+        'Theme Book 2: Summer Sunshine',
+        'Theme Book 3: Wonder Wheels',
+        'Theme Book 4: Downpour with Rain',
+        'Theme Book 5: Healthy Eating Habits',
+        'Theme Book 6: Our Country',
+        'Theme Book 7: Winter Season',
+        'Theme Book 8: Animals and Plants',
       ],
     },
     {
@@ -568,6 +595,27 @@ export default function Curriculum() {
                 </div>
               </div>
             ))}
+          </div>
+
+          <div style={{ marginTop: '48px', background: '#f8fafc', borderRadius: '16px', padding: '32px 28px', border: '1px solid #e2e8f0' }}>
+            <h3 style={{ color: 'var(--primary)', fontSize: '1.35rem', fontWeight: 800, textAlign: 'center', marginBottom: '8px' }}>
+              Themes for Classes Balvatika 1 &amp; 2
+            </h3>
+            <p style={{ color: 'var(--text-muted)', textAlign: 'center', marginBottom: '24px', fontSize: '0.95rem' }}>
+              Eight foundational themes guiding joyful, experiential learning across Balvatika 1 and Balvatika 2.
+            </p>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px' }}>
+              {balvatikaThemes.map((t, idx) => (
+                <div key={idx} style={{ background: '#ffffff', borderRadius: '12px', padding: '16px 18px', border: '1px solid #e2e8f0', borderLeft: '4px solid var(--secondary)', boxShadow: '0 2px 8px rgba(0,33,71,0.04)' }}>
+                  <span style={{ display: 'inline-block', fontSize: '0.75rem', fontWeight: 800, color: 'var(--primary)', background: 'rgba(255,199,0,0.22)', padding: '3px 10px', borderRadius: '999px', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                    {t.num}
+                  </span>
+                  <h4 style={{ margin: 0, color: 'var(--primary)', fontSize: '0.98rem', fontWeight: 700, lineHeight: 1.4 }}>
+                    {t.title}
+                  </h4>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
