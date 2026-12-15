@@ -158,26 +158,54 @@ export default function Curriculum() {
   const textbookSections = [
     { title: 'Pre-Primary (Nursery – KG)', icon: '🧒', books: ['Rhymes & Stories Reader', 'Number Fun Workbook', 'Drawing & Colouring Book', 'Hindi Akshar Mala'] },
     {
-      title: 'Classes 1–2 (Primary)',
+      title: 'Class 1 (Primary)',
       icon: '📗',
       books: [
         'Sparkles (English – Term I & II)',
         'Maths Maxima (Mathematics – Term I & II)',
         'Nimbus (Term I & II)',
-        'Hindi: Spriha (स्पृहा)',
+        'Hindi: Spriha (स्पृहा – Term I & II)',
         'GenKnow (G.K.)',
         'Virtual Era (Computer)',
-        'Art & Activity (with Art File in Class I)',
+        'Art & Activity',
+        'Art File',
       ],
     },
     {
-      title: 'Classes 3–4 (Primary)',
+      title: 'Class 2 (Primary)',
+      icon: '📗',
+      books: [
+        'Sparkles (English – Term I & II)',
+        'Maths Maxima (Mathematics – Term I & II)',
+        'Nimbus (Term I & II)',
+        'Hindi: Spriha (स्पृहा – Term I & II)',
+        'GenKnow (G.K.)',
+        'Virtual Era (Computer)',
+        'Art & Activity',
+      ],
+    },
+    {
+      title: 'Class 3 (Primary)',
       icon: '📗',
       books: [
         'Sparkles (English – Term I & II)',
         'Maths Maxima (Mathematics – Term I & II)',
         'Nimbus (General, Social & Environmental Sciences – Term I & II)',
-        'Hindi: Spriha (स्पृहा)',
+        'Hindi: Spriha (स्पृहा – Term I & II)',
+        'GenKnow (G.K.)',
+        'Virtual Era (Computer)',
+        'Art & Activity',
+        'Robotics Science (STEM Education)',
+      ],
+    },
+    {
+      title: 'Class 4 (Primary)',
+      icon: '📗',
+      books: [
+        'Sparkles (English – Term I & II)',
+        'Maths Maxima (Mathematics – Term I & II)',
+        'Nimbus (General, Social & Environmental Sciences – Term I & II)',
+        'Hindi: Spriha (स्पृहा – Term I & II)',
         'GenKnow (G.K.)',
         'Virtual Era (Computer)',
         'Art & Activity',
@@ -200,11 +228,27 @@ export default function Curriculum() {
       ],
     },
     {
-      title: 'Classes 6–8 (Middle)',
+      title: 'Class 6 (Middle)',
       icon: '📘',
       books: [
         'Sanskrit: Anandam (संस्कृत – आनन्दम्)',
-        'Remaining subjects for Classes 6–8 will be updated shortly.',
+        'Remaining subjects for Class 6 will be updated shortly.',
+      ],
+    },
+    {
+      title: 'Class 7 (Middle)',
+      icon: '📘',
+      books: [
+        'Sanskrit: Anandam (संस्कृत – आनन्दम्)',
+        'Remaining subjects for Class 7 will be updated shortly.',
+      ],
+    },
+    {
+      title: 'Class 8 (Middle)',
+      icon: '📘',
+      books: [
+        'Sanskrit: Anandam (संस्कृत – आनन्दम्)',
+        'Remaining subjects for Class 8 will be updated shortly.',
       ],
     },
     {
