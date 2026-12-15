@@ -168,7 +168,7 @@ export default function Curriculum() {
 
   const textbookSections = [
     {
-      title: 'Balvatika 1 (Pre-Primary)',
+      title: 'Balvatika 1',
       icon: '🧒',
       books: [
         'Foundational Rhymes and Stories',
@@ -190,7 +190,7 @@ export default function Curriculum() {
       ],
     },
     {
-      title: 'Balvatika 2 (Pre-Primary)',
+      title: 'Balvatika 2',
       icon: '🧒',
       books: [
         'Foundational Rhymes and Stories',
@@ -213,7 +213,7 @@ export default function Curriculum() {
       ],
     },
     {
-      title: 'Balvatika 3 (Pre-Primary)',
+      title: 'Balvatika 3',
       icon: '🧒',
       books: [
         'Foundational Rhymes and Stories',
