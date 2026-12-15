@@ -156,7 +156,54 @@ export default function Curriculum() {
   ]
 
   const textbookSections = [
-    { title: 'Pre-Primary (Nursery – KG)', icon: '🧒', books: ['Rhymes & Stories Reader', 'Number Fun Workbook', 'Drawing & Colouring Book', 'Hindi Akshar Mala'] },
+    {
+      title: 'Balvatika 1 (Pre-Primary)',
+      icon: '🧒',
+      books: [
+        'Foundational Rhymes and Stories',
+        'Foundational Skill Book',
+        'Foundational Numeracy Skill Book',
+        'Foundational Art Skill Book',
+        'Foundational Hindi Sulekh Mala',
+        'Foundational Hindi ज्ञान पुस्तिका',
+        'Foundational Phonics Skill Book',
+        'Foundational General Awareness Skill Book',
+        'Foundational Literacy Skill Book',
+        'Foundational Literacy Writing Book',
+      ],
+    },
+    {
+      title: 'Balvatika 2 (Pre-Primary)',
+      icon: '🧒',
+      books: [
+        'Foundational Rhymes and Stories',
+        'Foundational Skill Book',
+        'Foundational Numeracy Skill Book',
+        'Foundational Art Skill Book',
+        'Foundational Hindi Sulekh Mala',
+        'Foundational Hindi ज्ञान पुस्तिका',
+        'Foundational Phonics Skill Book',
+        'Foundational General Awareness Skill Book',
+        'Foundational Literacy Skill Book',
+        'Foundational Literacy Writing Book',
+      ],
+    },
+    {
+      title: 'Balvatika 3 (Pre-Primary)',
+      icon: '🧒',
+      books: [
+        'Foundational Rhymes and Stories',
+        'Foundational Skill Book',
+        'Foundational Numeracy Skill Book',
+        'Foundational Art Skill Book',
+        'Foundational Hindi Sulekh Mala',
+        'Foundational Hindi ज्ञान पुस्तिका',
+        'Foundational Phonics Skill Book',
+        'Foundational General Awareness Skill Book',
+        'Foundational Literacy Skill Book',
+        'Foundational Literacy Writing Book',
+      ],
+    },
     {
       title: 'Class 1 (Primary)',
       icon: '📗',
