@@ -269,7 +269,7 @@ export default function Committees() {
                     <tr><td><strong>Disaster Teams &amp; Response</strong></td><td>Mr. Deepak (Team Leader), Ms. Ritika, Ms. Sapna, Ms. Meenu Marwah, Mr. Vinay, Mr. Narayan, Ms. Sahibjeet, Ms. Muskan</td></tr>
                     <tr><td><strong>Evacuation Team</strong></td><td>Mr. Mohit (Team Leader), Mr. Saurabh Pandey, Ms. Mansi Bura, Mr. Vinay, Ms. Archna Dhawan</td></tr>
                     <tr><td><strong>Fire Safety Team</strong></td><td>Mr. Jitender (Fire Officer), Mr. Manish (Extinguisher Handler), Mr. Narayan (Fire Alarm Operator), Mr. Sachin (Exit Gate In-Charge)</td></tr>
-                    <tr><td><strong>First Aid Team</strong></td><td>Mr. Nitin Jangra (Coordinator), Ms. Veena (Nurse), Mr. Jitender, Ms. Mansi Bura, Ms. Meenu Marwah, Ms. Sachin</td></tr>
+                    <tr><td><strong>First Aid Team</strong></td><td>Mr. Nitin Jangra (Coordinator), Ms. Veena (Nurse), Mr. Jitender, Ms. Mansi Bura, Ms. Meenu Marwah, Mr. Sachin</td></tr>
                     <tr><td><strong>Site Security Team</strong></td><td>Mr. Jitender (Team Leader — Site Security Head)</td></tr>
                   </tbody>
                 </table>
