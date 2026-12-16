@@ -119,7 +119,8 @@ const navItems = [
         label: 'MANDATORY DISCLOSURE', 
         to: '/mandatory-disclosure',
         children: [
-          { label: 'DISCLOSURE', to: '/mandatory-disclosure#disclosure' }
+          { label: 'DISCLOSURE', to: '/mandatory-disclosure#disclosure' },
+          { label: 'BOOK VENDORS LIST', to: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf', external: true }
         ]
       },
       { 
@@ -164,7 +165,6 @@ const navItems = [
       },
       { label: 'AGE CRITERIA', to: '/admission#age-criteria' },
       { label: 'REGISTRATION FORM', to: 'https://ahws.edu.in/ahwsedu-registation.php', external: true },
-      { label: 'BOOK VENDORS LIST', to: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf', external: true },
     ]
   },
   { 
@@ -307,16 +307,22 @@ export default function Header() {
                               <ul className="sub-dropdown-menu">
                                 {child.children.map(sub => (
                                   <li key={sub.label}>
-                                    <NavLink to={sub.to} className="sub-dropdown-item" onClick={() => {
-                                      setOpenDropdown(null);
-                                      const targetPath = sub.to.split('#')[0] || '/';
-                                        const currentPath = window.location.hash.replace('#', '').split('?')[0] || '/';
-                                        if (sub.to.includes('#') && currentPath === targetPath) {
-                                        const id = sub.to.split('#')[1];
-                                        const elem = document.getElementById(id);
-                                        if (elem) elem.scrollIntoView({ behavior: 'smooth' });
-                                      }
-                                    }}>{sub.label}</NavLink>
+                                    {sub.external ? (
+                                      <a href={sub.to} target="_blank" rel="noopener noreferrer" className="sub-dropdown-item" onClick={() => setOpenDropdown(null)}>
+                                        {sub.label}
+                                      </a>
+                                    ) : (
+                                      <NavLink to={sub.to} className="sub-dropdown-item" onClick={() => {
+                                        setOpenDropdown(null);
+                                        const targetPath = sub.to.split('#')[0] || '/';
+                                          const currentPath = window.location.hash.replace('#', '').split('?')[0] || '/';
+                                          if (sub.to.includes('#') && currentPath === targetPath) {
+                                          const id = sub.to.split('#')[1];
+                                          const elem = document.getElementById(id);
+                                          if (elem) elem.scrollIntoView({ behavior: 'smooth' });
+                                        }
+                                      }}>{sub.label}</NavLink>
+                                    )}
                                   </li>
                                 ))}
                               </ul>

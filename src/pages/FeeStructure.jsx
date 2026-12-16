@@ -104,7 +104,7 @@ const FEE_STRUCTURES = [
     id: 'xi-xii',
     tabLabel: 'Class XI - XII',
     classLabel: 'Class : XI - XII',
-    grandTotal: '1,66,050',
+    grandTotal: '1,74,300',
     groups: [
       {
         durationTotal: '₹ 725 / One time',
@@ -115,10 +115,11 @@ const FEE_STRUCTURES = [
         ],
       },
       {
-        durationTotal: '₹ 52,225 / Annual',
+        durationTotal: '₹ 60,475 / Annual',
         rows: [
           { particulars: 'Development Fee', amount: '₹ 10,725', periodicity: 'Annual', totalHead: '₹ 10,725' },
           { particulars: 'Annual Fee', amount: '₹ 39,000', periodicity: 'Annual', totalHead: '₹ 39,000' },
+          { particulars: 'Term Fee', amount: '₹ 8,250', periodicity: 'Annual', totalHead: '₹ 8,250' },
           { particulars: 'Exam Fee', amount: '₹ 500', periodicity: 'Annual', totalHead: '₹ 500' },
           { particulars: 'Library Fee', amount: '₹ 500', periodicity: 'Annual', totalHead: '₹ 500' },
           { particulars: 'Phy. Edu Fee', amount: '₹ 1,500', periodicity: 'Annual', totalHead: '₹ 1,500' },

@@ -265,7 +265,7 @@ export default function Admission() {
       {/* ── Age Criteria & Principal Video Section ── */}
       <section className="admission-video-section bg-light" id="age-criteria">
           <div className="container">
-            <h2 className="section-title">🎥 Age Criteria Explained by Principal Ma'am</h2>
+            <h2 className="section-title">🎥 Age Criteria Explained by the Principal</h2>
             <div className="divider-line" />
             <p className="process-intro" style={{ textAlign: 'center', maxWidth: '800px', margin: '0 auto 36px' }}>
               Watch <strong>Ms. Rachna Anand</strong> (Principal, AHWS) explain the age criteria, class eligibility guidelines and admission rules for the academic session.
@@ -448,7 +448,6 @@ export default function Admission() {
               { label: 'Official Offline Enquiry Form (PDF)', href: './documents%20website/Enquiry%20form%20-AHWS%20FINAL.pdf' },
               { label: 'AHWS - Registration Form', href: 'https://ahws.edu.in/ahwsedu-registation.php' },
               { label: 'A-9 Vendors List', href: 'https://ahws.edu.in/images/A-9-vendors-list.pdf' },
-              { label: 'List of Book Vendors 2026', href: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf' },
             ].map((doc, i) => (
               <a key={i} href={doc.href} target="_blank" rel="noopener noreferrer" className="doc-card">
                 <span className="doc-icon">📄</span>
