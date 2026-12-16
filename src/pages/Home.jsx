@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react'
+import { CLASS_OPTIONS } from '../constants/classes'
 import { Link } from 'react-router-dom'
 import { CampusVisitModal } from '../components/CampusVisitCTA'
 import '../components/CampusVisitCTA.css'
@@ -947,20 +948,9 @@ export default function Home() {
                 <label htmlFor="modal-class">Select Grade / Class <span style={{ color: '#e53e3e' }}>*</span></label>
                 <select id="modal-class" className="hf-input" required defaultValue="">
                   <option value="">Select Class</option>
-                  <option value="Nursery">Nursery</option>
-                  <option value="KG">Kindergarten</option>
-                  <option value="1">Class 1</option>
-                  <option value="2">Class 2</option>
-                  <option value="3">Class 3</option>
-                  <option value="4">Class 4</option>
-                  <option value="5">Class 5</option>
-                  <option value="6">Class 6</option>
-                  <option value="7">Class 7</option>
-                  <option value="8">Class 8</option>
-                  <option value="9">Class 9</option>
-                  <option value="10">Class 10</option>
-                  <option value="11">Class 11</option>
-                  <option value="12">Class 12</option>
+                  {CLASS_OPTIONS.map((c) => (
+                    <option key={c} value={c}>{c}</option>
+                  ))}
                 </select>
               </div>
 

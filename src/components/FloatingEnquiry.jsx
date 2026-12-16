@@ -1,4 +1,5 @@
 ﻿import { useState, useEffect } from 'react'
+import { CLASS_OPTIONS } from '../constants/classes'
 import './FloatingEnquiry.css'
 
 export default function FloatingEnquiry() {
@@ -74,10 +75,8 @@ export default function FloatingEnquiry() {
             <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" required pattern="[0-9]{10}" maxLength={10} className="fl-input" />
             <select name="studentClass" required defaultValue="" className="fl-input" aria-label="Select Class">
               <option value="">Select Class</option>
-              <option value="Nursery">Nursery</option>
-              <option value="KG">Kindergarten</option>
-              {[...Array(12)].map((_, i) => (
-                <option key={i + 1} value={`Class ${i + 1}`}>Class {i + 1}</option>
+              {CLASS_OPTIONS.map((c) => (
+                <option key={c} value={c}>{c}</option>
               ))}
             </select>
             <button type="submit" className="fl-submit" disabled={isSubmitting}>

@@ -1,4 +1,5 @@
 ﻿import { useState } from 'react'
+import { CLASS_OPTIONS } from '../constants/classes'
 import './Admission.css'
 import Popup from '../components/Popup'
 import PageBanner from '../components/PageBanner'
@@ -124,7 +125,7 @@ export default function Admission() {
                       <label htmlFor="adm-class">Select Class <span style={{ color: '#e74c3c' }}>*</span></label>
                       <select id="adm-class" name="class" value={form.class} onChange={handleChange} required className="form-input">
                         <option value="">Select Class</option>
-                        {['Nursery','Kindergarten (KG)','Class 1','Class 2','Class 3','Class 4','Class 5','Class 6','Class 7','Class 8','Class 9','Class 10','Class 11','Class 12'].map(c => (
+                        {CLASS_OPTIONS.map(c => (
                           <option key={c} value={c}>{c}</option>
                         ))}
                       </select>

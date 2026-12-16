@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { CLASS_OPTIONS } from '../constants/classes';
 import './CampusVisitCTA.css';
 
 export function CampusVisitModal({ isOpen, onClose }) {
@@ -53,10 +54,8 @@ export function CampusVisitModal({ isOpen, onClose }) {
             <label>Child's Grade/Class <span className="req">*</span></label>
             <select name="childGrade" required defaultValue="">
               <option value="" disabled>Select Grade</option>
-              <option value="Nursery">Nursery</option>
-              <option value="KG">Kindergarten</option>
-              {[...Array(12)].map((_, i) => (
-                <option key={i + 1} value={`Class ${i + 1}`}>Class {i + 1}</option>
+              {CLASS_OPTIONS.map((c) => (
+                <option key={c} value={c}>{c}</option>
               ))}
             </select>
           </div>
