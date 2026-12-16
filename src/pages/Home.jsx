@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from 'react'
 import { CLASS_OPTIONS } from '../constants/classes'
+import { submitQuickEnquiryToGoogleForm } from '../utils/googleForm'
 import { Link } from 'react-router-dom'
 import { CampusVisitModal } from '../components/CampusVisitCTA'
 import '../components/CampusVisitCTA.css'
@@ -915,6 +916,8 @@ export default function Home() {
                 const childName = form.elements['modal-childname'].value;
                 const phone = form.elements['modal-phone'].value;
                 const studentClass = form.elements['modal-class'].value;
+
+                submitQuickEnquiryToGoogleForm({ parentName, childName, phone, studentClass });
 
                 const msg = `Hello Academic Heights World School, I would like to enquire about admission for my child.\n\n*Enquiry Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nClass: ${studentClass}`;
                 
