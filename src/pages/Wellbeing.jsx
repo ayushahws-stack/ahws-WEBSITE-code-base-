@@ -194,12 +194,13 @@ export default function Wellbeing() {
         </div>
       </section>
       
-      {/* Counselling Team Highlight */}
-      <section className="counsellor-section" id="counselling-team">
-        <div className="container">
+      {/* Counselling Team & Parent Support (Unified Section) */}
+      <section className="counsellor-section" id="counselling">
+        <div className="container" id="counselling-team">
           <div className="counsellor-box">
-            <h2>Meet Our Wellness & Counselling Team</h2>
+            <h2>Meet Our Wellness &amp; Counselling Team</h2>
             <p>Our dedicated wellness and counselling team provides expert guidance to support emotional health, mindfulness and personal development for both learners and parents.</p>
+            <p>In today's fast-paced world, the need for counselling and emotional support for children is growing significantly. Academic pressure, peer influence and digital exposure can affect a child's confidence, emotional health and overall development. At AHWS, we believe a child's life is a triangle, with the child at the centre, the parents on one side, the school on the other and family values as the base.</p>
             
             <div className="counsellor-profiles">
               {counsellors.map((c, idx) => (
@@ -329,26 +330,7 @@ export default function Wellbeing() {
                 </div>
               ))}
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Counselling & Parent Support ── */}
-      <section className="counselling-section" id="counselling">
-        <div className="container">
-          <h2 className="section-title">Counselling &amp; Parent Support</h2>
-          <div className="divider-line" />
-          <p className="counselling-intro">
-            In today's fast-paced world, the need for counselling and emotional support for children is growing significantly. Academic pressure, peer influence and digital exposure can affect a child's confidence, emotional health and overall development. At AHWS, we believe a child's life is a triangle, with the child at the centre, the parents on one side, the school on the other and family values as the base.
-          </p>
-          <div className="counselling-grid">
-            <div className="counselling-profile-card">
-              <h3>Dr. Rashmi Bajaj Singh</h3>
-              <p className="counsellor-title">School Counsellor &amp; Parental Coach</p>
-              <p className="counsellor-exp">📅 28+ Years of Experience in Education &amp; Guidance</p>
-              <p className="counsellor-bio">A dedicated counsellor and parental coach supporting our learners' emotional and holistic development. Dr. Singh provides individual and group counselling sessions, storytelling activities and life-skill programmes.</p>
-            </div>
-            <div className="counselling-services">
+            <div className="counselling-services" style={{ marginTop: '36px', textAlign: 'left' }}>
               <div className="counselling-services-col">
                 <h4>🧒 How We Help Learners</h4>
                 <ul>
@@ -370,17 +352,6 @@ export default function Wellbeing() {
                   <li>✓ Confidence and adjustment support</li>
                 </ul>
               </div>
-            </div>
-            <div className="counselling-appointment">
-              <div className="appointment-icon">📋</div>
-              <h4>How to Book an Appointment</h4>
-              <p>Parents who wish to meet the counsellor may collect the <strong>Counselling Appointment Form</strong> from the school reception or download it from our website. Submit the completed form at the reception desk and we'll schedule your session.</p>
-              <div style={{ margin: '16px 0' }}>
-                <a href="./documents%20website/Enquiry%20form%20-AHWS%20FINAL.pdf" target="_blank" rel="noopener noreferrer" className="acad-download-btn" style={{ background: 'linear-gradient(135deg, var(--secondary), var(--accent))', color: 'var(--primary)', fontWeight: '800', display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '10px 22px', borderRadius: '50px' }}>
-                  📥 Download Form
-                </a>
-              </div>
-              <p className="counselling-tagline">Together, let's build emotionally strong, confident and happy children &amp; families.</p>
             </div>
           </div>
         </div>

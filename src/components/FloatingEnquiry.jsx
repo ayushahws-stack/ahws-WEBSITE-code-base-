@@ -2,6 +2,14 @@
 import { CLASS_OPTIONS } from '../constants/classes'
 import './FloatingEnquiry.css'
 
+const GOOGLE_FORM_ACTION =
+  'https://docs.google.com/forms/d/e/1FAIpQLScYtYi7u4514bdjnOAeMogiViWIqFQFkjgtpUoiY8sqtT13XQ/formResponse'
+
+const GOOGLE_FORM_CLASS_MAP = {
+  'Balvatika 1': 'Balvatika1',
+  'Balvatika 2': 'Balvatika2',
+}
+
 export default function FloatingEnquiry() {
   const [isOpen, setIsOpen] = useState(false)
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -16,7 +24,7 @@ export default function FloatingEnquiry() {
 
   // Auto-popup disabled - only opens when user clicks the floating button
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault()
     setIsSubmitting(true)
     
@@ -25,6 +33,22 @@ export default function FloatingEnquiry() {
     const childName = formData.get('childName')
     const phone = formData.get('phone')
     const studentClass = formData.get('studentClass')
+
+    const googleFormData = new FormData()
+    googleFormData.append('entry.1746095564', parentName)
+    googleFormData.append('entry.1028556660', childName)
+    googleFormData.append('entry.185158280', phone)
+    googleFormData.append('entry.1188368035', GOOGLE_FORM_CLASS_MAP[studentClass] || studentClass)
+
+    try {
+      await fetch(GOOGLE_FORM_ACTION, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: googleFormData,
+      })
+    } catch {
+      // Ignore opaque no-cors network errors
+    }
 
     let msg = `Hello Academic Heights World School, I would like to enquire about admission for my child.\n\n*Enquiry Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nClass: ${studentClass}`
 
@@ -59,7 +83,7 @@ export default function FloatingEnquiry() {
       <div className={`floating-panel ${isOpen ? 'open' : ''}`}>
         <div className="floating-panel-header">
           <h3>Quick Admission Enquiry</h3>
-          <p>Fill in your details and we'll get back to you within 24 hours.</p>
+          <p>Fill in your details and we'll get back to you ASAP.</p>
         </div>
 
         {submitted ? (
