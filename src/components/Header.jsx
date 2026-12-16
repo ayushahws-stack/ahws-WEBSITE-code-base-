@@ -240,7 +240,7 @@ export default function Header() {
         <div className="container nav-inner">
           <Link to="/" className="logo-link">
             <img
-              src="https://ahws.edu.in/images/logo.webp"
+              src={`${import.meta.env.BASE_URL}WEBSITE%20GALLERY/other%20images/AHWS%20logo.png`}
               alt="Academic Heights World School Logo"
               className="logo-img"
             />
