@@ -1,17 +1,7 @@
 import { useState } from 'react';
 import PageBanner from '../components/PageBanner';
+import { submitCareerApplicationToGoogleForm } from '../utils/googleForm';
 import './Careers.css';
-
-// Paste your Google Form formResponse URL & entry.<id> mappings below
-const GOOGLE_FORM_ACTION = '';
-const GOOGLE_FORM_ENTRIES = {
-  fullName: '',
-  email: '',
-  phone: '',
-  position: '',
-  coverLetter: '',
-  resumeLink: '',
-};
 
 export default function Careers() {
   const [submitted, setSubmitted] = useState(false);
@@ -28,34 +18,19 @@ export default function Careers() {
     setForm({ ...form, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
-    if (GOOGLE_FORM_ACTION) {
-      const fd = new FormData();
-      Object.entries(GOOGLE_FORM_ENTRIES).forEach(([key, entryId]) => {
-        if (entryId && form[key]) fd.append(entryId, form[key]);
-      });
-      try {
-        await fetch(GOOGLE_FORM_ACTION, {
-          method: 'POST',
-          mode: 'no-cors',
-          body: fd,
-        });
-      } catch {
-        // Ignore opaque no-cors network errors
-      }
-    } else {
-      const msg =
-        `Hello AHWS Team,\n\n*Career Application*\n` +
-        `• *Full Name:* ${form.fullName}\n` +
-        `• *Email Address:* ${form.email}\n` +
-        `• *Phone Number:* ${form.phone}\n` +
-        `• *Position Applied For:* ${form.position}\n` +
-        (form.coverLetter ? `• *Brief Cover Letter:* ${form.coverLetter}\n` : '') +
-        (form.resumeLink ? `• *Resume Link:* ${form.resumeLink}` : '');
-      const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`;
-      window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-    }
+    submitCareerApplicationToGoogleForm(form);
+    const msg =
+      `Hello AHWS Team,\n\n*Career Application*\n` +
+      `• *Full Name:* ${form.fullName}\n` +
+      `• *Email Address:* ${form.email}\n` +
+      `• *Phone Number:* ${form.phone}\n` +
+      `• *Position Applied For:* ${form.position}\n` +
+      (form.coverLetter ? `• *Brief Cover Letter:* ${form.coverLetter}\n` : '') +
+      (form.resumeLink ? `• *Resume Link:* ${form.resumeLink}` : '');
+    const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`;
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     setSubmitted(true);
     setTimeout(() => setSubmitted(false), 5000);
     setForm({
