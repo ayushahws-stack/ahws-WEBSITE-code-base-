@@ -217,6 +217,13 @@ export default function Header() {
             </a>
           </div>
           <div className="topbar-center">
+            <button
+              type="button"
+              className="topbar-tour-btn"
+              onClick={() => setShowVisitModal(true)}
+            >
+              📅 Schedule Your Tour
+            </button>
             <Link
               to="/admission"
               className="blink-badge"

@@ -660,3 +660,36 @@ li:last-child > .dropdown-item {
 .nav-list > .nav-item:nth-last-child(-n+5) .has-sub-dropdown:hover > .sub-dropdown-menu {
   transform: translateX(0);
 }
+
+/* Topbar center Schedule Your Tour button */
+.topbar-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.topbar-tour-btn {
+  background: rgba(255, 199, 0, 0.16);
+  color: var(--secondary);
+  border: 1px solid rgba(255, 199, 0, 0.45);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  font-family: var(--font-main);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  transition: background-color 0.22s ease, color 0.22s ease, transform 0.22s ease;
+}
+
+.topbar-tour-btn:hover {
+  background: var(--secondary);
+  color: var(--primary);
+  transform: translateY(-1px);
+}
