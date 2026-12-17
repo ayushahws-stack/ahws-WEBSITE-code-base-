@@ -9,7 +9,6 @@ export default function Alumni() {
     contactNumber: '',
     email: '',
     passingYear: '',
-    schoolName: '',
     occupation: '',
     currentAddress: '',
   })
@@ -29,7 +28,6 @@ export default function Alumni() {
       `• *Contact Number:* ${form.contactNumber}\n` +
       `• *Email Address:* ${form.email}\n` +
       `• *Passing Year:* ${form.passingYear}\n` +
-      `• *School Name:* ${form.schoolName}\n` +
       `• *Occupation:* ${form.occupation}\n` +
       `• *Current Address:* ${form.currentAddress}`
     const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`
@@ -41,7 +39,6 @@ export default function Alumni() {
       contactNumber: '',
       email: '',
       passingYear: '',
-      schoolName: '',
       occupation: '',
       currentAddress: '',
     })
@@ -144,21 +141,6 @@ export default function Alumni() {
                           <option key={y} value={y}>{y}</option>
                         ))}
                       </select>
-                    </div>
-
-                    {/* School Name */}
-                    <div className="alumni-form-group">
-                      <label htmlFor="schoolName">School Name *</label>
-                      <input
-                        id="schoolName"
-                        type="text"
-                        name="schoolName"
-                        value={form.schoolName}
-                        onChange={handleChange}
-                        placeholder="Enter your school name"
-                        required
-                        className="alumni-input"
-                      />
                     </div>
 
                     {/* Occupation */}
