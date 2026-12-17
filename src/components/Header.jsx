@@ -193,6 +193,14 @@ export default function Header() {
   useEffect(() => {
     setMobileOpen(false)
     setOpenDropdown(null)
+    const params = new window.URLSearchParams(window.location.search)
+    if (
+      params.get('tour') === 'open' ||
+      params.get('schedule-tour') === '1' ||
+      window.location.hash === '#schedule-tour'
+    ) {
+      setShowVisitModal(true)
+    }
   }, [location])
 
   return (
