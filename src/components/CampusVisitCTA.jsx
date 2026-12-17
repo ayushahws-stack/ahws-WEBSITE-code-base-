@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { CLASS_OPTIONS } from '../constants/classes';
+import { submitScheduleTourToGoogleForm } from '../utils/googleForm';
 import './CampusVisitCTA.css';
 
 export function CampusVisitModal({ isOpen, onClose }) {
@@ -17,6 +18,8 @@ export function CampusVisitModal({ isOpen, onClose }) {
     const phone = formData.get('phone');
     const childGrade = formData.get('childGrade');
     const visitDate = formData.get('visitDate');
+
+    submitScheduleTourToGoogleForm({ parentName, childName, phone, childGrade, visitDate });
 
     const msg = `Hello Academic Heights World School, I would like to book a campus visit.\n\n*Booking Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nChild's Grade: ${childGrade}\nPreferred Date: ${visitDate}`;
     
