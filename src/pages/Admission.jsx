@@ -50,6 +50,7 @@ export default function Admission() {
                 src="https://www.youtube.com/embed/y9Ew2QONNPQ"
                 title="AHWS Principal Explaining Age Criteria"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
               ></iframe>
             </div>
@@ -58,6 +59,15 @@ export default function Admission() {
                 <h4>Age Criteria Guidelines 2027–28</h4>
                 <p>Official video explanation by Principal Ms. Rachna Anand</p>
               </div>
+              <a
+                href="https://www.youtube.com/watch?v=y9Ew2QONNPQ"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-outline-ahws"
+                style={{ whiteSpace: 'nowrap' }}
+              >
+                Watch on YouTube ↗
+              </a>
             </div>
           </div>
 
