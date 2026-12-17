@@ -612,6 +612,7 @@ export default function Home() {
                   title="Academic Heights World School 360° Virtual Tour Preview"
                   className="infra-vt-iframe"
                   loading="lazy"
+                  scrolling="no"
                   allowFullScreen
                   allow="xr-spatial-tracking; gyroscope; accelerometer; fullscreen"
                 />
