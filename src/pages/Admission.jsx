@@ -12,7 +12,7 @@ export default function Admission() {
       num: '03', 
       title: 'Registration', 
       desc: 'Complete the registration with accurate information and required documents.',
-      link: 'https://ahws.edu.in/ahwsedu-registation.php',
+      link: '#registration-form',
       linkText: 'AHWS - Registration Form',
     },
     { num: '04', title: 'Interactive Session', desc: 'Connect with Counsellors / Educators to understand the school better.' },
