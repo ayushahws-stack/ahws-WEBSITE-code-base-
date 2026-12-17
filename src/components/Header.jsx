@@ -280,8 +280,8 @@ export default function Header() {
                       {item.label} <span className="chevron">▾</span>
                     </button>
                   )}
-                    {item.children && openDropdown === item.label && (
-                      <ul className="dropdown-menu">
+                    {item.children && (
+                      <ul className={`dropdown-menu ${openDropdown === item.label ? 'is-open' : ''}`}>
                         {item.children.map((child) => (
                           <li key={child.label} className={child.children ? 'has-sub-dropdown' : ''}>
                             {child.external ? (

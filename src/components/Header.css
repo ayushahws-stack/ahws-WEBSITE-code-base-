@@ -585,3 +585,78 @@ li:last-child > .dropdown-item {
 .mobile-book-visit-btn:active {
   transform: scale(0.98);
 }
+
+/* Smooth gliding nav & dropdown transitions */
+.nav-link,
+.nav-btn {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover,
+.nav-btn:hover,
+.nav-link.active {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(255, 199, 0, 0.25);
+}
+
+.chevron {
+  display: inline-block;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-item:hover > .nav-link .chevron,
+.nav-item:hover > .nav-btn .chevron,
+.nav-item:focus-within > .nav-link .chevron,
+.nav-item:focus-within > .nav-btn .chevron {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(10px) scale(0.98);
+  transform-origin: top left;
+  animation: none;
+  transition: opacity 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.26s;
+}
+
+.dropdown-menu.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+}
+
+.dropdown-item,
+.sub-dropdown-item {
+  transition: background-color 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    padding-left 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.24s ease;
+}
+
+.sub-dropdown-menu {
+  pointer-events: none;
+  transform: translateX(-8px);
+  transition: opacity 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.26s;
+}
+
+.has-sub-dropdown:hover > .sub-dropdown-menu {
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+.nav-list > .nav-item:nth-last-child(-n+5) .sub-dropdown-menu {
+  transform: translateX(8px);
+}
+
+.nav-list > .nav-item:nth-last-child(-n+5) .has-sub-dropdown:hover > .sub-dropdown-menu {
+  transform: translateX(0);
+}
