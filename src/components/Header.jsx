@@ -148,7 +148,7 @@ const navItems = [
         label: 'ADMISSION PROCESS', 
         to: '/admission',
         children: [
-          { label: 'ENQUIRY FORM', to: '/admission#admission-journey' },
+          { label: 'REGISTRATION FORM', to: '/admission#registration-form' },
           { label: 'AGE CRITERIA', to: '/admission#age-criteria' },
           { label: '6-STEP PROCESS', to: '/admission#admission-process' },
           { label: 'TRANSPORT', to: '/admission#transport' },

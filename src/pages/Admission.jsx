@@ -1,36 +1,10 @@
-﻿import { useState } from 'react'
-import { CLASS_OPTIONS } from '../constants/classes'
-import './Admission.css'
-import Popup from '../components/Popup'
-import PageBanner from '../components/PageBanner'
+﻿import PageBanner from '../components/PageBanner'
 import CampusVisitCTA from '../components/CampusVisitCTA'
 import FAQ from '../components/FAQ'
+import RegistrationForm from '../components/RegistrationForm'
+import './Admission.css'
 
 export default function Admission() {
-  const [form, setForm] = useState({
-    parentname: '', class: '', city: '', studentname: '', phone: '', email: '',
-    dob: '', gender: '', category: '', prevschool: '',
-    fathername: '', mothername: '', fatherjob: '', motherjob: '',
-    address: '', income: '', source: '', otherSource: ''
-  })
-  const [status, setStatus] = useState('')
-  const [showPopup, setShowPopup] = useState(false)
-
-  const handleChange = e => setForm({ ...form, [e.target.name]: e.target.value })
-
-  const handleSubmit = e => {
-    e.preventDefault()
-    setStatus('Sending...')
-    setTimeout(() => {
-      setStatus('')
-      setShowPopup(true)
-      setForm({ parentname: '', class: '', city: '', studentname: '', phone: '', email: '',
-        dob: '', gender: '', category: '', prevschool: '',
-        fathername: '', mothername: '', fatherjob: '', motherjob: '',
-        address: '', income: '', source: '', otherSource: '' })
-    }, 1500)
-  }
-
     const steps = [
     { num: '01', title: 'Online Enquiry', desc: 'Fill in the online enquiry form on our website to begin the admission journey at AHWS.' },
     { num: '02', title: 'Campus Visit', desc: 'Experience our campus, facilities and vibrant learning environment firsthand.' },
@@ -50,214 +24,13 @@ export default function Admission() {
     <main className="admission-page">
       <PageBanner title="Admission Process" image="./new images/School/Campus/624A2934.jpg" />
 
-      {/* Enquiry + Video */}
+      {/* Registration + Video */}
       <section className="admission-main" id="admission-journey">
         <div className="container">
           <h2 className="section-title">Begin Your AHWS Admission Journey</h2>
           <div className="divider-line" />
           <div className="admission-grid">
-
-
-            {/* Form */}
-            <div className="admission-form-wrap" id="enquiry-form">
-              <h3 className="form-heading" style={{ marginBottom: '32px' }}>
-                Admission Enquiry Form
-              </h3>
-              {status && <div className="form-success">{status}</div>}
-              <form onSubmit={handleSubmit} className="enq-form">
-                
-                {/* Section 1: Student Details */}
-                <div className="form-section">
-                  <h4>1. Learner Details</h4>
-                  <div className="form-row">
-                    <div className="form-group">
-                      <label htmlFor="adm-studentname">Child's Full Name <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <input
-                        id="adm-studentname"
-                        type="text" name="studentname" value={form.studentname}
-                        onChange={handleChange} placeholder="Full Name" required
-                        className="form-input"
-                      />
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="adm-dob">Date of Birth <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <input
-                        id="adm-dob"
-                        type="date" name="dob" value={form.dob || ''}
-                        onChange={handleChange} required
-                        className="form-input"
-                      />
-                    </div>
-                  </div>
-                  <div className="form-row-3">
-                    <div className="form-group">
-                      <label htmlFor="adm-gender">Gender <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <select id="adm-gender" name="gender" value={form.gender || ''} onChange={handleChange} required className="form-input">
-                        <option value="">Select Gender</option>
-                        <option value="Male">Male</option>
-                        <option value="Female">Female</option>
-                        <option value="Other">Other</option>
-                      </select>
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="adm-category">Category <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <select id="adm-category" name="category" value={form.category || ''} onChange={handleChange} required className="form-input">
-                        <option value="">Select Category</option>
-                        <option value="General">General</option>
-                        <option value="SC">SC</option>
-                        <option value="ST">ST</option>
-                        <option value="OBC">OBC</option>
-                        <option value="EWS">EWS</option>
-                        <option value="PWD">PWD</option>
-                      </select>
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="adm-class">Select Class <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <select id="adm-class" name="class" value={form.class} onChange={handleChange} required className="form-input">
-                        <option value="">Select Class</option>
-                        {CLASS_OPTIONS.map(c => (
-                          <option key={c} value={c}>{c}</option>
-                        ))}
-                      </select>
-                    </div>
-                  </div>
-                  <div className="form-row" style={{ gridTemplateColumns: '1fr' }}>
-                    <div className="form-group">
-                      <label htmlFor="adm-prevschool">Previous School &amp; Class <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <input
-                        id="adm-prevschool"
-                        type="text" name="prevschool" value={form.prevschool || ''}
-                        onChange={handleChange} placeholder="e.g. ABC School, Class 2" required
-                        className="form-input"
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                {/* Section 2: Parent Details */}
-                <div className="form-section">
-                  <h4>2. Parents / Guardian Details</h4>
-                  <div className="form-row">
-                    <div className="form-group">
-                      <label htmlFor="adm-fathername">Father's Name <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <input
-                        id="adm-fathername"
-                        type="text" name="fathername" value={form.fathername || ''}
-                        onChange={handleChange} placeholder="Father's Full Name" required
-                        className="form-input"
-                      />
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="adm-mothername">Mother's Name <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <input
-                        id="adm-mothername"
-                        type="text" name="mothername" value={form.mothername || ''}
-                        onChange={handleChange} placeholder="Mother's Full Name" required
-                        className="form-input"
-                      />
-                    </div>
-                  </div>
-                  <div className="form-row">
-                    <div className="form-group">
-                      <label htmlFor="adm-fatherjob">Father's Designation / Office Address</label>
-                      <input
-                        id="adm-fatherjob"
-                        type="text" name="fatherjob" value={form.fatherjob || ''}
-                        onChange={handleChange} placeholder="Designation &amp; Address"
-                        className="form-input"
-                      />
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="adm-motherjob">Mother's Designation / Office Address</label>
-                      <input
-                        id="adm-motherjob"
-                        type="text" name="motherjob" value={form.motherjob || ''}
-                        onChange={handleChange} placeholder="Designation &amp; Address"
-                        className="form-input"
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                {/* Section 3: Contact & Income */}
-                <div className="form-section">
-                  <h4>3. Contact &amp; Income Details</h4>
-                  <div className="form-row">
-                    <div className="form-group">
-                      <label htmlFor="adm-phone">Mobile Number <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <div className="phone-input-group">
-                        <span className="phone-prefix">+91</span>
-                        <input
-                          id="adm-phone"
-                          type="tel" name="phone" value={form.phone}
-                          onChange={handleChange} placeholder="Phone Number" required
-                          pattern="[0-9]{10}" maxLength={10}
-                          className="form-input phone-input"
-                        />
-                      </div>
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="adm-email">Email Address <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <input
-                        id="adm-email"
-                        type="email" name="email" value={form.email}
-                        onChange={handleChange} placeholder="Email Address" required
-                        className="form-input"
-                      />
-                    </div>
-                  </div>
-                  <div className="form-group">
-                    <label htmlFor="adm-address">Residential Address <span style={{ color: '#e74c3c' }}>*</span></label>
-                    <textarea
-                      id="adm-address"
-                      name="address" value={form.address || ''}
-                      onChange={handleChange} placeholder="Complete Residential Address" required
-                      rows="2" className="form-input"
-                    ></textarea>
-                  </div>
-                  <div className="form-row">
-                    <div className="form-group">
-                      <label htmlFor="adm-income">Gross Family Income Per Annum</label>
-                      <input
-                        id="adm-income"
-                        type="text" name="income" value={form.income || ''}
-                        onChange={handleChange} placeholder="Annual Family Income"
-                        className="form-input"
-                      />
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="adm-source">How did you hear about AHWS? <span style={{ color: '#e74c3c' }}>*</span></label>
-                      <select id="adm-source" name="source" value={form.source || ''} onChange={handleChange} required className="form-input">
-                        <option value="">Select Option</option>
-                        <option value="Social Media">Social Media</option>
-                        <option value="Newspaper">Newspaper</option>
-                        <option value="Friends/Family">Friends / Family</option>
-                        <option value="Flyers/Banners">Flyers / Banners</option>
-                        <option value="Other">Other</option>
-                      </select>
-                      {form.source === 'Other' && (
-                        <input
-                          type="text"
-                          name="otherSource"
-                          value={form.otherSource || ''}
-                          onChange={handleChange}
-                          placeholder="Please specify"
-                          className="form-input"
-                          style={{ marginTop: '10px' }}
-                          required
-                        />
-                      )}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="submit-btn-wrapper">
-                  <button type="submit" className="btn-primary-ahws submit-btn" disabled={status === 'Sending...'}>
-                    {status === 'Sending...' ? '⏳ Sending...' : 'Submit Admission Enquiry'}
-                  </button>
-                </div>
-              </form>
-            </div>
+            <RegistrationForm />
           </div>
         </div>
       </section>
@@ -458,14 +231,6 @@ export default function Admission() {
           </div>
         </div>
       </section>
-
-      <Popup 
-        isOpen={showPopup} 
-        onClose={() => setShowPopup(false)}
-        title="Application Received"
-        message="Thank you! We have successfully received your admission enquiry. A counsellor will reach out to guide you through the next steps."
-        buttonText="Done"
-      />
     </main>
   )
 }
