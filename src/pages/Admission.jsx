@@ -220,27 +220,6 @@ export default function Admission() {
           <FAQ />
         </div>
       </section>
-
-      {/* Important Links */}
-      <section className="admission-links" id="documents">
-        <div className="container">
-          <h2 className="section-title">Important Documents</h2>
-          <div className="divider-line" />
-          <div className="docs-grid">
-            {[
-              { label: 'Official Offline Enquiry Form (PDF)', href: './documents%20website/Enquiry%20form%20-AHWS%20FINAL.pdf' },
-              { label: 'AHWS - Registration Form', href: 'https://ahws.edu.in/ahwsedu-registation.php' },
-              { label: 'A-9 Vendors List', href: 'https://ahws.edu.in/images/A-9-vendors-list.pdf' },
-            ].map((doc, i) => (
-              <a key={i} href={doc.href} target="_blank" rel="noopener noreferrer" className="doc-card">
-                <span className="doc-icon">📄</span>
-                <span className="doc-label">{doc.label}</span>
-                <span className="doc-arrow">↗</span>
-              </a>
-            ))}
-          </div>
-        </div>
-      </section>
     </main>
   )
 }
