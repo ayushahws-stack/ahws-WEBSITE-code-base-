@@ -1,8 +1,17 @@
 import { useState, useEffect } from 'react';
 import { CLASS_OPTIONS } from '../constants/classes';
 
-const REGISTRATION_PAGE_URL = 'https://ahws.edu.in/old/ahwsedu-registation-copy.php';
-const REGISTRATION_SUBMIT_URL = 'https://ahws.edu.in/old/ahwsedu_registation_form_submit.php';
+function getRegistrationUrls() {
+  const origin = window.location.origin;
+  const isAhwsOrigin = /^https:\/\/(www\.)?ahws\.edu\.in$/i.test(origin);
+  const baseOrigin = isAhwsOrigin ? origin : 'https://ahws.edu.in';
+  return {
+    isAhwsOrigin,
+    pageUrl: `${baseOrigin}/old/ahwsedu-registation-copy.php`,
+    submitUrl: `${baseOrigin}/old/ahwsedu_registation_form_submit.php`,
+    pdfBaseUrl: `${baseOrigin}/old/pdfs`,
+  };
+}
 const PAYMENT_QR_URL = 'https://ahws.edu.in/old/uploads/scanner_ahws.png';
 const MAX_IMAGE_BYTES = 1 * 1024 * 1024;
 
@@ -180,9 +189,10 @@ export default function RegistrationForm() {
   const [successData, setSuccessData] = useState(null);
 
   useEffect(() => {
-    if (window.location.origin !== 'https://ahws.edu.in') return undefined;
+    const { isAhwsOrigin, pageUrl } = getRegistrationUrls();
+    if (!isAhwsOrigin) return undefined;
     let cancelled = false;
-    fetch(REGISTRATION_PAGE_URL)
+    fetch(pageUrl)
       .then((res) => res.text())
       .then((html) => {
         if (cancelled) return;
@@ -199,10 +209,21 @@ export default function RegistrationForm() {
     };
   }, []);
 
+  const closePaymentModal = () => {
+    setShowPaymentModal(false);
+    setFiles((prev) => ({ ...prev, payment_screenshot: null }));
+    setErrors((prev) => {
+      if (!prev.payment_screenshot) return prev;
+      const copy = { ...prev };
+      delete copy.payment_screenshot;
+      return copy;
+    });
+  };
+
   useEffect(() => {
     const onEsc = (e) => {
       if (e.key === 'Escape' && showPaymentModal && !submitting) {
-        setShowPaymentModal(false);
+        closePaymentModal();
       }
     };
     window.addEventListener('keydown', onEsc);
@@ -380,11 +401,11 @@ export default function RegistrationForm() {
     fd.append('signature_father', files.signature_father);
     fd.append('payment_screenshot', files.payment_screenshot);
 
-    const isSameOrigin = window.location.origin === 'https://ahws.edu.in';
+    const { isAhwsOrigin, submitUrl, pdfBaseUrl } = getRegistrationUrls();
 
     try {
-      if (isSameOrigin) {
-        const res = await fetch(REGISTRATION_SUBMIT_URL, {
+      if (isAhwsOrigin) {
+        const res = await fetch(submitUrl, {
           method: 'POST',
           body: fd,
         });
@@ -393,7 +414,7 @@ export default function RegistrationForm() {
           setShowPaymentModal(false);
           setSuccessData({
             regNumber: data.reg_number || '',
-            pdfUrl: data.reg_number ? `https://ahws.edu.in/old/pdfs/${data.reg_number}.pdf` : '',
+            pdfUrl: data.reg_number ? `${pdfBaseUrl}/${data.reg_number}.pdf` : '',
           });
           setForm(createInitialForm());
           setFiles({ student_photo: null, signature_mother: null, signature_father: null, payment_screenshot: null });
@@ -402,10 +423,9 @@ export default function RegistrationForm() {
           setErrors((prev) => ({ ...prev, payment_screenshot: data.message || 'Submission failed. Please verify details and try again.' }));
         }
       } else {
-        await fetch(REGISTRATION_SUBMIT_URL, {
+        await fetch(submitUrl, {
           method: 'POST',
           mode: 'no-cors',
-          keepalive: true,
           body: fd,
         });
         setShowPaymentModal(false);
@@ -1401,7 +1421,7 @@ export default function RegistrationForm() {
       {showPaymentModal && (
         <div
           className="reg-modal-backdrop"
-          onClick={() => !submitting && setShowPaymentModal(false)}
+          onClick={() => !submitting && closePaymentModal()}
         >
           <div
             className="reg-modal-card"
@@ -1447,7 +1467,7 @@ export default function RegistrationForm() {
               <button
                 type="button"
                 className="reg-cancel-btn"
-                onClick={() => setShowPaymentModal(false)}
+                onClick={closePaymentModal}
                 disabled={submitting}
               >
                 Cancel
