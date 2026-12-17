@@ -7,6 +7,9 @@ const SCHEDULE_TOUR_FORM_ACTION =
 const CAREERS_FORM_ACTION =
   'https://docs.google.com/forms/d/e/1FAIpQLSevt7PPfq78IPts5D3tClZg80xHxwc_o55FSiiLuHJce0IqBQ/formResponse'
 
+const ALUMNI_FORM_ACTION =
+  'https://docs.google.com/forms/d/e/1FAIpQLSdDFnMQujxb2lcnBGjM6kHClIq7oUdrTeF_FdYjBPtUwE1__Q/formResponse'
+
 const QUICK_ENQUIRY_CLASS_MAP = {
   'Balvatika 1': 'Balvatika1',
   'Balvatika 2': 'Balvatika2',
@@ -87,5 +90,26 @@ export function submitCareerApplicationToGoogleForm({
     'entry.1304400685': position,
     'entry.1490396228': (coverLetter || '').trim() || 'N/A',
     'entry.775873907': (resumeLink || '').trim() || 'Not Provided',
+  })
+}
+
+/**
+ * Submit Alumni Network registration fields to the linked Google Form.
+ */
+export function submitAlumniToGoogleForm({
+  fullName,
+  contactNumber,
+  email,
+  passingYear,
+  occupation,
+  currentAddress,
+}) {
+  return postToGoogleForm(ALUMNI_FORM_ACTION, {
+    'entry.429796437': fullName,
+    'entry.1983886470': contactNumber,
+    'entry.955159003': email,
+    'entry.1298073297': passingYear,
+    'entry.939207408': occupation,
+    'entry.44487655': currentAddress,
   })
 }

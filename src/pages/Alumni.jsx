@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './Alumni.css'
 import PageBanner from '../components/PageBanner'
 import Popup from '../components/Popup'
+import { submitAlumniToGoogleForm } from '../utils/googleForm'
 
 export default function Alumni() {
   const [form, setForm] = useState({
@@ -22,6 +23,7 @@ export default function Alumni() {
   const handleSubmit = (e) => {
     e.preventDefault()
     setStatus('Submitting...')
+    submitAlumniToGoogleForm(form)
     const msg =
       `Hello AHWS Team,\n\n*Alumni Network Registration*\n` +
       `• *Full Name:* ${form.fullName}\n` +
