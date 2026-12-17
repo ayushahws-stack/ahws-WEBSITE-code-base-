@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { CLASS_OPTIONS } from '../constants/classes';
 
+const REGISTRATION_PAGE_URL = 'https://ahws.edu.in/old/ahwsedu-registation-copy.php';
 const REGISTRATION_SUBMIT_URL = 'https://ahws.edu.in/old/ahwsedu_registation_form_submit.php';
 const PAYMENT_QR_URL = 'https://ahws.edu.in/old/uploads/scanner_ahws.png';
 const MAX_IMAGE_BYTES = 1 * 1024 * 1024;
@@ -95,6 +96,10 @@ function calculateAgeAsOfRef(d, m, y) {
     months += 12;
   }
 
+  if (years < 0) {
+    return { years: '', months: '', days: '' };
+  }
+
   return {
     years: String(years),
     months: months < 10 && months >= 0 ? `0${months}` : String(months),
@@ -112,6 +117,7 @@ function validateImageFile(file) {
 function createInitialForm() {
   return {
     date: getTodayFormatted(),
+    reg_number: '',
     reg_class: '',
     student_name: '',
     dob_date: '',
@@ -172,6 +178,26 @@ export default function RegistrationForm() {
   const [showPaymentModal, setShowPaymentModal] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [successData, setSuccessData] = useState(null);
+
+  useEffect(() => {
+    if (window.location.origin !== 'https://ahws.edu.in') return undefined;
+    let cancelled = false;
+    fetch(REGISTRATION_PAGE_URL)
+      .then((res) => res.text())
+      .then((html) => {
+        if (cancelled) return;
+        const match = html.match(/id="reg_number"[^>]*value="([^"]+)"/);
+        if (match?.[1]) {
+          setForm((prev) => ({ ...prev, reg_number: match[1] }));
+        }
+      })
+      .catch(() => {
+        // Fallback when registration number cannot be prefetched
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   useEffect(() => {
     const onEsc = (e) => {
@@ -282,8 +308,8 @@ export default function RegistrationForm() {
       }
     });
 
-    if (!isValidCalendarDate(form.dob_date, form.dob_month, form.dob_year)) {
-      nextErrors.dob_date = 'Valid Date of Birth required';
+    if (!isValidCalendarDate(form.dob_date, form.dob_month, form.dob_year) || form.age_years === '') {
+      nextErrors.dob_date = 'Valid Date of Birth (on or before 31.03.2027) required';
     }
 
     REQUIRED_RADIO_FIELDS.forEach((field) => {
@@ -476,6 +502,18 @@ export default function RegistrationForm() {
                 />
               </div>
               <div className="form-group">
+                <label htmlFor="reg-reg_number">Registration Number</label>
+                <input
+                  id="reg-reg_number"
+                  type="text"
+                  name="reg_number"
+                  value={form.reg_number}
+                  placeholder="Auto-assigned on submit"
+                  readOnly
+                  className="form-input reg-readonly"
+                />
+              </div>
+              <div className="form-group" style={{ gridColumn: '1 / -1' }}>
                 <label htmlFor="reg-reg_class">
                   Registration for Class <span className="reg-req">*</span>
                 </label>
