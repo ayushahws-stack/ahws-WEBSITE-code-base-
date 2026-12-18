@@ -558,7 +558,7 @@ export default function Home() {
               Learn • Explore • Lead • Thrive
             </div>
             <h1 className="hero-main-title">
-              Choosing the right school is one of the most important decisions
+              Choosing the right school is one of the most important decision
             </h1>
             <p className="hero-description">
               At Academic Heights World School, we nurture curious, confident and grounded learners through conceptual, experiential and competency-based education.
