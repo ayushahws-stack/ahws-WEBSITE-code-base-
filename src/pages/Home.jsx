@@ -528,7 +528,7 @@ export default function Home() {
                 onPlay={() => setIsPlaying(true)}
                 onPause={() => setIsPlaying(false)}
               >
-                <source src="https://ahws.edu.in/images/world-school.mp4" type="video/mp4" />
+                <source src="https://ahws.edu.in/newsite/wp-content/uploads/2026/12/world-school.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
               <div className="hero-video-controls-overlay">
@@ -558,7 +558,7 @@ export default function Home() {
               Learn • Explore • Lead • Thrive
             </div>
             <h1 className="hero-main-title">
-              Choosing the right school is one of the most important decision
+              Choosing the right school is one of the most important decisions
             </h1>
             <p className="hero-description">
               At Academic Heights World School, we nurture curious, confident and grounded learners through conceptual, experiential and competency-based education.

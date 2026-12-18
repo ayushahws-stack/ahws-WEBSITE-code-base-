@@ -129,7 +129,7 @@ export default function About() {
                   src="./new images/School/Campus/School.png" 
                   alt="Academic Heights World School Campus Heritage" 
                   loading="lazy" 
-                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "https://ahws.edu.in/images/about-us-amination.gif"; }}
+                  onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = "./new images/School/AHWS.png"; }}
                 />
               </div>
             </div>
@@ -260,7 +260,7 @@ export default function About() {
             <div className="app360-image">
               <div className="app360-video-wrap" style={{ marginBottom: '20px' }}>
                 <video
-                  src="https://ahws.edu.in/images/360-App-Video-Final-1-1.mp4"
+                  src="https://ahws.edu.in/newsite/wp-content/uploads/2026/12/360-App-Video-Final-1-1.mp4"
                   title="AHWS 360 Parent Communication App Demonstration"
                   aria-label="Video demonstrating the features of the AHWS 360 mobile app for parents"
                   autoPlay

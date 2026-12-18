@@ -10,10 +10,13 @@ export default function Footer() {
           <div className="footer-brand">
             <Link to="/">
               <img
-                src="https://ahws.edu.in/images/ahws-footer-logo.png"
+                src="https://ahws.edu.in/newsite/wp-content/uploads/2026/12/AHWS-Logo.webp"
                 alt="AHWS Logo"
                 className="footer-logo"
-                onError={e => { e.target.src = 'https://ahws.edu.in/images/logo.webp' }}
+                onError={e => {
+                  e.currentTarget.onerror = null;
+                  e.currentTarget.src = `${import.meta.env.BASE_URL}WEBSITE%20GALLERY/other%20images/AHWS%20logo.png`;
+                }}
               />
             </Link>
             <p className="footer-desc">

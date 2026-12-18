@@ -87,7 +87,7 @@ export default function MandatoryDisclosure() {
                   <tr><td>3</td><td>LIST OF SCHOOL MANAGEMENT COMMITTEE (SMC)</td><td><a href="./documents%20website/AHWS%20Mandatory%20disclosures/List%20of%20SMC.pdf" target="_blank" rel="noopener noreferrer" className="md-link">View Document</a></td></tr>
                   <tr><td>4</td><td>LIST OF PARENTS TEACHERS ASSOCIATION (PTA) MEMBERS</td><td><a href="./documents%20website/AHWS%20Mandatory%20disclosures/List%20of%20PTA%20MEMBERS.pdf" target="_blank" rel="noopener noreferrer" className="md-link">View Document</a></td></tr>
                   <tr><td>5</td><td>LAST THREE-YEAR RESULT OF THE BOARD EXAMINATION AS PER APPLICABILITY</td><td><a href="./documents%20website/AHWS%20Mandatory%20disclosures/Last_Three_Years_CBSE_Result.pdf" target="_blank" rel="noopener noreferrer" className="md-link">View Document</a></td></tr>
-                  <tr><td>6</td><td>LIST OF BOOK VENDORS (2026)</td><td><a href="https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf" target="_blank" rel="noopener noreferrer" className="md-link">View Document</a></td></tr>
+                  <tr><td>6</td><td>LIST OF BOOK VENDORS (2026)</td><td><a href="https://ahws.edu.in/newsite/wp-content/uploads/2026/12/book-vendors-list-2026.pdf" target="_blank" rel="noopener noreferrer" className="md-link">View Document</a></td></tr>
                 </tbody>
               </table>
             </div>

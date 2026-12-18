@@ -120,7 +120,7 @@ const navItems = [
         to: '/mandatory-disclosure',
         children: [
           { label: 'DISCLOSURE', to: '/mandatory-disclosure#disclosure' },
-          { label: 'BOOK VENDORS LIST', to: 'https://ahws.edu.in/pdfs/book-vendors-list-2026.pdf', external: true }
+          { label: 'BOOK VENDORS LIST', to: 'https://ahws.edu.in/newsite/wp-content/uploads/2026/12/book-vendors-list-2026.pdf', external: true }
         ]
       },
       { 

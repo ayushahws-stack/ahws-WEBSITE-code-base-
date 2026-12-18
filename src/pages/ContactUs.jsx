@@ -12,12 +12,18 @@ export default function ContactUs() {
 
   const handleSubmit = e => {
     e.preventDefault()
-    setStatus('sending')
-    setTimeout(() => {
-      setStatus('')
-      setShowPopup(true)
-      setForm({ first_name: '', email: '', subject: '', phone: '', message: '' })
-    }, 1200)
+    const msg =
+      `Hello AHWS Team,\n\n*Contact Us Query*\n` +
+      `• *Name:* ${form.first_name}\n` +
+      `• *Email:* ${form.email}\n` +
+      `• *Phone:* ${form.phone}\n` +
+      `• *Subject:* ${form.subject}\n` +
+      `• *Message:* ${form.message}`
+    const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
+    setStatus('')
+    setShowPopup(true)
+    setForm({ first_name: '', email: '', subject: '', phone: '', message: '' })
   }
 
   return (

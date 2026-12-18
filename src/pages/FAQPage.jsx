@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import PageBanner from '../components/PageBanner'
 import FAQ from '../components/FAQ'
 import './FAQPage.css'
@@ -23,7 +24,7 @@ export default function FAQPage() {
               <h3>Still Have Questions?</h3>
               <p>Our admissions team is here to help. Reach out to us for any additional queries.</p>
               <div className="faq-cta-buttons">
-                <a href="/contact" className="btn-primary-ahws">Contact Us</a>
+                <Link to="/contact" className="btn-primary-ahws">Contact Us</Link>
                 <a href="tel:8860455000" className="btn-secondary-ahws">📞 Call: 8860 455 000</a>
               </div>
             </div>
