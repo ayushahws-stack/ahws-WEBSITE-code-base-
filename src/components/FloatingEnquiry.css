@@ -68,8 +68,8 @@
   top: 50%;
   left: 50%;
   z-index: 9999;
-  width: 380px;
-  max-height: 80vh;
+  width: min(480px, calc(100vw - 32px));
+  max-height: 92vh;
   overflow-y: auto;
   background: var(--white);
   border-radius: var(--radius-lg);
@@ -89,7 +89,7 @@
 .floating-panel-header {
   background: linear-gradient(135deg, var(--primary) 0%, #1a3a6b 100%);
   color: var(--white);
-  padding: 24px;
+  padding: 20px 28px;
   border-radius: var(--radius-lg) var(--radius-lg) 0 0;
 }
 
@@ -107,7 +107,7 @@
 
 /* ── Form ── */
 .floating-form {
-  padding: 24px;
+  padding: 22px 28px;
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -180,7 +180,7 @@
 
 /* ── Footer ── */
 .floating-panel-footer {
-  padding: 16px 24px;
+  padding: 12px 28px;
   text-align: center;
   border-top: 1px solid var(--border);
   background: var(--light-bg);
@@ -217,8 +217,8 @@
     right: auto;
     bottom: auto;
     transform: translate(-50%, -50%) scale(0.95);
-    width: min(360px, calc(100% - 32px));
-    max-height: 85vh;
+    width: min(440px, calc(100% - 24px));
+    max-height: 90vh;
     overflow-y: auto;
   }
 
