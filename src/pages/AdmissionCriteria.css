@@ -1,0 +1,192 @@
+.admission-criteria-page {
+  background: #f8fafc;
+}
+
+.ac-hero-wrap {
+  padding: 54px 0 24px;
+  text-align: center;
+}
+
+.ac-session-title {
+  color: #002147;
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.ac-category-badge {
+  display: inline-block;
+  background: #002147;
+  color: #ffc700;
+  padding: 6px 20px;
+  border-radius: 9999px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.ac-section {
+  padding: 20px 0 36px;
+}
+
+.ac-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 30px 32px;
+  box-shadow: 0 6px 24px rgba(0, 33, 71, 0.08);
+  border-top: 4px solid #002147;
+  margin-bottom: 28px;
+}
+
+.ac-heading {
+  color: #002147;
+  font-size: 1.32rem;
+  font-weight: 800;
+  margin: 0 0 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ffc700;
+}
+
+.ac-seats-note {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #002147;
+  background: #fff8e1;
+  border-left: 4px solid #ffc700;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.ac-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ac-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+.ac-table th {
+  background: #002147;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+}
+
+.ac-table td {
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+.ac-table tr:nth-child(even) td {
+  background: #f8fafc;
+}
+
+.ac-col-sno {
+  width: 80px;
+  text-align: center !important;
+  font-weight: 700;
+  color: #002147;
+}
+
+.ac-col-date {
+  width: 240px;
+  font-weight: 600;
+  color: #002147;
+}
+
+.ac-col-points {
+  width: 130px;
+  text-align: center !important;
+  font-weight: 800;
+  color: #002147;
+}
+
+.ac-text {
+  color: #334155;
+  font-size: 0.98rem;
+  line-height: 1.75;
+  margin: 0 0 14px;
+}
+
+.ac-list {
+  margin: 0 0 16px;
+  padding-left: 22px;
+  color: #334155;
+  font-size: 0.96rem;
+  line-height: 1.75;
+}
+
+.ac-list li {
+  margin-bottom: 10px;
+  list-style: decimal;
+}
+
+.ac-sublist {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+
+.ac-sublist li {
+  list-style: decimal;
+  margin-bottom: 6px;
+}
+
+.ac-warning-note {
+  background: #fef2f2;
+  border-left: 4px solid #dc2626;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: #b91c1c;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.ac-warning-note strong {
+  color: #0f172a;
+}
+
+.ac-cta-wrap {
+  text-align: center;
+  padding: 16px 0 64px;
+}
+
+.ac-reg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #002147;
+  color: #ffc700 !important;
+  padding: 14px 36px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 33, 71, 0.22);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.ac-reg-btn:hover {
+  background: #003366;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .ac-session-title {
+    font-size: 1.35rem;
+  }
+  .ac-card {
+    padding: 20px 16px;
+  }
+}

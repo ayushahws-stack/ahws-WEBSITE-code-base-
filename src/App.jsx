@@ -26,6 +26,7 @@ import WeTeachLife from './pages/WeTeachLife'
 import Wellbeing from './pages/Wellbeing'
 import FAQPage from './pages/FAQPage'
 import PrivacyPolicy from './pages/PrivacyPolicy'
+import AdmissionCriteria from './pages/AdmissionCriteria'
 import FloatingEnquiry from './components/FloatingEnquiry'
 import WhatsAppWidget from './components/WhatsAppWidget'
 import BackToTop from './components/BackToTop'
@@ -65,6 +66,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/admission" element={<Admission />} />
+        <Route path="/admission-criteria" element={<AdmissionCriteria />} />
         <Route path="/contact" element={<ContactUs />} />
         <Route path="/alumni" element={<Alumni />} />
         <Route path="/mandatory-disclosure" element={<MandatoryDisclosure />} />

@@ -163,6 +163,7 @@ const navItems = [
         ]
       },
       { label: 'AGE CRITERIA', to: '/admission#age-criteria' },
+      { label: 'ADMISSION CRITERIA', to: '/admission-criteria' },
       { label: 'REGISTRATION FORM', to: '/admission#registration-form' },
     ]
   },
