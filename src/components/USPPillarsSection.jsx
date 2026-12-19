@@ -1,7 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 import './USPPillarsSection.css';
 
-const AUTO_DELAY_SEC = 15;
+const OVERVIEW_DELAY_SEC = 25;
+const USP_DELAY_SEC = 30;
 const ARC_CIRC = 2 * Math.PI * 134;
 
 const USP_PILLARS = [
@@ -258,7 +259,7 @@ function PillarIcon({ index }) {
 export default function USPPillarsSection({ id = 'usp-pillars' }) {
   const [activeIndex, setActiveIndex] = useState(null);
   const [autoEnabled, setAutoEnabled] = useState(true);
-  const [secondsLeft, setSecondsLeft] = useState(AUTO_DELAY_SEC);
+  const [secondsLeft, setSecondsLeft] = useState(OVERVIEW_DELAY_SEC);
   const [modalOpen, setModalOpen] = useState(false);
   const touchStartX = useRef(null);
 
@@ -270,16 +271,17 @@ export default function USPPillarsSection({ id = 'usp-pillars' }) {
     if (!autoEnabled) return undefined;
     const timer = setInterval(() => {
       if (document.hidden) return;
-      setSecondsLeft((prev) => {
-        if (prev <= 1) {
-          setActiveIndex((cur) => (cur === null ? 0 : cur === total - 1 ? null : cur + 1));
-          return AUTO_DELAY_SEC;
-        }
-        return prev - 1;
-      });
+      setSecondsLeft((prev) => prev - 1);
     }, 1000);
     return () => clearInterval(timer);
-  }, [autoEnabled, total]);
+  }, [autoEnabled]);
+
+  useEffect(() => {
+    if (!autoEnabled || secondsLeft > 0) return;
+    const nextIdx = activeIndex === null ? 0 : activeIndex === total - 1 ? null : activeIndex + 1;
+    setActiveIndex(nextIdx);
+    setSecondsLeft(nextIdx === null ? OVERVIEW_DELAY_SEC : USP_DELAY_SEC);
+  }, [autoEnabled, secondsLeft, activeIndex, total]);
 
   useEffect(() => {
     if (!modalOpen) return undefined;
@@ -292,7 +294,7 @@ export default function USPPillarsSection({ id = 'usp-pillars' }) {
 
   const selectIndex = (idx) => {
     setActiveIndex(idx);
-    if (autoEnabled) setSecondsLeft(AUTO_DELAY_SEC);
+    if (autoEnabled) setSecondsLeft(idx === null ? OVERVIEW_DELAY_SEC : USP_DELAY_SEC);
   };
 
   const stepUsp = (delta) => {
@@ -519,7 +521,7 @@ export default function USPPillarsSection({ id = 'usp-pillars' }) {
                 if (autoEnabled) {
                   setAutoEnabled(false);
                 } else {
-                  setSecondsLeft(AUTO_DELAY_SEC);
+                  setSecondsLeft(activeIndex === null ? OVERVIEW_DELAY_SEC : USP_DELAY_SEC);
                   setAutoEnabled(true);
                 }
               }}
