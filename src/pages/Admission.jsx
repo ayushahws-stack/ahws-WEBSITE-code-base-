@@ -1,7 +1,6 @@
 ﻿import PageBanner from '../components/PageBanner'
 import CampusVisitCTA from '../components/CampusVisitCTA'
 import FAQ from '../components/FAQ'
-import RegistrationForm from '../components/RegistrationForm'
 import './Admission.css'
 
 export default function Admission() {
@@ -30,7 +29,30 @@ export default function Admission() {
           <h2 className="section-title">Begin Your AHWS Admission Journey</h2>
           <div className="divider-line" />
           <div className="admission-grid">
-            <RegistrationForm />
+            <span id="registration-form" />
+            <div style={{ width: '100%', background: '#fff', borderRadius: '16px', boxShadow: '0 10px 32px rgba(0, 33, 71, 0.1)', border: '1px solid #e2e8f0', overflow: 'hidden' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', padding: '16px 24px', background: '#002147', color: '#fff' }}>
+                <div>
+                  <h3 style={{ margin: 0, color: '#ffc700', fontSize: '1.2rem', fontWeight: 800 }}>REGISTRATION FORM</h3>
+                  <p style={{ margin: '4px 0 0', fontSize: '0.88rem', color: 'rgba(255,255,255,0.85)' }}>
+                    Official AHWS Registration Form (same backend &amp; Rs. 25 QR payment)
+                  </p>
+                </div>
+                <a
+                  href="https://ahws.edu.in/old/ahwsedu-registation.php"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ background: '#ffc700', color: '#002147', padding: '10px 18px', borderRadius: '8px', fontWeight: 800, fontSize: '0.9rem', textDecoration: 'none', whiteSpace: 'nowrap' }}
+                >
+                  Open in Full Page ↗
+                </a>
+              </div>
+              <iframe
+                src="https://ahws.edu.in/old/ahwsedu-registation.php"
+                title="AHWS Official Registration Form"
+                style={{ width: '100%', height: '1400px', border: 'none', display: 'block', background: '#fff' }}
+              />
+            </div>
           </div>
         </div>
       </section>
