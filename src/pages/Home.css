@@ -140,6 +140,7 @@
 }
 
 .infra-vt-preview-wrap {
+  position: relative;
   width: 100%;
   height: 480px;
   border-radius: 14px;
@@ -147,6 +148,30 @@
   border: 2px solid rgba(0, 33, 71, 0.15);
   box-shadow: 0 10px 30px rgba(0, 33, 71, 0.12);
   background: #0b1c36;
+}
+
+.vt-interact-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 18px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.vt-interact-overlay span {
+  background: rgba(0, 33, 71, 0.88);
+  color: #ffc700;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 199, 0, 0.45);
 }
 
 @media (max-width: 768px) {

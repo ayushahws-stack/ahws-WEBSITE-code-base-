@@ -54,6 +54,7 @@ export default function Footer() {
                 { label: 'Mandatory Disclosure', to: '/mandatory-disclosure' },
                 { label: 'FAQs', to: '/faqs' },
                 { label: 'Contact Us', to: '/contact' },
+                { label: 'Privacy Policy', to: '/privacy-policy' },
               ].map(link => (
                 <li key={link.label}>
                   <Link to={link.to} className="footer-link">
@@ -115,7 +116,10 @@ export default function Footer() {
 
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
-          <p>Copyright © {new Date().getFullYear()} Academic Heights World School. All Rights Reserved.</p>
+          <p>
+            Copyright © {new Date().getFullYear()} Academic Heights World School. All Rights Reserved. |{' '}
+            <Link to="/privacy-policy" className="footer-bottom-link">Privacy Policy</Link>
+          </p>
           <p className="footer-tagline">Nurturing Tomorrow's Leaders Today</p>
         </div>
       </div>

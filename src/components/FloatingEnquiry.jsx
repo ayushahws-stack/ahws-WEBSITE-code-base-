@@ -1,11 +1,9 @@
 ﻿import { useState, useEffect } from 'react'
-import { CLASS_OPTIONS } from '../constants/classes'
-import { submitQuickEnquiryToGoogleForm } from '../utils/googleForm'
+import QuickEnquiryForm from './QuickEnquiryForm'
 import './FloatingEnquiry.css'
 
 export default function FloatingEnquiry() {
   const [isOpen, setIsOpen] = useState(false)
-  const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitted, setSubmitted] = useState(false)
 
   // Close on Escape key
@@ -15,28 +13,8 @@ export default function FloatingEnquiry() {
     return () => window.removeEventListener('keydown', handleEsc)
   }, [])
 
-  // Auto-popup disabled - only opens when user clicks the floating button
-
-  const handleSubmit = (e) => {
-    e.preventDefault()
-    setIsSubmitting(true)
-    
-    const formData = new FormData(e.target)
-    const parentName = formData.get('parentName')
-    const childName = formData.get('childName')
-    const phone = formData.get('phone')
-    const studentClass = formData.get('studentClass')
-
-    submitQuickEnquiryToGoogleForm({ parentName, childName, phone, studentClass })
-
-    let msg = `Hello Academic Heights World School, I would like to enquire about admission for my child.\n\n*Enquiry Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nClass: ${studentClass}`
-
-    const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`
-    window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
-
+  const handleSuccess = () => {
     setSubmitted(true)
-    setIsSubmitting(false)
-    e.target.reset()
     setTimeout(() => {
       setSubmitted(false)
       setIsOpen(false)
@@ -61,8 +39,9 @@ export default function FloatingEnquiry() {
       {/* Form Panel */}
       <div className={`floating-panel ${isOpen ? 'open' : ''}`}>
         <div className="floating-panel-header">
-          <h3>Quick Admission Enquiry</h3>
-          <p>Fill in your details and we'll get back to you ASAP.</p>
+          <span style={{ display: 'inline-block', fontSize: '0.68rem', fontWeight: 800, letterSpacing: '0.9px', color: '#FFC700', marginBottom: '4px' }}>ADMISSION ENQUIRY</span>
+          <h3>Quick Enquiry</h3>
+          <p>Connect with our admissions team instantly. Fill in your details below.</p>
         </div>
 
         {submitted ? (
@@ -72,20 +51,9 @@ export default function FloatingEnquiry() {
             <p>We'll contact you shortly.</p>
           </div>
         ) : (
-                    <form onSubmit={handleSubmit} className="floating-form">
-            <input type="text" name="parentName" placeholder="Parent's Name" aria-label="Parent's Name" required className="fl-input" />
-            <input type="text" name="childName" placeholder="Child's Name" aria-label="Child's Name" required className="fl-input" />
-            <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" required pattern="[0-9]{10}" maxLength={10} className="fl-input" />
-            <select name="studentClass" required defaultValue="" className="fl-input" aria-label="Select Class">
-              <option value="">Select Class</option>
-              {CLASS_OPTIONS.map((c) => (
-                <option key={c} value={c}>{c}</option>
-              ))}
-            </select>
-            <button type="submit" className="fl-submit" disabled={isSubmitting}>
-              {isSubmitting ? 'Sending...' : 'Submit on WhatsApp'}
-            </button>
-          </form>
+          <div className="floating-form">
+            <QuickEnquiryForm showHeader={false} onSuccess={handleSuccess} />
+          </div>
         )}
 
         <div className="floating-panel-footer">

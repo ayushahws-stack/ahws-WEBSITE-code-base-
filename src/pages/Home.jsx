@@ -1,7 +1,6 @@
 import { useState, useRef, useEffect } from 'react'
-import { CLASS_OPTIONS } from '../constants/classes'
-import { submitQuickEnquiryToGoogleForm } from '../utils/googleForm'
 import { Link } from 'react-router-dom'
+import QuickEnquiryForm from '../components/QuickEnquiryForm'
 import { CampusVisitModal } from '../components/CampusVisitCTA'
 import '../components/CampusVisitCTA.css'
 import { Swiper, SwiperSlide } from 'swiper/react'
@@ -223,7 +222,7 @@ export default function Home() {
   const [showPopup, setShowPopup] = useState(false)
   const [showEnquiryModal, setShowEnquiryModal] = useState(false)
   const [showTourModal, setShowTourModal] = useState(false)
-  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [vtInteractive, setVtInteractive] = useState(false)
   const [isMuted, setIsMuted] = useState(true)
   const [isPlaying, setIsPlaying] = useState(true)
   const [activeVideoTestimonial, setActiveVideoTestimonial] = useState(null)
@@ -606,16 +605,29 @@ export default function Home() {
                 <strong>360° Virtual Tour</strong> (Now Live!)
               </div>
               <p>Experience an immersive digital walkthrough of our campus, smart classrooms, robotics labs and athletic arena from home.</p>
-              <div className="infra-vt-preview-wrap">
+              <div
+                className="infra-vt-preview-wrap"
+                onMouseLeave={() => setVtInteractive(false)}
+              >
                 <iframe
                   src="https://ahwschool.dharamgraphics.in/"
                   title="Academic Heights World School 360° Virtual Tour Preview"
                   className="infra-vt-iframe"
                   loading="lazy"
                   scrolling="no"
+                  style={{ pointerEvents: vtInteractive ? 'auto' : 'none' }}
                   allowFullScreen
                   allow="xr-spatial-tracking; gyroscope; accelerometer; fullscreen"
                 />
+                {!vtInteractive && (
+                  <button
+                    type="button"
+                    className="vt-interact-overlay"
+                    onClick={() => setVtInteractive(true)}
+                  >
+                    <span>🖱️ Click to Interact with 360° Tour</span>
+                  </button>
+                )}
               </div>
               <div className="infra-vt-actions">
                 <a href="https://ahwschool.dharamgraphics.in/" target="_blank" rel="noopener noreferrer" className="infra-vt-link infra-vt-link-primary">Launch 360° Virtual Tour ↗</a>
@@ -904,64 +916,12 @@ export default function Home() {
             >
               ✕
             </button>
-            <div className="enquiry-modal-header">
-              <span className="enquiry-modal-badge">ADMISSION ENQUIRY</span>
-              <h3 id="enquiry-modal-title">Quick Enquiry</h3>
-              <p>Connect with our admissions team instantly. Fill in your details below.</p>
-            </div>
-            <form onSubmit={(e) => { 
-                e.preventDefault(); 
-                const form = e.target;
-                
-                const parentName = form.elements['modal-parentname'].value;
-                const childName = form.elements['modal-childname'].value;
-                const phone = form.elements['modal-phone'].value;
-                const studentClass = form.elements['modal-class'].value;
-
-                submitQuickEnquiryToGoogleForm({ parentName, childName, phone, studentClass });
-
-                const msg = `Hello Academic Heights World School, I would like to enquire about admission for my child.\n\n*Enquiry Details:*\nParent Name: ${parentName}\nChild's Name: ${childName}\nPhone: ${phone}\nClass: ${studentClass}`;
-                
-                const whatsappUrl = `https://wa.me/918860455000?text=${encodeURIComponent(msg)}`;
-                window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
-    setIsSubmitting(false);
-
-                setShowEnquiryModal(false);
-                setShowPopup(true); 
-                form.reset();
-              }}>
-              <div className="enquiry-form-field">
-                <label htmlFor="modal-parentname">Parent's Name <span style={{ color: '#e53e3e' }}>*</span></label>
-                <input id="modal-parentname" type="text" placeholder="Enter parent / guardian name" className="hf-input" required />
-              </div>
-
-              <div className="enquiry-form-field">
-                <label htmlFor="modal-childname">Child's Name <span style={{ color: '#e53e3e' }}>*</span></label>
-                <input id="modal-childname" type="text" placeholder="Enter child's name" className="hf-input" required />
-              </div>
-              
-              <div className="enquiry-form-field">
-                <label htmlFor="modal-phone">Phone Number <span style={{ color: '#e53e3e' }}>*</span></label>
-                <div className="phone-input-group">
-                  <span className="phone-prefix">+91</span>
-                  <input id="modal-phone" type="tel" placeholder="10-digit mobile number" className="hf-input phone-input" pattern="[0-9]{10}" maxLength={10} required />
-                </div>
-              </div>
-              
-              <div className="enquiry-form-field">
-                <label htmlFor="modal-class">Select Grade / Class <span style={{ color: '#e53e3e' }}>*</span></label>
-                <select id="modal-class" className="hf-input" required defaultValue="">
-                  <option value="">Select Class</option>
-                  {CLASS_OPTIONS.map((c) => (
-                    <option key={c} value={c}>{c}</option>
-                  ))}
-                </select>
-              </div>
-
-              <button type="submit" className="btn-primary-ahws hf-submit" disabled={isSubmitting} style={{ width: '100%', marginTop: '10px' }}>
-                {isSubmitting ? '⏳ Sending...' : 'Get a Call Back'}
-              </button>
-            </form>
+            <QuickEnquiryForm
+              onSuccess={() => {
+                setShowEnquiryModal(false)
+                setShowPopup(true)
+              }}
+            />
           </div>
         </div>
       )}

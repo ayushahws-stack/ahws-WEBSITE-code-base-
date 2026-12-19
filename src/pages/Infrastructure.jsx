@@ -95,6 +95,7 @@ function SportsSlideshowCard({ className, title, slides, onOpenModal }) {
 export default function Infrastructure() {
   const [selectedImage, setSelectedImage] = useState(null);
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const [vtInteractive, setVtInteractive] = useState(false);
   const modalBoxRef = useRef(null);
 
   const openImageModal = (e, caption) => {
@@ -137,16 +138,30 @@ export default function Infrastructure() {
               Take a self-guided walkthrough through our smart classrooms, science and AI innovation laboratories,
               library, basketball arena and green eco-campus from the comfort of your home on any mobile, desktop or VR headset.
             </p>
-            <div className="vt-preview-wrap">
+            <div
+              className="vt-preview-wrap"
+              style={{ position: 'relative' }}
+              onMouseLeave={() => setVtInteractive(false)}
+            >
               <iframe
                 src="https://ahwschool.dharamgraphics.in/"
                 title="Academic Heights World School 360° Virtual Tour"
                 className="vt-preview-iframe"
                 loading="lazy"
                 scrolling="no"
+                style={{ pointerEvents: vtInteractive ? 'auto' : 'none' }}
                 allowFullScreen
                 allow="xr-spatial-tracking; gyroscope; accelerometer; fullscreen"
               />
+              {!vtInteractive && (
+                <button
+                  type="button"
+                  className="vt-interact-overlay"
+                  onClick={() => setVtInteractive(true)}
+                >
+                  <span>🖱️ Click to Interact with 360° Tour</span>
+                </button>
+              )}
             </div>
             <div className="virtual-tour-status">
               <a

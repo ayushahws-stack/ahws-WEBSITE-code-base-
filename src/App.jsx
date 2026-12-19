@@ -25,6 +25,7 @@ import BeyondCurriculum from './pages/BeyondCurriculum'
 import WeTeachLife from './pages/WeTeachLife'
 import Wellbeing from './pages/Wellbeing'
 import FAQPage from './pages/FAQPage'
+import PrivacyPolicy from './pages/PrivacyPolicy'
 import FloatingEnquiry from './components/FloatingEnquiry'
 import WhatsAppWidget from './components/WhatsAppWidget'
 import BackToTop from './components/BackToTop'
@@ -86,6 +87,7 @@ function App() {
         <Route path="/well-being" element={<Wellbeing />} />
         <Route path="/faqs" element={<FAQPage />} />
         <Route path="/tc-database" element={<TCDatabase />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
