@@ -99,15 +99,16 @@
   padding: 13px 20px;
   border: none;
   border-radius: 10px;
-  background: #ffc700;
-  color: #002147;
+  background: #002147;
+  color: #ffc700;
   font-size: 1rem;
   font-weight: 800;
   cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 33, 71, 0.2);
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .qe-submit-btn:hover {
-  background: #f0b800;
+  background: #003366;
   transform: translateY(-1px);
 }
