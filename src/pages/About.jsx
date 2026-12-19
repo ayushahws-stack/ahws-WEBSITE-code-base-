@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './About.css'
 import PageBanner from '../components/PageBanner'
+import USPPillarsSection from '../components/USPPillarsSection'
 
 function WhyCard({ item }) {
   return (
@@ -196,6 +197,8 @@ export default function About() {
 
 
       {/* 360° Learning App */}
+      <USPPillarsSection id="about-usp-pillars" />
+
       <section className="app360-section" id="app">
         <div className="container">
           <div className="app360-grid">

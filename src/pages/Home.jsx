@@ -10,6 +10,7 @@ import 'swiper/css/navigation'
 import 'swiper/css/pagination'
 import './Home.css'
 import Popup from '../components/Popup'
+import USPPillarsSection from '../components/USPPillarsSection'
 
 
 /* ── Feature Card with Bullet Points ── */
@@ -744,6 +745,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <USPPillarsSection id="usp-pillars" />
 
       {/* 📸📸 A Day at AHWS Timeline 📸📸 */}
       <section className="timeline-section" id="day-at-ahws">
