@@ -276,6 +276,80 @@ select.form-input {
   .steps-grid, .docs-grid { grid-template-columns: 1fr; }
 }
 
+/* ── Clipped Non-Scrollable Official Registration Iframe ── */
+.official-reg-card {
+  width: 100%;
+  max-width: 980px;
+  background: #f9fafb;
+  border-radius: 16px;
+  box-shadow: 0 10px 32px rgba(0, 33, 71, 0.1);
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.official-reg-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 24px;
+  background: #002147;
+  color: #fff;
+}
+
+.official-reg-header h3 {
+  margin: 0;
+  color: #ffc700;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.official-reg-header p {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.official-reg-open-btn {
+  background: #ffc700;
+  color: #002147;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.official-reg-viewport {
+  width: 100%;
+  height: 2220px;
+  overflow: hidden;
+  background: #f9fafb;
+}
+
+.official-reg-iframe {
+  width: 100%;
+  height: 2880px;
+  margin-top: -200px;
+  border: none;
+  display: block;
+  overflow: hidden;
+  background: #f9fafb;
+}
+
+@media (max-width: 768px) {
+  .official-reg-viewport {
+    height: 3280px;
+  }
+
+  .official-reg-iframe {
+    height: 4100px;
+    margin-top: -155px;
+  }
+}
+
 /* ── Age Criteria Video Section ── */
 .admission-video-section {
   padding: 80px 0;
