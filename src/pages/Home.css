@@ -1571,6 +1571,15 @@ select.hf-input {
   padding: 20px 64px 50px !important;
 }
 
+.video-testimonials-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.video-testimonials-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
 .video-testimonials-swiper .swiper-button-prev,
 .video-testimonials-swiper .swiper-button-next {
   width: 44px !important;
@@ -1631,6 +1640,7 @@ select.hf-input {
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.3s ease;
   display: flex;
   flex-direction: column;
+  width: 100%;
   height: 100%;
 }
 
@@ -1743,6 +1753,7 @@ select.hf-input {
 }
 
 .vt-footer {
+  margin-top: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
