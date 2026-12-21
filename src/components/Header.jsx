@@ -228,7 +228,7 @@ export default function Header() {
               to="/admission-criteria"
               className="blink-badge"
             >
-              🔴 REGISTRATION OPEN
+              🟢 REGISTRATION OPEN
             </Link>
           </div>
           <div className="topbar-right">
