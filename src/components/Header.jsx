@@ -225,7 +225,7 @@ export default function Header() {
               📅 Schedule Your Tour
             </button>
             <Link
-              to="/admission"
+              to="/admission-criteria"
               className="blink-badge"
             >
               🔴 REGISTRATION OPEN
